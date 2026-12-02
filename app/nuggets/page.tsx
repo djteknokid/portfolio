@@ -334,7 +334,7 @@ export default function NuggetsPage() {
     <>
     <div style={{ minHeight: "100vh", background: brand.bg.page, display: "flex", flexDirection: "column" }}>
 
-      <ShellBar title="Table Topics" right={<div style={{ display: "flex", alignItems: "center", gap: "4px" }}>{leaderboardButton}{scoreButton}<UserMenu /></div>} />
+      <ShellBar title="IQPacks" right={<div style={{ display: "flex", alignItems: "center", gap: "4px" }}>{leaderboardButton}{scoreButton}<UserMenu /></div>} />
 
       <main style={{
         flex: 1,
@@ -349,93 +349,9 @@ export default function NuggetsPage() {
         <div style={{ width: "100%", maxWidth: "390px", display: "flex", flexDirection: "column", gap: "24px" }}>
           <div style={{ paddingTop: "8px" }}>
             <h1 style={{ margin: 0, fontSize: "26px", fontWeight: "800", color: brand.text.primary, letterSpacing: "-0.03em", lineHeight: 1.15 }}>
-              Things you should already know
+              IQPacks
             </h1>
           </div>
-
-          {/* My Interest entry card */}
-          <button
-            onClick={() => router.push("/nuggets/interests")}
-            style={{
-              width: "100%",
-              borderRadius: "20px",
-              border: `1px solid ${brand.border.accent}`,
-              background: "linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%)",
-              cursor: "pointer",
-              textAlign: "left",
-              padding: "20px 22px",
-              display: "flex",
-              alignItems: "center",
-              gap: "16px",
-              WebkitTapHighlightColor: "transparent",
-            }}
-          >
-            <div style={{ width: "44px", height: "44px", borderRadius: "12px", background: "rgba(255,255,255,0.08)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px", flexShrink: 0 }}>
-              ✦
-            </div>
-            <div style={{ flex: 1, minWidth: 0 }}>
-              <div style={{ fontSize: "10px", fontWeight: "700", letterSpacing: "0.16em", textTransform: "uppercase", color: "rgba(255,255,255,0.4)", marginBottom: "4px" }}>Personalized</div>
-              <div style={{ fontSize: "18px", fontWeight: "800", color: "#ffffff", letterSpacing: "-0.02em", lineHeight: 1.2 }}>Follow Your Curiosity</div>
-              <div style={{ fontSize: "12px", color: "rgba(255,255,255,0.4)", marginTop: "3px", lineHeight: 1.4 }}>Tell the Learning Director what interests you.</div>
-            </div>
-            <div style={{ color: "rgba(255,255,255,0.25)", fontSize: "18px", flexShrink: 0 }}>›</div>
-          </button>
-
-          {/* Kids Corner entry card */}
-          <button
-            onClick={() => router.push("/nuggets/kids")}
-            style={{
-              width: "100%",
-              borderRadius: "20px",
-              border: "1px solid rgba(34,197,94,0.25)",
-              background: "linear-gradient(135deg, #052e16 0%, #064e3b 50%, #065f46 100%)",
-              cursor: "pointer",
-              textAlign: "left",
-              padding: "20px 22px",
-              display: "flex",
-              alignItems: "center",
-              gap: "16px",
-              WebkitTapHighlightColor: "transparent",
-            }}
-          >
-            <div style={{ width: "44px", height: "44px", borderRadius: "12px", background: "rgba(34,197,94,0.12)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px", flexShrink: 0 }}>
-              🌟
-            </div>
-            <div style={{ flex: 1, minWidth: 0 }}>
-              <div style={{ fontSize: "10px", fontWeight: "700", letterSpacing: "0.16em", textTransform: "uppercase", color: "rgba(74,222,128,0.5)", marginBottom: "4px" }}>Ages 6–10</div>
-              <div style={{ fontSize: "18px", fontWeight: "800", color: "#f0fdf4", letterSpacing: "-0.02em", lineHeight: 1.2 }}>Kids Corner</div>
-              <div style={{ fontSize: "12px", color: "rgba(134,239,172,0.45)", marginTop: "3px", lineHeight: 1.4 }}>Fun questions about dinosaurs, space & more.</div>
-            </div>
-            <div style={{ color: "rgba(34,197,94,0.3)", fontSize: "18px", flexShrink: 0 }}>›</div>
-          </button>
-
-          {/* Driving Mode entry card */}
-          <button
-            onClick={() => router.push("/nuggets/drive")}
-            style={{
-              width: "100%",
-              borderRadius: "20px",
-              border: "1px solid rgba(255,180,0,0.22)",
-              background: "linear-gradient(135deg, #1a1200 0%, #1f1800 50%, #2a1f00 100%)",
-              cursor: "pointer",
-              textAlign: "left",
-              padding: "20px 22px",
-              display: "flex",
-              alignItems: "center",
-              gap: "16px",
-              WebkitTapHighlightColor: "transparent",
-            }}
-          >
-            <div style={{ width: "44px", height: "44px", borderRadius: "12px", background: "rgba(255,180,0,0.10)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "22px", flexShrink: 0 }}>
-              🚗
-            </div>
-            <div style={{ flex: 1, minWidth: 0 }}>
-              <div style={{ fontSize: "10px", fontWeight: "700", letterSpacing: "0.16em", textTransform: "uppercase", color: "rgba(255,180,0,0.45)", marginBottom: "4px" }}>Voice Only</div>
-              <div style={{ fontSize: "18px", fontWeight: "800", color: "#fff8e1", letterSpacing: "-0.02em", lineHeight: 1.2 }}>Driving Mode</div>
-              <div style={{ fontSize: "12px", color: "rgba(255,220,100,0.4)", marginTop: "3px", lineHeight: 1.4 }}>Hands-free audio quiz. Eyes on the road.</div>
-            </div>
-            <div style={{ color: "rgba(255,180,0,0.25)", fontSize: "18px", flexShrink: 0 }}>›</div>
-          </button>
 
           <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
             {incompleteSets.map((set) => (

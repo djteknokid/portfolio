@@ -39,6 +39,56 @@ The hardest thing to unlearn: that polish is progress. Sometimes a rougher thing
 What I kept from UX: the instinct to ask "what is the user actually trying to do here?" That question is just as useful in a roadmap review as in a design crit.`,
   },
   {
+    title: "Mixboard · Google Labs",
+    date: "2025–2026",
+    tag: "Past Projects",
+    description: "UXD & UX Engineer on Google's experimental AI visual concepting canvas. Shipped Sep 2025, closed Sep 2026.",
+    href: "/work/google-mixboard",
+    body: "",
+  },
+  {
+    title: "Grid Interconnection Intelligence · PG&E",
+    date: "2025–2026",
+    tag: "Past Projects",
+    description: "AI agent platform to manage the full lifecycle of energy interconnection for one of California's largest utilities.",
+    href: "/work/pge-grid-interconnection",
+    body: `PG&E serves 16 million Californians and sits at the center of the nation's most ambitious clean energy transition. Their interconnection process — getting solar farms, battery storage, and EV charging projects connected to the grid — was taking up to 5 years. A California executive order mandated cutting that in half.
+
+The brief: build an AI agent platform that coordinates the full interconnection lifecycle, from application intake through engineering studies, cost estimation, construction monitoring, and regulatory compliance.
+
+The core problem wasn't any single step. It was the gaps between steps — where automation ended and humans had to manually bridge fragmented systems. We designed a coordination layer that preserved end-to-end flow, keeping agents accountable to each other and to the humans approving their outputs.
+
+Six agents, one platform: Intake validation, Study path orchestration, Cost estimation, Execution monitoring, Settlement and financial true-up, and Regulatory compliance.
+
+The hardest constraint: every AI recommendation needed a full audit trail. PG&E's regulatory exposure meant they couldn't deploy anything that couldn't explain itself. We built auditability into the architecture from day one — not as a feature, but as a foundation.
+
+Outcome: a production-ready prototype that PG&E could demonstrate to regulators, with 188 business requirements reduced to 52 AI-addressable capabilities mapped across the platform.`,
+  },
+  {
+    title: "Overdue Collection Agent · Bayer",
+    date: "2026",
+    tag: "Past Projects",
+    description: "AI agent that surfaces and resolves overdue receivables for one of the world's largest life science companies.",
+    href: "#",
+    body: `Bayer's finance teams were managing overdue collections across hundreds of accounts — manually triaging aging reports, writing follow-up emails, and tracking responses in spreadsheets.
+
+The brief: build an AI agent that takes the routine work out of collections without removing human judgment from the sensitive ones.
+
+The agent monitors aging balances, drafts context-aware outreach, and escalates accounts based on risk signals — payment history, account relationship, dispute flags. Finance teams review and approve before anything sends.
+
+The key design decision: the agent never acts autonomously on high-value or relationship-critical accounts. It earns trust by being right on the easy ones first.
+
+Outcome: significant reduction in time spent on routine follow-ups, faster resolution on aging accounts, and a workflow that finance teams actually adopted.`,
+  },
+  {
+    title: "Tasklist Management Agent · Rio Tinto",
+    date: "2026",
+    tag: "Past Projects",
+    description: "AI agent that detects variance in SAP maintenance task lists and surfaces actionable recommendations for planners at Rio Tinto's Yarwun alumina refinery.",
+    href: "/work/rio-tinto-tasklist-agent",
+    body: "",
+  },
+  {
     title: "FDE AI Agent Platform",
     date: "2025–2026",
     tag: "Past Projects",
@@ -87,114 +137,232 @@ const tagColors: Record<string, string> = {
   Publications: "bg-[#1a2235]/12 text-[#1a2235]/70",
 };
 
-function DoodlePattern() {
-  return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      width="100%"
-      height="100%"
-      style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }}
-    >
-      <defs>
-        <pattern id="doodle" x="0" y="0" width="80" height="80" patternUnits="userSpaceOnUse">
-          <path d="M8 20 Q14 15 20 20 Q26 25 32 20" stroke="#1a2235" strokeWidth="1.2" fill="none" strokeLinecap="round" opacity="0.12"/>
-          <circle cx="52" cy="18" r="4" stroke="#1a2235" strokeWidth="1.2" fill="none" opacity="0.12"/>
-          <line x1="62" y1="18" x2="72" y2="18" stroke="#1a2235" strokeWidth="1.2" strokeLinecap="round" opacity="0.12"/>
-          <circle cx="20" cy="52" r="4" stroke="#1a2235" strokeWidth="1.2" fill="none" opacity="0.10"/>
-          <path d="M17 54 Q20 57 23 54" stroke="#1a2235" strokeWidth="1" fill="none" strokeLinecap="round" opacity="0.10"/>
-          <path d="M44 58 Q50 53 56 58 Q62 63 68 58" stroke="#1a2235" strokeWidth="1.2" fill="none" strokeLinecap="round" opacity="0.09"/>
-          <circle cx="38" cy="38" r="1.5" fill="#1a2235" opacity="0.09"/>
-          <line x1="10" y1="38" x2="10" y2="46" stroke="#1a2235" strokeWidth="1.1" strokeLinecap="round" opacity="0.10"/>
-          <path d="M10 42 L15 38 M10 42 L15 46" stroke="#1a2235" strokeWidth="1.1" fill="none" strokeLinecap="round" opacity="0.10"/>
-        </pattern>
-      </defs>
-      <rect width="100%" height="100%" fill="url(#doodle)"/>
-    </svg>
-  );
-}
+
+const navItems = [
+  { label: "Blog", emoji: "✍️" },
+  { label: "Past Projects", emoji: "🏗️" },
+  { label: "Side Projects", emoji: "🔧" },
+  { label: "Creatives", emoji: "🎨" },
+];
+
+type Origin = { active: string | null; view: "home" | "about" };
 
 export default function Home() {
-  const [active, setActive] = useState("All");
+  const [active, setActive] = useState<string | null>(null);
+  const [view, setView] = useState<"home" | "about">("home");
   const [selected, setSelected] = useState<Entry | null>(null);
-  const filtered = active === "All" ? entries : entries.filter((e) => e.tag === active);
+  const [iframeSrc, setIframeSrc] = useState<string | null>(null);
+  const [origin, setOrigin] = useState<Origin | null>(null);
+  const filtered = active ? entries.filter((e) => e.tag === active) : entries;
+
+  function openEntry(e: Entry) {
+    setOrigin({ active, view });
+    if (e.href && e.href !== "#") {
+      const src = e.href.includes("?") ? `${e.href}&iframe=1` : `${e.href}?iframe=1`;
+      setIframeSrc(src);
+    } else {
+      setSelected(e);
+    }
+  }
+
+  function goBack() {
+    setIframeSrc(null);
+    setSelected(null);
+    if (origin) {
+      setActive(origin.active);
+      setView(origin.view);
+      setOrigin(null);
+    }
+  }
 
   return (
-    <main className="min-h-screen bg-[#f0f1f3] text-[#1a2235] flex">
+    <main className="h-screen bg-[#f0f1f3] text-[#1a2235] flex overflow-hidden">
 
       {/* LEFT — business card, always visible */}
-      <div className="hidden lg:flex lg:w-[30%] flex-col overflow-hidden relative">
-
-        {/* Video flush to top */}
-        <video
-          src="/hero.mp4"
-          autoPlay
-          loop
-          muted
-          playsInline
-          className="w-full"
-          style={{ display: "block" }}
-        />
+      <div className="hidden lg:flex lg:w-[30%] flex-col overflow-y-auto relative">
 
         {/* Card content */}
-        <div className="flex-1 px-12 py-10 flex flex-col justify-between">
+        <div className="px-10 py-10 flex flex-col justify-between min-h-full">
           <div>
-            {/* Name + logos */}
-            <div className="mb-6">
-              <h1 className="text-4xl font-bold tracking-tight text-[#1a2235] mb-2">
+            {/* Name + headline */}
+            <div className="mb-8">
+              <h1 className="text-4xl font-bold tracking-tight text-[#1a2235] leading-none mb-1">
                 David Lee
               </h1>
-              {/* Company logos */}
-              <div className="flex items-center gap-4 mb-4">
-                {/* SAP */}
-                <svg aria-label="SAP" viewBox="0 0 190 90" width="40" height="19" xmlns="http://www.w3.org/2000/svg">
-                  <defs>
-                    <linearGradient id="sapGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                      <stop offset="0%" stopColor="#00ADEF"/>
-                      <stop offset="100%" stopColor="#0070C0"/>
-                    </linearGradient>
-                  </defs>
-                  <rect width="190" height="90" fill="url(#sapGrad)"/>
-                  <polygon points="130,0 190,0 190,90" fill="white" opacity="0.9"/>
-                  <text x="12" y="72" fontSize="72" fontWeight="bold" fontFamily="Arial, sans-serif" fill="white">SAP</text>
-                </svg>
-                {/* Google */}
-                <svg aria-label="Google" viewBox="0 0 272 92" width="52" height="18" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M115.75 47.18c0 12.77-9.99 22.18-22.25 22.18s-22.25-9.41-22.25-22.18C71.25 34.32 81.24 25 93.5 25s22.25 9.32 22.25 22.18zm-9.74 0c0-7.98-5.79-13.44-12.51-13.44S80.99 39.2 80.99 47.18c0 7.9 5.79 13.44 12.51 13.44s12.51-5.55 12.51-13.44z" fill="#EA4335"/>
-                  <path d="M163.75 47.18c0 12.77-9.99 22.18-22.25 22.18s-22.25-9.41-22.25-22.18c0-12.85 9.99-22.18 22.25-22.18s22.25 9.32 22.25 22.18zm-9.74 0c0-7.98-5.79-13.44-12.51-13.44s-12.51 5.46-12.51 13.44c0 7.9 5.79 13.44 12.51 13.44s12.51-5.55 12.51-13.44z" fill="#FBBC05"/>
-                  <path d="M209.75 26.34v39.82c0 16.38-9.66 23.07-21.08 23.07-10.75 0-17.22-7.19-19.66-13.07l8.48-3.53c1.51 3.61 5.21 7.87 11.17 7.87 7.31 0 11.84-4.51 11.84-13v-3.19h-.34c-2.18 2.69-6.38 5.04-11.68 5.04-11.09 0-21.25-9.66-21.25-22.09 0-12.52 10.16-22.26 21.25-22.26 5.29 0 9.49 2.35 11.68 4.96h.34v-3.61h9.25zm-8.56 20.92c0-7.81-5.21-13.52-11.84-13.52-6.72 0-12.35 5.71-12.35 13.52 0 7.73 5.63 13.36 12.35 13.36 6.63 0 11.84-5.63 11.84-13.36z" fill="#4285F4"/>
-                  <path d="M225 3v65h-9.5V3h9.5z" fill="#34A853"/>
-                  <path d="M262.02 54.48l7.56 5.04c-2.44 3.61-8.32 9.83-18.48 9.83-12.6 0-22.01-9.74-22.01-22.18 0-13.19 9.49-22.18 20.92-22.18 11.51 0 17.14 9.16 18.98 14.11l1.01 2.52-29.65 12.28c2.27 4.45 5.8 6.72 10.75 6.72 4.96 0 8.4-2.44 10.92-6.14zm-23.27-7.98l19.82-8.23c-1.09-2.77-4.37-4.7-8.23-4.7-4.95 0-11.84 4.37-11.59 12.93z" fill="#EA4335"/>
-                  <path d="M35.29 41.41V32H67c.31 1.64.47 3.58.47 5.68 0 7.06-1.93 15.79-8.15 22.01-6.05 6.3-13.78 9.66-24.02 9.66C16.32 69.35.36 53.89.36 34.91.36 15.93 16.32.47 35.3.47c10.5 0 17.98 4.12 23.6 9.49l-6.64 6.64c-4.03-3.78-9.49-6.72-16.97-6.72-13.86 0-24.7 11.17-24.7 25.03 0 13.86 10.84 25.03 24.7 25.03 8.99 0 14.11-3.61 17.39-6.89 2.66-2.66 4.41-6.46 5.1-11.65l-22.49.01z" fill="#4285F4"/>
-                </svg>
-                {/* GoPro */}
-                <svg aria-label="GoPro" viewBox="0 0 120 35" width="52" height="15" xmlns="http://www.w3.org/2000/svg">
-                  <text x="0" y="28" fontSize="32" fontWeight="900" fontFamily="'Arial Rounded MT Bold', Arial, sans-serif" fill="#000" letterSpacing="-1">GoPro</text>
-                </svg>
-                {/* Walmart */}
-                <svg aria-label="Walmart" viewBox="0 0 230 60" width="60" height="16" xmlns="http://www.w3.org/2000/svg">
-                  <text x="0" y="48" fontSize="46" fontWeight="bold" fontFamily="'Myriad Pro', Arial, sans-serif" fill="#0071CE">Walmart</text>
-                  <g transform="translate(196, 28)" fill="#FFC220">
-                    <ellipse cx="0" cy="-14" rx="3.5" ry="6" transform="rotate(0)"/>
-                    <ellipse cx="0" cy="-14" rx="3.5" ry="6" transform="rotate(60)"/>
-                    <ellipse cx="0" cy="-14" rx="3.5" ry="6" transform="rotate(120)"/>
-                    <ellipse cx="0" cy="-14" rx="3.5" ry="6" transform="rotate(180)"/>
-                    <ellipse cx="0" cy="-14" rx="3.5" ry="6" transform="rotate(240)"/>
-                    <ellipse cx="0" cy="-14" rx="3.5" ry="6" transform="rotate(300)"/>
-                  </g>
-                </svg>
-              </div>
-              <p className="text-[10px] text-[#1a2235]/40 font-medium tracking-widest uppercase leading-relaxed">
-                AI FDE Product Manager &nbsp;·&nbsp; UX Engineer & Designer at Google
+              <p className="text-[13px] font-medium text-[#1a2235]/50 mb-4">Principal AI Product Manager</p>
+              <p className="text-[15px] font-bold text-[#1a2235] leading-snug mb-2">
+                AI is accelerating how we build. My strength is accelerating how we determine what to build.
+              </p>
+              <p className="text-[13px] text-[#1a2235]/55 leading-relaxed">
+                Exploring, building and growing AI products across consumer and enterprise markets.
               </p>
             </div>
 
-            {/* Bio */}
-            <p className="text-sm text-[#1a2235]/60 leading-relaxed">
-              I came from UX and moved into PM as the line between design and product
-              decisions got blurry — I wanted to be in the room earlier, shaping what
-              gets built. Now I build and ship AI agents for SAP&apos;s enterprise clients —
-              real deployments, real workflows, real people using them every day.
-            </p>
+            {/* Work history */}
+            <div className="flex flex-col gap-5 mb-8">
+
+              {/* SAP */}
+              <div>
+                <div className="flex gap-3 items-start mb-2">
+                  <div className="shrink-0 w-9 h-9 rounded overflow-hidden">
+                    <svg viewBox="0 0 190 90" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
+                      <defs><linearGradient id="sapGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stopColor="#00ADEF"/><stop offset="100%" stopColor="#0070C0"/></linearGradient></defs>
+                      <rect width="190" height="90" fill="url(#sapGrad)"/>
+                      <polygon points="130,0 190,0 190,90" fill="white" opacity="0.9"/>
+                      <text x="12" y="72" fontSize="72" fontWeight="bold" fontFamily="Arial, sans-serif" fill="white">SAP</text>
+                    </svg>
+                  </div>
+                  <div>
+                    <p className="text-[13px] font-semibold text-[#1a2235] leading-tight">SAP</p>
+                    <p className="text-[12px] text-[#1a2235]/50">Full-time · 1 yr 7 mos</p>
+                  </div>
+                </div>
+                {/* Sub-roles with dot + line */}
+                <div className="ml-[48px] flex flex-col">
+                  <div className="flex gap-3">
+                    <div className="flex flex-col items-center">
+                      <div className="w-2 h-2 rounded-full bg-[#1a2235]/30 mt-1 shrink-0" />
+                      <div className="w-px flex-1 bg-[#1a2235]/15 mt-1" />
+                    </div>
+                    <div className="pb-4">
+                      <div className="flex items-center justify-between gap-4">
+                        <p className="text-[13px] font-semibold text-[#1a2235] leading-tight">Principal AI Product Manager - FDE</p>
+                        <span className="text-[11px] text-[#1a2235]/50 border border-[#1a2235]/20 px-2 py-0.5 rounded shrink-0">Present</span>
+                      </div>
+                      <p className="text-[12px] text-[#1a2235]/50 mt-0.5">May 2026 - Present · 7 mos</p>
+                      <p className="text-[12px] text-[#1a2235]/60 mt-1">Made a transition from FDE product designer to FDE product manager.</p>
+                    </div>
+                  </div>
+                  <div className="flex gap-3">
+                    <div className="flex flex-col items-center">
+                      <div className="w-2 h-2 rounded-full bg-[#1a2235]/30 mt-1 shrink-0" />
+                    </div>
+                    <div className="pb-2">
+                      <p className="text-[13px] font-semibold text-[#1a2235] leading-tight">Principal AI Product Designer - FDE</p>
+                      <p className="text-[12px] text-[#1a2235]/50 mt-0.5">May 2025 - May 2026 · 1 yr 1 mo</p>
+                      <p className="text-[12px] text-[#1a2235]/50">San Francisco Bay Area</p>
+                      <p className="text-[12px] text-[#1a2235]/60 mt-1">· Supporting FDE clients</p>
+                      <p className="text-[12px] text-[#1a2235]/60">· Built FDE Build Kit that runs on Claude code using skills and agent harnessing…</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="border-t border-[#1a2235]/8" />
+
+              {/* Google */}
+              <div className="flex gap-3 items-start">
+                <div className="shrink-0 w-9 h-9 rounded-lg bg-white border border-[#1a2235]/10 flex items-center justify-center overflow-hidden">
+                  <svg viewBox="0 0 48 48" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+                    <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+                    <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+                    <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+                    <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+                    <path fill="none" d="M0 0h48v48H0z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p className="text-[13px] font-semibold text-[#1a2235] leading-tight">AI UX Engineer @ Google Ai Labs</p>
+                  <p className="text-[12px] text-[#1a2235]/50">Google</p>
+                  <p className="text-[12px] text-[#1a2235]/50">Oct 2024 - May 2025 · 8 mos</p>
+                  <p className="text-[12px] text-[#1a2235]/50">San Francisco Bay Area</p>
+                  <p className="text-[12px] text-[#1a2235]/60 mt-1">· Worked on Mixboard (Global Launch) → automated early visual exploration so creatives could focus on direction…</p>
+                </div>
+              </div>
+
+              <div className="border-t border-[#1a2235]/8" />
+
+              {/* Ceeya */}
+              <div className="flex gap-3 items-start">
+                <div className="shrink-0 w-9 h-9 rounded bg-[#1a2235] flex items-center justify-center">
+                  <span className="text-white text-[11px] font-bold">C</span>
+                </div>
+                <div>
+                  <p className="text-[13px] font-semibold text-[#1a2235] leading-tight">Head of Design &amp; CoFounder</p>
+                  <p className="text-[12px] text-[#1a2235]/50">Ceeya Inc.</p>
+                  <p className="text-[12px] text-[#1a2235]/50">Jan 2021 - Jan 2024 · 3 yrs 1 mo</p>
+                  <p className="text-[12px] text-[#1a2235]/60 mt-1">· Led design efforts for platform serving 5,000+ solopreneurs, resulting in $1M+ revenue</p>
+                  <p className="text-[12px] text-[#1a2235]/60">· Secured $1M Seed Funding and achieved 4th ranking on Product Hunt, Top 200 on TechCrunch</p>
+                </div>
+              </div>
+
+              <div className="border-t border-[#1a2235]/8" />
+
+              {/* Google (earlier roles) */}
+              <div>
+                <div className="flex gap-3 items-start mb-2">
+                  <div className="shrink-0 w-9 h-9 rounded-lg bg-white border border-[#1a2235]/10 flex items-center justify-center overflow-hidden">
+                    <svg viewBox="0 0 48 48" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+                      <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+                      <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+                      <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+                      <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+                      <path fill="none" d="M0 0h48v48H0z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <p className="text-[13px] font-semibold text-[#1a2235] leading-tight">Google</p>
+                    <p className="text-[12px] text-[#1a2235]/50">3 yrs 8 mos</p>
+                  </div>
+                </div>
+                <div className="ml-[48px] flex flex-col">
+                  <div className="flex gap-3">
+                    <div className="flex flex-col items-center">
+                      <div className="w-2 h-2 rounded-full bg-[#1a2235]/30 mt-1 shrink-0" />
+                      <div className="w-px flex-1 bg-[#1a2235]/15 mt-1" />
+                    </div>
+                    <div className="pb-4">
+                      <p className="text-[13px] font-semibold text-[#1a2235] leading-tight">NBU - Future of Jobs</p>
+                      <p className="text-[12px] text-[#1a2235]/50 mt-0.5">May 2019 - Jan 2021 · 1 yr 9 mos</p>
+                      <p className="text-[12px] text-[#1a2235]/50">SF &amp; India</p>
+                      <p className="text-[12px] text-[#1a2235]/60 mt-1">How might we help the NBU markets with the Google technologies?</p>
+                    </div>
+                  </div>
+                  <div className="flex gap-3">
+                    <div className="flex flex-col items-center">
+                      <div className="w-2 h-2 rounded-full bg-[#1a2235]/30 mt-1 shrink-0" />
+                    </div>
+                    <div className="pb-2">
+                      <p className="text-[13px] font-semibold text-[#1a2235] leading-tight">UX Design - Google Support</p>
+                      <p className="text-[12px] text-[#1a2235]/50 mt-0.5">Jun 2017 - May 2019 · 2 yrs</p>
+                      <p className="text-[12px] text-[#1a2235]/60 mt-1">How might we solve the customer&apos;s frustrations with the Google technologies?</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="border-t border-[#1a2235]/8" />
+
+              {/* Techstars */}
+              <div className="flex gap-3 items-start">
+                <div className="shrink-0 w-9 h-9 rounded bg-black flex items-center justify-center overflow-hidden">
+                  <span className="text-white text-[9px] font-bold tracking-tight">techstars.</span>
+                </div>
+                <div>
+                  <p className="text-[13px] font-semibold text-[#1a2235] leading-tight">Design Mentor</p>
+                  <p className="text-[12px] text-[#1a2235]/50">Techstars · Seasonal</p>
+                  <p className="text-[12px] text-[#1a2235]/50">Mar 2024 - May 2026 · 2 yrs 3 mos</p>
+                  <p className="text-[12px] text-[#1a2235]/50">San Francisco, California, United States · On-site</p>
+                  <p className="text-[12px] text-[#1a2235]/60 mt-1">· Mentoring 4 AI Techstars startups monthly goal setting and check up meetings to improve UX KPI and set design standards….</p>
+                </div>
+              </div>
+
+              <div className="border-t border-[#1a2235]/8" />
+
+              {/* Rabbit VC */}
+              <div className="flex gap-3 items-start">
+                <div className="shrink-0 w-9 h-9 rounded bg-[#f0f1f3] border border-[#1a2235]/10 flex items-center justify-center">
+                  <span className="text-[10px] text-[#1a2235]/40 font-medium">RVC</span>
+                </div>
+                <div>
+                  <p className="text-[13px] font-semibold text-[#1a2235] leading-tight">Design Partner</p>
+                  <p className="text-[12px] text-[#1a2235]/50">Rabbit VC · Seasonal</p>
+                  <p className="text-[12px] text-[#1a2235]/50">Mar 2024 - Mar 2025 · 1 yr 1 mo</p>
+                  <p className="text-[12px] text-[#1a2235]/50">Los Angeles Metropolitan Area · Remote</p>
+                </div>
+              </div>
+
+            </div>
 
             {/* Social links */}
             <div className="flex items-center gap-4 mt-4">
@@ -204,32 +372,6 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Nav menu */}
-          <nav className="mb-8">
-            <div className="divide-y divide-[#1a2235]/8">
-              {[
-                { label: "Blog", emoji: "✍️" },
-                { label: "Past Projects", emoji: "🏗️" },
-                { label: "Side Projects", emoji: "🔧" },
-                { label: "Creatives", emoji: "🎨" },
-              ].map(({ label, emoji }) => (
-                <button
-                  key={label}
-                  onClick={() => setActive(active === label ? "All" : label)}
-                  className={`w-full text-left py-3 text-sm font-medium transition-colors cursor-pointer flex items-center gap-2 ${
-                    active === label
-                      ? "text-[#1a2235]"
-                      : "text-[#1a2235]/40 hover:text-[#1a2235]/70"
-                  }`}
-                >
-                  <span>{emoji}</span>
-                  <span>{label}</span>
-                  {active === label && <span className="ml-auto text-xs">→</span>}
-                </button>
-              ))}
-            </div>
-          </nav>
-
           {/* Footer */}
           <div>
             <p className="text-[10px] text-[#1a2235]/20 tracking-widest uppercase">Seoul · 2026</p>
@@ -237,46 +379,319 @@ export default function Home() {
         </div>
       </div>
 
-      {/* RIGHT — menu or notepad */}
-      <div className="w-full lg:w-[70%] relative bg-[#f0f1f3] overflow-hidden">
+      {/* RIGHT — home menu, entries list, or notepad */}
+      <div className="w-full lg:w-[70%] relative bg-[#f0f1f3] overflow-hidden flex flex-col">
 
-        {/* Menu view */}
-        {!selected && (
-          <div className="h-full overflow-y-auto px-8 py-12 lg:px-10">
-            {/* Doodle pattern behind */}
-            <div className="absolute inset-0 pointer-events-none">
-              <DoodlePattern />
+        {/* Top nav bar — only when browsing, not viewing content */}
+        {!iframeSrc && !selected && (
+          <div className="shrink-0 px-8 lg:px-10 pt-8 pb-0">
+            <nav className="flex items-center gap-6 border-b border-[#1a2235]/10 pb-5">
+            <button
+              onClick={() => { setActive(null); setView("home"); setSelected(null); setIframeSrc(null); }}
+              className={`text-[13px] transition-colors cursor-pointer pb-0.5 ${!active && view === "home" && !selected && !iframeSrc ? "text-[#1a2235] border-b-2 border-[#1a2235] font-medium" : "text-[#1a2235]/40 hover:text-[#1a2235]/70"}`}
+              style={{ fontFamily: "var(--font-inter)" }}
+            >
+              Home
+            </button>
+            <button
+              onClick={() => { setActive("Past Projects"); setView("home"); setSelected(null); setIframeSrc(null); }}
+              className={`text-[13px] transition-colors cursor-pointer pb-0.5 ${active === "Past Projects" ? "text-[#1a2235] border-b-2 border-[#1a2235] font-medium" : "text-[#1a2235]/40 hover:text-[#1a2235]/70"}`}
+              style={{ fontFamily: "var(--font-inter)" }}
+            >
+              Case Studies
+            </button>
+            <button
+              onClick={() => { setActive("Blog"); setView("home"); setSelected(null); setIframeSrc(null); }}
+              className={`text-[13px] transition-colors cursor-pointer pb-0.5 ${active === "Blog" ? "text-[#1a2235] border-b-2 border-[#1a2235] font-medium" : "text-[#1a2235]/40 hover:text-[#1a2235]/70"}`}
+              style={{ fontFamily: "var(--font-inter)" }}
+            >
+              Blog
+            </button>
+            <button
+              onClick={() => { setActive(null); setView("about"); setSelected(null); setIframeSrc(null); }}
+              className={`text-[13px] transition-colors cursor-pointer pb-0.5 ${view === "about" ? "text-[#1a2235] border-b-2 border-[#1a2235] font-medium" : "text-[#1a2235]/40 hover:text-[#1a2235]/70"}`}
+              style={{ fontFamily: "var(--font-inter)" }}
+            >
+              About Me
+            </button>
+          </nav>
+          </div>
+        )}
+
+        {/* Home — editorial magazine view */}
+        {!active && view === "home" && !selected && !iframeSrc && (
+          <div className="flex-1 overflow-y-auto" style={{ background: "#faf9f6" }}>
+            <div style={{ maxWidth: "760px", padding: "48px 40px 80px" }}>
+
+              {/* Masthead */}
+              <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", marginBottom: "40px" }}>
+                <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600 }}>Featured</p>
+                <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98" }}>November 2026</p>
+              </div>
+
+              {/* Hero — Rio Tinto */}
+              <button
+                onClick={() => openEntry(entries.find(e => e.href === "/work/rio-tinto-tasklist-agent")!)}
+                className="group w-full text-left cursor-pointer"
+                style={{ display: "block", paddingBottom: "40px", marginBottom: "0", borderBottom: "1px solid #d8d7d0" }}
+              >
+                <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "16px" }}>Product Case Study · Rio Tinto</p>
+                <h2 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(32px, 5vw, 52px)", lineHeight: 1.08, letterSpacing: "-0.045em", color: "#20211e", marginBottom: "16px" }}>
+                  When maintenance plans stop reflecting reality.
+                </h2>
+                <p style={{ fontFamily: "var(--font-inter)", fontSize: "17px", lineHeight: 1.6, color: "#66675f", maxWidth: "600px", marginBottom: "20px" }}>
+                  How we built an AI agent to identify and correct outdated maintenance plans at Rio Tinto&apos;s Yarwun alumina refinery.
+                </p>
+                <p style={{ fontFamily: "var(--font-inter)", fontSize: "12px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a09f98" }}>Read case study →</p>
+              </button>
+
+              {/* Secondary — 2 col */}
+              <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0", borderBottom: "1px solid #d8d7d0" }}>
+                <button
+                  onClick={() => openEntry(entries.find(e => e.href === "/work/pge-grid-interconnection")!)}
+                  className="group text-left cursor-pointer"
+                  style={{ padding: "32px 24px 32px 0", borderRight: "1px solid #d8d7d0" }}
+                >
+                  <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "12px" }}>Case Study · PG&amp;E</p>
+                  <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(18px, 2.5vw, 24px)", lineHeight: 1.2, letterSpacing: "-0.03em", color: "#20211e", marginBottom: "10px" }}>
+                    Grid Interconnection Intelligence
+                  </h3>
+                  <p style={{ fontFamily: "var(--font-inter)", fontSize: "13px", lineHeight: 1.6, color: "#66675f" }}>
+                    Six AI agents for California&apos;s clean energy interconnection backlog.
+                  </p>
+                </button>
+
+                <button
+                  onClick={() => openEntry(entries.find(e => e.href === "/work/google-mixboard")!)}
+                  className="group text-left cursor-pointer"
+                  style={{ padding: "32px 0 32px 24px" }}
+                >
+                  <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "12px" }}>Case Study · Google Labs</p>
+                  <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(18px, 2.5vw, 24px)", lineHeight: 1.2, letterSpacing: "-0.03em", color: "#20211e", marginBottom: "10px" }}>
+                    Building Mixboard
+                  </h3>
+                  <p style={{ fontFamily: "var(--font-inter)", fontSize: "13px", lineHeight: 1.6, color: "#66675f" }}>
+                    An experimental AI visual concepting canvas. Shipped Sep 2025, closed Sep 2026.
+                  </p>
+                </button>
+              </div>
+
+              {/* Latest writing */}
+              <div>
+                <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, padding: "24px 0 0", marginBottom: "0" }}>Latest writing</p>
+                {entries.filter(e => e.tag === "Blog").map((e) => (
+                  <button
+                    key={e.title}
+                    onClick={() => openEntry(e)}
+                    className="group w-full text-left cursor-pointer"
+                    style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: "24px", padding: "20px 0", borderTop: "1px solid #d8d7d0" }}
+                  >
+                    <div>
+                      <p className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "18px", lineHeight: 1.3, letterSpacing: "-0.02em", color: "#20211e", marginBottom: "4px" }}>{e.title}</p>
+                      <p style={{ fontFamily: "var(--font-inter)", fontSize: "12px", color: "#a09f98" }}>{e.date}</p>
+                    </div>
+                    <span className="shrink-0 group-hover:opacity-50 transition-opacity" style={{ color: "#66675f", fontSize: "16px" }}>→</span>
+                  </button>
+                ))}
+              </div>
+
             </div>
+          </div>
+        )}
 
-            <div className="relative z-10">
-              {/* Entries */}
-              <div className="divide-y divide-[#1a2235]/8">
+        {/* About Me */}
+        {view === "about" && !active && !selected && !iframeSrc && (
+          <div className="flex-1 overflow-y-auto" style={{ background: "#faf9f6", color: "#20211e" }}>
+            <div className="px-10 lg:px-14 pt-14 pb-20 max-w-3xl">
+
+              {/* Header */}
+              <div className="pb-14">
+                <p className="text-[11px] tracking-[0.19em] uppercase mb-5" style={{ color: "#66675f", fontFamily: "var(--font-inter)", fontWeight: 600 }}>About me / AI Product Management</p>
+                <h1 className="mb-6" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(36px, 6vw, 64px)", lineHeight: 1.08, letterSpacing: "-0.045em", color: "#20211e" }}>
+                  I build AI products that bring out the best in people.
+                </h1>
+                <p style={{ fontFamily: "var(--font-inter)", fontSize: "19px", lineHeight: 1.55, color: "#66675f", maxWidth: "680px" }}>
+                  I believe AI should free people from mundane, repetitive work so they can focus on what they do best — creating, innovating, and exercising human judgment.
+                </p>
+              </div>
+
+              {/* Section 01 — Background */}
+              <div className="py-14" style={{ borderTop: "1px solid #d8d7d0" }}>
+                <p className="text-[11px] tracking-[0.19em] uppercase mb-3" style={{ color: "#66675f", fontFamily: "var(--font-inter)", fontWeight: 600 }}>01 / My background</p>
+                <h2 className="mb-6" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(26px, 4vw, 42px)", lineHeight: 1.08, letterSpacing: "-0.045em" }}>
+                  Three backgrounds.<br />One fundamental question.
+                </h2>
+                <p className="mb-4" style={{ fontFamily: "var(--font-inter)", fontSize: "16px", lineHeight: 1.65, color: "#66675f", maxWidth: "680px" }}>
+                  I&apos;m a Principal AI Product Manager in SAP&apos;s Forward Deployed Engineering organization, with three distinct professional backgrounds: UX Engineering and Design at Google, Product Management at SAP, and entrepreneurship as a VC-backed startup founder.
+                </p>
+                <p className="mb-6" style={{ fontFamily: "var(--font-inter)", fontSize: "16px", lineHeight: 1.65, color: "#66675f", maxWidth: "680px" }}>
+                  As AI accelerates how we build products, I believe the greater challenge is deciding what is worth building.
+                </p>
+                <blockquote className="my-8 pl-6" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(26px, 4vw, 42px)", lineHeight: 1.08, letterSpacing: "-0.045em", borderLeft: "2px solid #52634b", margin: "32px 0" }}>
+                  What do we need to build?
+                </blockquote>
+                <p className="mb-8" style={{ fontFamily: "var(--font-inter)", fontSize: "16px", lineHeight: 1.65, color: "#66675f", maxWidth: "680px" }}>
+                  Each of my experiences helps me answer that question from a different perspective.
+                </p>
+
+                {/* Triangle diagram 1 */}
+                <div className="mb-8" style={{ background: "#f0efe9", padding: "24px 18px 16px" }}>
+                  <svg viewBox="0 0 700 410" role="img" style={{ display: "block", width: "100%", height: "auto", maxWidth: "660px", margin: "0 auto" }}>
+                    <g fill="none" stroke="#85877d"><path d="M350 92 565 324 135 324Z"/><path d="M350 92V247M135 324 350 247 565 324" strokeDasharray="3 5"/></g>
+                    <g fill="#20211e"><circle cx="350" cy="92" r="4"/><circle cx="135" cy="324" r="4"/><circle cx="565" cy="324" r="4"/></g>
+                    <g textAnchor="middle" fill="#20211e" fontFamily="Georgia,serif" fontSize="24"><text x="350" y="58">UX Engineering</text><text x="135" y="365">Product Management</text><text x="565" y="365">Entrepreneurship</text></g>
+                    <g textAnchor="middle" fill="#66675f" fontFamily="Arial,sans-serif" fontSize="11" letterSpacing="2"><text x="350" y="29">GOOGLE</text><text x="135" y="342">SAP</text><text x="565" y="342">STARTUP</text></g>
+                    <g textAnchor="middle" fill="#66675f" fontFamily="Arial,sans-serif" fontSize="13"><text x="350" y="78">Build &amp; validate</text><text x="135" y="385">Align &amp; prioritize</text><text x="565" y="385">Discover &amp; commercialize</text></g>
+                    <circle cx="350" cy="247" r="88" fill="#242720"/>
+                    <g fill="#faf9f6" textAnchor="middle" fontFamily="Georgia,serif" fontSize="25"><text x="350" y="222">What do</text><text x="350" y="252">we need</text><text x="350" y="282">to build?</text></g>
+                  </svg>
+                  <div className="flex justify-between pt-3" style={{ borderTop: "1px solid #d8d7d0", fontFamily: "var(--font-inter)", fontSize: "10px", letterSpacing: "0.15em", textTransform: "uppercase", color: "#66675f" }}>
+                    <span>Three experiences. One purpose.</span><span>Fig. 01</span>
+                  </div>
+                </div>
+
+                {/* Three pillars */}
+                <div className="grid grid-cols-3 gap-6 mt-8">
+                  {[
+                    { num: "01 / GOOGLE", title: "Build to validate.", body: "My UX engineering background enables me to turn ideas into functional prototypes with real data, test them with users and validate business opportunities before committing significant engineering resources." },
+                    { num: "02 / SAP", title: "Align to execute.", body: "Working in a complex enterprise organization has taught me to align engineering, UX and product leadership through prototypes, storytelling and evidence — turning individual ideas into shared product direction." },
+                    { num: "03 / STARTUP", title: "Build with customers.", body: "As a founder, I had to sell my products, build customer relationships and translate their needs into features people would pay for. I establish a regular cadence with users, involve them in development and help them become product champions." },
+                  ].map(({ num, title, body }) => (
+                    <div key={num} className="pt-4" style={{ borderTop: "1px solid #d8d7d0" }}>
+                      <p className="mb-3" style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#66675f" }}>{num}</p>
+                      <h3 className="mb-3" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "20px", lineHeight: 1.15, letterSpacing: "-0.03em" }}>{title}</h3>
+                      <p style={{ fontFamily: "var(--font-inter)", fontSize: "14px", lineHeight: 1.65, color: "#66675f" }}>{body}</p>
+                    </div>
+                  ))}
+                </div>
+
+                <blockquote className="mt-10" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(24px, 3.5vw, 38px)", lineHeight: 1.15, letterSpacing: "-0.045em", borderLeft: "2px solid #52634b", paddingLeft: "24px" }}>
+                  AI is accelerating how we build.<br />My strength is accelerating how we determine <em style={{ color: "#52634b" }}>what to build.</em>
+                </blockquote>
+              </div>
+
+              {/* Section 02 — Methodology */}
+              <div className="py-14" style={{ borderTop: "1px solid #d8d7d0" }}>
+                <p className="text-[11px] tracking-[0.19em] uppercase mb-3" style={{ color: "#66675f", fontFamily: "var(--font-inter)", fontWeight: 600 }}>02 / My methodology</p>
+                <h2 className="mb-4" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(26px, 4vw, 42px)", lineHeight: 1.08, letterSpacing: "-0.045em" }}>
+                  How I work.
+                </h2>
+                <p className="mb-8" style={{ fontFamily: "var(--font-inter)", fontSize: "19px", lineHeight: 1.55, color: "#66675f", maxWidth: "680px" }}>
+                  I focus on three things to discover, validate and deliver business value — together with the team and our customers.
+                </p>
+
+                {/* Triangle diagram 2 */}
+                <div className="mb-8" style={{ background: "#f0efe9", padding: "24px 18px 16px" }}>
+                  <svg viewBox="0 0 700 410" role="img" style={{ display: "block", width: "100%", height: "auto", maxWidth: "660px", margin: "0 auto" }}>
+                    <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 6 3 0 6" fill="none" stroke="#52634b"/></marker></defs>
+                    <path d="M350 92 565 324 135 324Z" fill="none" stroke="#85877d"/>
+                    <path d="M350 92V247M135 324 350 247 565 324" fill="none" stroke="#85877d" strokeDasharray="3 5"/>
+                    <g stroke="#52634b" fill="none" markerEnd="url(#arrow)"><path d="M421 169 469 221"/><path d="M415 324H286"/><path d="M215 238 267 182"/></g>
+                    <g fill="#20211e"><circle cx="350" cy="92" r="4"/><circle cx="135" cy="324" r="4"/><circle cx="565" cy="324" r="4"/></g>
+                    <g textAnchor="middle" fill="#20211e" fontFamily="Georgia,serif" fontSize="24"><text x="350" y="58">Shared context</text><text x="135" y="365">Feedback loops</text><text x="565" y="365">Functional prototypes</text></g>
+                    <g textAnchor="middle" fill="#66675f" fontFamily="Arial,sans-serif" fontSize="11" letterSpacing="2"><text x="350" y="29">01 / DISCOVER</text><text x="135" y="342">03 / EVOLVE</text><text x="565" y="342">02 / VALIDATE</text></g>
+                    <g textAnchor="middle" fill="#66675f" fontFamily="Arial,sans-serif" fontSize="13"><text x="350" y="78">Knowledge · Strategy · Alignment</text><text x="135" y="385">Users · Evidence · Outcomes</text><text x="565" y="385">Real data · Feasibility · Speed</text></g>
+                    <circle cx="350" cy="247" r="88" fill="#242720"/>
+                    <g fill="#faf9f6" textAnchor="middle" fontFamily="Georgia,serif" fontSize="32"><text x="350" y="242">Business</text><text x="350" y="278">value.</text></g>
+                  </svg>
+                  <div className="flex justify-between pt-3" style={{ borderTop: "1px solid #d8d7d0", fontFamily: "var(--font-inter)", fontSize: "10px", letterSpacing: "0.15em", textTransform: "uppercase", color: "#66675f" }}>
+                    <span>Product development framework</span><span>Fig. 02</span>
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-3 gap-6 mt-8">
+                  {[
+                    { num: "01 / DISCOVER", title: "Build shared context.", body: "Create a living knowledge hub accessible to humans and AI. Bring together domain expertise, customer insights and technical knowledge to collectively identify business opportunities, align priorities and define success." },
+                    { num: "02 / VALIDATE", title: "Prototype with real-world data.", body: "Build functional prototypes within the existing development environment whenever possible. Partner with engineering to integrate real data through APIs or use representative datasets. Validate the product, not just the interface." },
+                    { num: "03 / EVOLVE", title: "Create continuous feedback loops.", body: "Bring users into development early and establish a regular cadence. Enable the entire team to observe user behavior, measure business outcomes and continuously refine product decisions based on evidence." },
+                  ].map(({ num, title, body }) => (
+                    <div key={num} className="pt-4" style={{ borderTop: "1px solid #d8d7d0" }}>
+                      <p className="mb-3" style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#66675f" }}>{num}</p>
+                      <h3 className="mb-3" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "20px", lineHeight: 1.15, letterSpacing: "-0.03em" }}>{title}</h3>
+                      <p style={{ fontFamily: "var(--font-inter)", fontSize: "14px", lineHeight: 1.65, color: "#66675f" }}>{body}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Section 03 — Selected work */}
+              <div className="py-14" style={{ borderTop: "1px solid #d8d7d0" }}>
+                <p className="text-[11px] tracking-[0.19em] uppercase mb-3" style={{ color: "#66675f", fontFamily: "var(--font-inter)", fontWeight: 600 }}>03 / Selected work</p>
+                <h2 className="mb-4" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(26px, 4vw, 42px)", lineHeight: 1.08, letterSpacing: "-0.045em" }}>
+                  Different products.<br />Same mission.
+                </h2>
+                <p className="mb-6" style={{ fontFamily: "var(--font-inter)", fontSize: "16px", lineHeight: 1.65, color: "#66675f", maxWidth: "680px" }}>
+                  Throughout my career, I&apos;ve worked on products across consumer and enterprise markets with a common purpose — amplifying human capabilities.
+                </p>
+                <div>
+                  {[
+                    { name: "Google Mixboard", desc: "Empowering human creativity." },
+                    { name: "SAP FioriWeb", desc: "Empowering people to turn ideas into applications." },
+                    { name: "Ceeya", desc: "Empowering individual entrepreneurs." },
+                    { name: "PG&E", desc: "Empowering informed decision-making." },
+                    { name: "Rio Tinto", desc: "Empowering human expertise and professional judgment." },
+                  ].map(({ name, desc }) => (
+                    <div key={name} className="grid grid-cols-2 gap-5 py-4 items-baseline" style={{ borderTop: "1px solid #d8d7d0" }}>
+                      <h3 style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "22px", letterSpacing: "-0.03em", margin: 0 }}>{name}</h3>
+                      <p style={{ fontFamily: "var(--font-inter)", fontSize: "15px", color: "#66675f", margin: 0 }}>{desc}</p>
+                    </div>
+                  ))}
+                </div>
+                <p className="mt-8" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(22px, 3vw, 32px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}>
+                  Different industries. Different users. The same belief: technology should make people better at what they do.
+                </p>
+              </div>
+
+              {/* Section 04 — What's next */}
+              <div className="py-14" style={{ borderTop: "1px solid #d8d7d0" }}>
+                <p className="text-[11px] tracking-[0.19em] uppercase mb-3" style={{ color: "#66675f", fontFamily: "var(--font-inter)", fontWeight: 600 }}>04 / What&apos;s next</p>
+                <h2 className="mb-4" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(26px, 4vw, 42px)", lineHeight: 1.08, letterSpacing: "-0.045em" }}>
+                  What excites me.
+                </h2>
+                <p className="mb-4" style={{ fontFamily: "var(--font-inter)", fontSize: "16px", lineHeight: 1.65, color: "#66675f", maxWidth: "680px" }}>
+                  I&apos;m drawn to emerging technologies, unexplored opportunities and intellectually curious people.
+                </p>
+                <p className="mb-4" style={{ fontFamily: "var(--font-inter)", fontSize: "16px", lineHeight: 1.65, color: "#66675f", maxWidth: "680px" }}>
+                  I thrive in entrepreneurial environments where speed and innovation are part of everyday work, where ideas are tested rather than debated endlessly, and where the boundaries between product, design and engineering are fluid.
+                </p>
+                <p style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(22px, 3vw, 32px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}>
+                  What excites me most isn&apos;t launching a product. It&apos;s seeing real people use something I helped build — and watching it grow.
+                </p>
+              </div>
+
+            </div>
+          </div>
+        )}
+
+        {/* Entries list view */}
+        {active && !selected && !iframeSrc && (
+          <div className="flex-1 overflow-y-auto" style={{ background: "#faf9f6" }}>
+            <div style={{ maxWidth: "760px", padding: "48px 40px 80px" }}>
+              {/* Section heading */}
+              <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, marginBottom: "12px" }}>{active}</p>
+              <h2 style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(28px, 4vw, 44px)", lineHeight: 1.08, letterSpacing: "-0.045em", color: "#20211e", marginBottom: "48px" }}>
+                {active === "Past Projects" && "Selected work."}
+                {active === "Blog" && "Writing."}
+                {active === "Side Projects" && "Side projects."}
+                {active === "Creatives" && "Creatives."}
+              </h2>
+              <div>
                 {filtered.map((e) => (
                   <button
                     key={e.title}
-                    onClick={() => {
-                      if (e.href && e.href !== "#") {
-                        window.location.href = e.href;
-                      } else {
-                        setSelected(e);
-                      }
-                    }}
-                    className="group w-full text-left block py-6 hover:bg-[#1a2235]/[0.03] -mx-3 px-3 transition-colors cursor-pointer"
+                    onClick={() => openEntry(e)}
+                    className="group w-full text-left cursor-pointer"
+                    style={{ display: "block", padding: "24px 0", borderTop: "1px solid #d8d7d0" }}
                   >
-                    <div className="flex items-start justify-between gap-4">
+                    <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: "24px" }}>
                       <div>
-                        <div className="flex items-center gap-2 mb-2">
-                          <span className={`text-xs font-medium px-2 py-0.5 rounded-full ${tagColors[e.tag]}`}>
-                            {e.tag}
-                          </span>
-                          <span className="text-xs text-[#1a2235]/25">{e.date}</span>
-                        </div>
-                        <h2 className="text-lg font-bold text-[#1a2235] mb-1 group-hover:opacity-60 transition-opacity">
+                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "8px" }}>{e.date}</p>
+                        <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(18px, 2.5vw, 24px)", lineHeight: 1.2, letterSpacing: "-0.03em", color: "#20211e", marginBottom: "8px" }}>
                           {e.title}
-                        </h2>
-                        <p className="text-xs text-[#1a2235]/45 leading-relaxed">{e.description}</p>
+                        </h3>
+                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "14px", lineHeight: 1.6, color: "#66675f", maxWidth: "560px" }}>{e.description}</p>
                       </div>
-                      <span className="text-[#1a2235]/30 opacity-0 group-hover:opacity-100 transition-opacity text-sm shrink-0 mt-1">→</span>
+                      <span className="shrink-0 group-hover:opacity-60 transition-opacity" style={{ color: "#66675f", fontSize: "18px" }}>→</span>
                     </div>
                   </button>
                 ))}
@@ -287,8 +702,7 @@ export default function Home() {
 
         {/* Notepad view */}
         {selected && (
-          <div
-            className="h-full overflow-y-auto bg-white"
+          <div className="flex-1 overflow-y-auto bg-white"
             style={{
               backgroundImage: "repeating-linear-gradient(transparent, transparent 27px, #e8eaf0 27px, #e8eaf0 28px)",
               backgroundPositionY: "48px",
@@ -300,10 +714,10 @@ export default function Home() {
             <div className="relative px-20 pt-10 pb-16">
               {/* Close */}
               <button
-                onClick={() => setSelected(null)}
-                className="absolute top-5 right-5 text-[#1a2235]/25 hover:text-[#1a2235]/60 transition-colors text-xs tracking-widest cursor-pointer"
+                onClick={goBack}
+                className="text-xs text-[#1a2235]/40 hover:text-[#1a2235] transition-colors tracking-widest uppercase mb-8 cursor-pointer block"
               >
-                ✕ close
+                ← Back
               </button>
 
               {/* Meta */}
@@ -328,6 +742,26 @@ export default function Home() {
                 ))}
               </div>
             </div>
+          </div>
+        )}
+
+        {/* Iframe view — case studies and blog pages */}
+        {iframeSrc && (
+          <div className="flex-1 flex flex-col overflow-hidden">
+            <div className="shrink-0 px-8 lg:px-10 pt-6 pb-3">
+              <button
+                onClick={goBack}
+                className="text-xs text-[#1a2235]/40 hover:text-[#1a2235] transition-colors tracking-widest uppercase cursor-pointer"
+                style={{ fontFamily: "var(--font-inter)" }}
+              >
+                ← Back
+              </button>
+            </div>
+            <iframe
+              src={iframeSrc}
+              className="flex-1 w-full border-0"
+              title="content"
+            />
           </div>
         )}
       </div>
