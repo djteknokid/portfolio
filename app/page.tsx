@@ -501,64 +501,13 @@ export default function Home() {
                   </button>
                 </div>
 
-                {/* RIGHT COL — case studies + latest writing (collapsed only) / secondary 2-col + writing (open) */}
+                {/* RIGHT COL — latest writing (collapsed only) */}
                 {!leftOpen ? (
                   <div style={{ paddingLeft: "48px" }}>
 
-                    {/* Case studies stacked */}
-                    <button
-                      onClick={() => openEntry(entries.find(e => e.href === "/work/rio-tinto-tasklist-agent")!)}
-                      className="group w-full text-left cursor-pointer"
-                      style={{ display: "block", padding: "40px 0 32px", borderBottom: "1px solid #d8d7d0" }}
-                    >
-                      <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "12px" }}>
-                        <span style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontSize: "13px", fontWeight: 700, color: "#c0392b", letterSpacing: "-0.02em" }}>RT</span>
-                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98" }}>Case Study · Rio Tinto</p>
-                      </div>
-                      <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "22px", lineHeight: 1.2, letterSpacing: "-0.03em", color: "#20211e", marginBottom: "10px" }}>
-                        Tasklist Management Agent
-                      </h3>
-                      <p style={{ fontFamily: "var(--font-inter)", fontSize: "13px", lineHeight: 1.6, color: "#66675f" }}>
-                        AI agent for maintenance variance detection at Yarwun alumina refinery.
-                      </p>
-                    </button>
-                    <button
-                      onClick={() => openEntry(entries.find(e => e.href === "/work/pge-grid-interconnection")!)}
-                      className="group w-full text-left cursor-pointer"
-                      style={{ display: "block", padding: "32px 0", borderBottom: "1px solid #d8d7d0" }}
-                    >
-                      <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "12px" }}>
-                        <Image src="/logo-pge.png" alt="PG&E" width={28} height={28} style={{ width: "28px", height: "28px", objectFit: "contain" }} />
-                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98" }}>Case Study · PG&amp;E</p>
-                      </div>
-                      <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "22px", lineHeight: 1.2, letterSpacing: "-0.03em", color: "#20211e", marginBottom: "10px" }}>
-                        Grid Interconnection Intelligence
-                      </h3>
-                      <p style={{ fontFamily: "var(--font-inter)", fontSize: "13px", lineHeight: 1.6, color: "#66675f" }}>
-                        Six AI agents for California&apos;s clean energy interconnection backlog.
-                      </p>
-                    </button>
-
-                    <button
-                      onClick={() => openEntry(entries.find(e => e.href === "/work/google-mixboard")!)}
-                      className="group w-full text-left cursor-pointer"
-                      style={{ display: "block", padding: "32px 0", borderBottom: "1px solid #d8d7d0" }}
-                    >
-                      <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "12px" }}>
-                        <Image src="/logo-google.png" alt="Google" width={28} height={28} style={{ width: "28px", height: "28px", objectFit: "contain" }} />
-                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98" }}>Case Study · Google Labs</p>
-                      </div>
-                      <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "22px", lineHeight: 1.2, letterSpacing: "-0.03em", color: "#20211e", marginBottom: "10px" }}>
-                        Building Mixboard
-                      </h3>
-                      <p style={{ fontFamily: "var(--font-inter)", fontSize: "13px", lineHeight: 1.6, color: "#66675f" }}>
-                        An experimental AI visual concepting canvas. Shipped Sep 2025, closed Sep 2026.
-                      </p>
-                    </button>
-
                     {/* Latest writing */}
                     <div>
-                      <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, padding: "24px 0 0", marginBottom: "0" }}>Latest writing</p>
+                      <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, padding: "40px 0 0", marginBottom: "0" }}>Latest writing</p>
                       {entries.filter(e => e.tag === "Blog").map((e) => (
                         <button
                           key={e.title}
@@ -583,61 +532,9 @@ export default function Home() {
 
               </div>
 
-              {/* When panel open: secondary 2-col + writing below hero */}
+              {/* When panel open: writing below hero */}
               {leftOpen && (
                 <>
-                  {/* Secondary — 3 col */}
-                  <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: "0", borderBottom: "1px solid #d8d7d0" }}>
-                    <button
-                      onClick={() => openEntry(entries.find(e => e.href === "/work/rio-tinto-tasklist-agent")!)}
-                      className="group text-left cursor-pointer"
-                      style={{ padding: "32px 24px 32px 0", borderRight: "1px solid #d8d7d0" }}
-                    >
-                      <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "12px" }}>
-                        <span style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontSize: "13px", fontWeight: 700, color: "#c0392b", letterSpacing: "-0.02em" }}>RT</span>
-                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98" }}>Case Study · Rio Tinto</p>
-                      </div>
-                      <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(16px, 2vw, 20px)", lineHeight: 1.2, letterSpacing: "-0.03em", color: "#20211e", marginBottom: "10px" }}>
-                        Tasklist Management Agent
-                      </h3>
-                      <p style={{ fontFamily: "var(--font-inter)", fontSize: "13px", lineHeight: 1.6, color: "#66675f" }}>
-                        AI agent for maintenance variance detection at Yarwun alumina refinery.
-                      </p>
-                    </button>
-                    <button
-                      onClick={() => openEntry(entries.find(e => e.href === "/work/pge-grid-interconnection")!)}
-                      className="group text-left cursor-pointer"
-                      style={{ padding: "32px 24px", borderRight: "1px solid #d8d7d0" }}
-                    >
-                      <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "12px" }}>
-                        <Image src="/logo-pge.png" alt="PG&E" width={28} height={28} style={{ width: "28px", height: "28px", objectFit: "contain" }} />
-                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98" }}>Case Study · PG&amp;E</p>
-                      </div>
-                      <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(16px, 2vw, 20px)", lineHeight: 1.2, letterSpacing: "-0.03em", color: "#20211e", marginBottom: "10px" }}>
-                        Grid Interconnection Intelligence
-                      </h3>
-                      <p style={{ fontFamily: "var(--font-inter)", fontSize: "13px", lineHeight: 1.6, color: "#66675f" }}>
-                        Six AI agents for California&apos;s clean energy interconnection backlog.
-                      </p>
-                    </button>
-                    <button
-                      onClick={() => openEntry(entries.find(e => e.href === "/work/google-mixboard")!)}
-                      className="group text-left cursor-pointer"
-                      style={{ padding: "32px 0 32px 24px" }}
-                    >
-                      <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "12px" }}>
-                        <Image src="/logo-google.png" alt="Google" width={28} height={28} style={{ width: "28px", height: "28px", objectFit: "contain" }} />
-                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98" }}>Case Study · Google Labs</p>
-                      </div>
-                      <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(16px, 2vw, 20px)", lineHeight: 1.2, letterSpacing: "-0.03em", color: "#20211e", marginBottom: "10px" }}>
-                        Building Mixboard
-                      </h3>
-                      <p style={{ fontFamily: "var(--font-inter)", fontSize: "13px", lineHeight: 1.6, color: "#66675f" }}>
-                        An experimental AI visual concepting canvas. Shipped Sep 2025, closed Sep 2026.
-                      </p>
-                    </button>
-                  </div>
-
                   {/* Latest writing */}
                   <div>
                     <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, padding: "24px 0 0", marginBottom: "0" }}>Latest writing</p>
