@@ -475,10 +475,10 @@ export default function Home() {
         {/* Home — editorial magazine view */}
         {!active && view === "home" && !selected && !iframeSrc && (
           <div className="flex-1 overflow-y-auto" style={{ background: "#faf9f6" }}>
-            <div style={{ maxWidth: leftOpen ? "760px" : "1200px", padding: "48px 40px 80px" }}>
+            <div style={{ padding: "48px 40px 80px" }}>
 
               {/* Two-col when panel collapsed, single col when open */}
-              <div style={{ display: leftOpen ? "block" : "grid", gridTemplateColumns: "1fr 1fr", gap: "0", borderTop: "1px solid #d8d7d0" }}>
+              <div style={{ display: leftOpen ? "block" : "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "0", borderTop: "1px solid #d8d7d0" }}>
 
                 {/* LEFT COL — Hero article */}
                 <div style={{ borderRight: leftOpen ? "none" : "1px solid #d8d7d0", paddingRight: leftOpen ? "0" : "48px" }}>
@@ -511,7 +511,7 @@ export default function Home() {
                 {!leftOpen ? (
                   <div style={{ paddingLeft: "48px" }}>
                     <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, padding: "40px 0 16px" }}>Latest writing</p>
-                    <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "24px" }}>
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "24px" }}>
                       {entries.filter(e => e.tag === "Blog").map((e) => (
                         <button
                           key={e.title}
@@ -541,7 +541,7 @@ export default function Home() {
               {leftOpen && (
                 <>
                   <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, padding: "32px 0 16px", borderTop: "1px solid #d8d7d0" }}>Latest writing</p>
-                  <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "32px" }}>
+                  <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "32px" }}>
                     {entries.filter(e => e.tag === "Blog").map((e) => (
                       <button
                         key={e.title}
@@ -734,9 +734,9 @@ export default function Home() {
         {/* Entries list view */}
         {active && !selected && !iframeSrc && (
           <div className="flex-1 overflow-y-auto" style={{ background: "#faf9f6" }}>
-            <div style={{ maxWidth: "760px", padding: "48px 40px 80px" }}>
+            <div style={{ padding: "48px 40px 80px" }}>
               {active === "Blog" ? (
-                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(260px, 1fr))", gap: "32px" }}>
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "32px" }}>
                   {filtered.map((e) => (
                     <button
                       key={e.title}
