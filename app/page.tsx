@@ -519,7 +519,7 @@ export default function Home() {
                           className="group text-left cursor-pointer"
                           style={{ display: "flex", flexDirection: "column" }}
                         >
-                          <div style={{ aspectRatio: "2/3", overflow: "hidden", marginBottom: "14px", background: "#e8e7e0" }}>
+                          <div style={{ aspectRatio: "1/1", overflow: "hidden", marginBottom: "14px", background: "#e8e7e0" }}>
                             {blogHero[e.href] && (
                               <Image src={blogHero[e.href]} alt="" width={400} height={600} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} className="group-hover:opacity-80 transition-opacity" />
                             )}
@@ -549,7 +549,7 @@ export default function Home() {
                         className="group text-left cursor-pointer"
                         style={{ display: "flex", flexDirection: "column" }}
                       >
-                        <div style={{ aspectRatio: "2/3", overflow: "hidden", marginBottom: "16px", background: "#e8e7e0" }}>
+                        <div style={{ aspectRatio: "1/1", overflow: "hidden", marginBottom: "16px", background: "#e8e7e0" }}>
                           {blogHero[e.href] && (
                             <Image src={blogHero[e.href]} alt="" width={400} height={600} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} className="group-hover:opacity-80 transition-opacity" />
                           )}
@@ -744,7 +744,7 @@ export default function Home() {
                       className="group text-left cursor-pointer"
                       style={{ display: "flex", flexDirection: "column" }}
                     >
-                      <div style={{ aspectRatio: "2/3", overflow: "hidden", marginBottom: "16px", background: "#e8e7e0" }}>
+                      <div style={{ aspectRatio: "1/1", overflow: "hidden", marginBottom: "16px", background: "#e8e7e0" }}>
                         {blogHero[e.href] && (
                           <Image src={blogHero[e.href]} alt="" width={400} height={600} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} className="group-hover:opacity-80 transition-opacity" />
                         )}
