@@ -47,7 +47,7 @@ function BlogPostContent() {
 
         {/* Title */}
         <h1 style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(32px, 5vw, 54px)", lineHeight: 1.08, letterSpacing: "-0.045em", color: "#20211e", marginBottom: "20px" }}>
-          The Hidden Cost of Human-in-the-Loop: Why AI Evaluation Is Work Too
+          Why Human Evaluation Can Become a Bottleneck for Enterprise AI Adoption
         </h1>
         <p style={{ fontFamily: "var(--font-inter)", fontSize: "19px", lineHeight: 1.55, color: "#66675f", marginBottom: "40px", maxWidth: "620px" }}>
           We introduce AI agents to reduce human workload. But the people we&apos;re trying to free from work are often the only ones qualified to evaluate the AI.

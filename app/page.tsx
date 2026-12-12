@@ -16,7 +16,7 @@ type Entry = {
 
 const entries: Entry[] = [
   {
-    title: "The Hidden Cost of Human-in-the-Loop: Why AI Evaluation Is Work Too",
+    title: "Why Human Evaluation Can Become a Bottleneck for Enterprise AI Adoption",
     date: "Dec 2026",
     tag: "Blog",
     description: "We introduce AI agents to reduce human workload. But the people we're trying to free from work are often the only ones qualified to evaluate the AI.",
@@ -492,7 +492,7 @@ export default function Home() {
                       />
                     </div>
                     <h2 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: leftOpen ? "clamp(32px, 5vw, 52px)" : "clamp(24px, 3vw, 36px)", lineHeight: 1.08, letterSpacing: "-0.045em", color: "#20211e", marginBottom: "16px" }}>
-                      The Hidden Cost of Human-in-the-Loop: Why AI Evaluation Is Work Too
+                      Why Human Evaluation Can Become a Bottleneck for Enterprise AI Adoption
                     </h2>
                     <p style={{ fontFamily: "var(--font-inter)", fontSize: "15px", lineHeight: 1.6, color: "#66675f", marginBottom: "20px" }}>
                       We introduce AI agents to reduce human workload. But the people we&apos;re trying to free from work are often the only ones qualified to evaluate the AI.
