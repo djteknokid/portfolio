@@ -1,0 +1,2251 @@
+[
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 0,
+    "topicString": "fishing — Techniques",
+    "currentFocus": null,
+    "priorQuestions": [],
+    "priorTopics": [],
+    "card": {
+      "id": "fishing-techniques-basic-methods",
+      "question": "Can you match these beginner fishing techniques to their descriptions?",
+      "mechanic": "matching",
+      "topic": "fishing",
+      "thumbId": "fishing-basics",
+      "knowledgeReveal": "Each fishing technique can suit different conditions and types of fish: 'Bobber fishing' is ideal for beginners, providing visual cues when fish bite, while 'Bottom fishing' targets species that dwell near the lakebed, and 'Fly fishing' mimics insect patterns on the water surface, requiring more skill. Understanding these options helps beginners choose the right method for their first outing.",
+      "conversationTakeaway": "Bobber fishing is the go-to technique for beginners because it's simple and visually engaging, making it easy to see when a fish is biting.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Bobber fishing",
+          "right": "A technique that uses a floating device to signal when a fish bites."
+        },
+        {
+          "id": "p2",
+          "left": "Bottom fishing",
+          "right": "This technique involves placing bait on the lakebed to catch bottom-dwelling fish."
+        },
+        {
+          "id": "p3",
+          "left": "Fly fishing",
+          "right": "Casting artificial flies that imitate insects to attract fish on the surface."
+        },
+        {
+          "id": "p4",
+          "left": "Trolling",
+          "right": "Pulling baited lines behind a moving boat to catch fish."
+        }
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What basic gear do you need for each fishing technique?",
+        "topic": "fishing gear techniques"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do water conditions affect the choice of fishing technique?",
+        "topic": "fishing water conditions"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What common mistakes do beginners make when starting to fish?",
+        "topic": "beginner fishing mistakes"
+      }
+    ],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 5,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question uses straightforward language and familiar terms, making it accessible for beginners.",
+        "logicalValidity": "Each matching pair is distinct and accurately describes the corresponding fishing technique without overlap.",
+        "engagementCreativity": "The matching mechanic encourages active participation and engagement with the content.",
+        "learningValue": "The reveal provides specific insights about each technique, enhancing understanding of their practical applications.",
+        "intentAlignment": "The question directly addresses the user's focus on beginner fishing techniques and their descriptions.",
+        "nextQuestionQuality": "Each next direction offers a meaningful extension of the topic, encouraging deeper exploration."
+      },
+      "weightedScore": 87,
+      "questionQualityScore": 83,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction builds on the current focus by exploring essential gear, which is crucial for beginners."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This option connects fishing techniques to environmental factors, broadening the learner's understanding."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question addresses common pitfalls, which is valuable for beginners to avoid mistakes."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing each technique in action could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible language for beginners.",
+        "Distinct matching pairs with no overlap.",
+        "Engaging mechanic that promotes active learning.",
+        "Specific and practical insights in the reveal."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding visual aids to enhance the learning experience.",
+      "verdict": "excellent"
+    },
+    "codeScores": {
+      "weightedScore": 87,
+      "questionQualityScore": 86,
+      "journeyQualityScore": 90,
+      "verdict": "excellent"
+    },
+    "discrepancies": [
+      "questionQualityScore: LLM=83 CODE=86"
+    ]
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 1,
+    "topicString": "fishing — fishing gear techniques",
+    "currentFocus": "fishing — Techniques",
+    "priorQuestions": [
+      "Can you match these beginner fishing techniques to their descriptions?"
+    ],
+    "priorTopics": [
+      "fishing — Techniques"
+    ],
+    "card": {
+      "id": "fishing-basic-equipment",
+      "question": "Which essential gear items do you need for a successful fishing trip?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing gear techniques",
+      "thumbId": "fishing-gear-default",
+      "knowledgeReveal": "A basic fishing kit typically includes a fishing rod, reel, line, hooks, and bait. The rod and reel vary based on the type of fishing, but a spinning rod and reel are commonly recommended for beginners due to their ease of use. Understanding these basics helps you prepare for your first fishing outing effectively.",
+      "conversationTakeaway": "A spinning rod and reel are great choices for beginners because they simplify casting and reel retrieval.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fishing rod, reel, line, hooks, and bait"
+        },
+        {
+          "id": "b",
+          "text": "Fish finder, livewell, and tackle box"
+        },
+        {
+          "id": "c",
+          "text": "Waders, net, and sonar equipment"
+        },
+        {
+          "id": "d",
+          "text": "Spear, gaff, and fishing license"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What types of fishing rods are best for different fishing environments?",
+        "topic": "fishing rod types environments"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do you choose the right bait based on the fish you're targeting?",
+        "topic": "fishing bait types fish species"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What common mistakes do beginners make when selecting fishing gear?",
+        "topic": "beginner fishing gear mistakes"
+      }
+    ],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question uses straightforward language and provides clear options, making it accessible for beginners.",
+        "logicalValidity": "The correct answer 'Fishing rod, reel, line, hooks, and bait' is distinct and does not overlap with other options, ensuring clarity in the multiple-choice format.",
+        "engagementCreativity": "While the question is practical, it lacks a creative or engaging element that would make it more interesting to play.",
+        "learningValue": "The reveal provides specific information about the basic fishing kit and emphasizes the suitability of a spinning rod and reel for beginners.",
+        "intentAlignment": "The question directly addresses the user's focus on fishing techniques and gear, aligning well with the learning intent.",
+        "nextQuestionQuality": 4
+      },
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "Explores specific types of fishing rods, which is a natural progression from understanding basic gear."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "Links bait selection to targeted fish, enhancing practical knowledge for beginners."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "Addresses common mistakes, which can be eye-opening and helpful for new anglers."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different types of fishing gear could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible language for beginners.",
+        "Directly relevant to the user's learning intent.",
+        "Provides specific and useful information in the reveal."
+      ],
+      "issues": [
+        "Lacks engaging or creative elements that could enhance the experience."
+      ],
+      "topImprovement": "Incorporate visual elements or scenarios to make the question more engaging.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 80,
+      "questionQualityScore": 76,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=83 CODE=80",
+      "questionQualityScore: LLM=80 CODE=76"
+    ]
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 2,
+    "topicString": "fishing — fishing bait types fish species",
+    "currentFocus": "fishing — fishing gear techniques",
+    "priorQuestions": [
+      "Can you match these beginner fishing techniques to their descriptions?",
+      "Which essential gear items do you need for a successful fishing trip?"
+    ],
+    "priorTopics": [
+      "fishing — Techniques",
+      "fishing — fishing gear techniques"
+    ],
+    "card": {
+      "id": "fishing-bait-types",
+      "question": "Which types of bait are best suited for attracting different fish species?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing",
+      "thumbId": "fishing-bait-default",
+      "knowledgeReveal": "Using the right bait is crucial for attracting specific fish. For instance, worms are great for panfish like bluegill, while lures mimicking small fish are ideal for bass. Understanding these preferences can significantly improve your chances of a successful catch.",
+      "conversationTakeaway": "Choosing the right bait can mean the difference between a catch and a day without fish — worms for bluegill and lures for bass are prime examples.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Worms are best for attracting bass"
+        },
+        {
+          "id": "b",
+          "text": "Live minnows are ideal for pike"
+        },
+        {
+          "id": "c",
+          "text": "Artificial flies are suitable for catfish"
+        },
+        {
+          "id": "d",
+          "text": "Crickets are most effective for carp"
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What are the advantages of using live bait versus artificial lures?",
+        "topic": "fishing live bait vs artificial lures"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do different seasons affect fish species' bait preferences?",
+        "topic": "seasonal fishing bait preferences"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unusual baits have proven effective for catching commonly overlooked species?",
+        "topic": "unusual fishing bait effectiveness"
+      }
+    ],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 2,
+        "engagementCreativity": 3,
+        "learningValue": 3,
+        "intentAlignment": 4,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terms like 'bait' and 'fish species', making it accessible for beginners.",
+        "logicalValidity": "The correct answer is 'b', but the distractor 'a' (Worms are best for attracting bass) is misleading as worms are not typically the best for bass, creating ambiguity.",
+        "engagementCreativity": "The question engages learners by connecting bait types to specific fish species, but lacks a more interactive or sensory element.",
+        "learningValue": "The reveal provides useful information about bait types but does not introduce new concepts beyond the answer key.",
+        "intentAlignment": "The question aligns with the user's focus on fishing gear and techniques, specifically bait types.",
+        "nextQuestionQuality": 4
+      },
+      "weightedScore": 66,
+      "questionQualityScore": 66,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "Explores a relevant aspect of bait choice, encouraging deeper understanding of fishing techniques."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "Links bait preferences to seasonal changes, broadening the learner's knowledge of fishing conditions."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "Introduces an unexpected angle by discussing unusual baits, which can intrigue learners."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different bait types and the fish they attract could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question for beginners.",
+        "Relevant to the user's current focus on fishing techniques."
+      ],
+      "issues": [
+        "Logical validity is compromised due to misleading distractors.",
+        "Learning value could be improved with more new insights beyond the answer key."
+      ],
+      "topImprovement": "Revise the answer options to ensure all distractors are factually accurate and distinct.",
+      "verdict": "needs_improvement"
+    },
+    "codeScores": {
+      "weightedScore": 65,
+      "questionQualityScore": 59,
+      "journeyQualityScore": 80,
+      "verdict": "needs_improvement"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=66 CODE=65",
+      "questionQualityScore: LLM=66 CODE=59"
+    ]
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 3,
+    "topicString": "fishing — fishing live bait vs artificial lures",
+    "currentFocus": "fishing — fishing bait types fish species",
+    "priorQuestions": [
+      "Can you match these beginner fishing techniques to their descriptions?",
+      "Which essential gear items do you need for a successful fishing trip?",
+      "Which types of bait are best suited for attracting different fish species?"
+    ],
+    "priorTopics": [
+      "fishing — Techniques",
+      "fishing — fishing gear techniques",
+      "fishing — fishing bait types fish species"
+    ],
+    "card": {
+      "id": "fishing-live-bait-vs-artificial-lures",
+      "question": "What factors should you consider when deciding between live bait and artificial lures for fishing?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing",
+      "thumbId": "fishing-default",
+      "knowledgeReveal": "Choosing between live bait and artificial lures depends on the type of fish you're targeting, local fishing regulations, and environmental conditions. Live bait often attracts fish with natural scents and movements, whereas lures can be used to mimic specific prey and are typically easier to manage and transport.",
+      "conversationTakeaway": "While live bait can be more enticing for some fish, artificial lures offer versatility and convenience for beginners.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Live bait is more effective for all species of fish."
+        },
+        {
+          "id": "b",
+          "text": "Artificial lures are generally easier to transport and store."
+        },
+        {
+          "id": "c",
+          "text": "You should always use the same type of bait regardless of conditions."
+        },
+        {
+          "id": "d",
+          "text": "Live bait can be used in all types of water conditions."
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What are the best practices for using live bait effectively?",
+        "topic": "using live bait fishing techniques"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do different fishing techniques influence the choice of bait?",
+        "topic": "fishing techniques bait choice"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why do some experienced anglers prefer certain artificial lures over live bait?",
+        "topic": "experienced anglers preferences fishing lures"
+      }
+    ],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 3,
+        "intentAlignment": 4,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terms related to fishing, making it accessible for beginners.",
+        "logicalValidity": "The correct answer 'b' is defensible, but the distractor 'a' could mislead as it implies a blanket statement about live bait's effectiveness.",
+        "engagementCreativity": "The question prompts consideration of practical factors, but lacks a more engaging or interactive element.",
+        "learningValue": "The reveal provides useful distinctions between live bait and lures, but does not introduce a new concept beyond what was previously covered.",
+        "intentAlignment": "The question aligns well with the user's focus on bait types and fishing techniques.",
+        "nextQuestionQuality": "The next questions offer relevant and distinct paths for further exploration of fishing techniques and bait usage."
+      },
+      "weightedScore": 73,
+      "questionQualityScore": 72,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question builds on the current focus by exploring practical applications of live bait."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects different fishing techniques to bait choice, enhancing understanding of the topic."
+        },
+        {
+          "type": "surprise",
+          "score": 3,
+          "reason": "This question introduces an unexpected perspective on lure preference, but may not be as directly relevant to beginners."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different types of live bait and artificial lures could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible language for beginners.",
+        "Relevant to the user's current focus on bait types."
+      ],
+      "issues": [
+        "Some answer options could mislead or confuse beginners.",
+        "The learning reveal lacks depth and new insights."
+      ],
+      "topImprovement": "Enhance the learning reveal with more specific examples or tips related to bait usage.",
+      "verdict": "needs_improvement"
+    },
+    "codeScores": {
+      "weightedScore": 69,
+      "questionQualityScore": 64,
+      "journeyQualityScore": 80,
+      "verdict": "needs_improvement"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=73 CODE=69",
+      "questionQualityScore: LLM=72 CODE=64"
+    ]
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 4,
+    "topicString": "fishing — experienced anglers preferences fishing lures",
+    "currentFocus": "fishing — fishing live bait vs artificial lures",
+    "priorQuestions": [
+      "Can you match these beginner fishing techniques to their descriptions?",
+      "Which essential gear items do you need for a successful fishing trip?",
+      "Which types of bait are best suited for attracting different fish species?",
+      "What factors should you consider when deciding between live bait and artificial lures for fishing?"
+    ],
+    "priorTopics": [
+      "fishing — Techniques",
+      "fishing — fishing gear techniques",
+      "fishing — fishing bait types fish species",
+      "fishing — fishing live bait vs artificial lures"
+    ],
+    "card": {
+      "id": "fishing-lures-experienced-anglers",
+      "question": "What factors do experienced anglers consider when selecting fishing lures for specific conditions?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing",
+      "thumbId": "fishing-default",
+      "knowledgeReveal": "Experienced anglers often choose lures based on factors like water clarity, temperature, and target species behavior. For example, in murky water, bright colors or noise-producing lures can attract more attention, while more realistic colors are better in clear water. Knowing these preferences can lead to more successful fishing trips.",
+      "conversationTakeaway": "Choosing the right lure involves understanding not just the fish, but also the environment in which they live.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Water clarity and temperature"
+        },
+        {
+          "id": "b",
+          "text": "The size of the fishing rod"
+        },
+        {
+          "id": "c",
+          "text": "The type of fishing line used"
+        },
+        {
+          "id": "d",
+          "text": "Weather conditions only"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What lure types are most effective for catching bass in different seasons?",
+        "topic": "bass fishing lures seasonal effectiveness"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How does a fish's feeding behavior influence your choice of lure?",
+        "topic": "fish feeding behavior lure selection"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Which unusual lures have proven surprisingly effective for specific species?",
+        "topic": "unconventional fishing lures success stories"
+      }
+    ],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question uses straightforward language and focuses on common factors that anglers consider, making it accessible to beginners.",
+        "logicalValidity": "The correct answer 'Water clarity and temperature' is specific and does not overlap with other options, which are unrelated to lure selection.",
+        "engagementCreativity": "The question invites learners to think about practical fishing scenarios, enhancing engagement through real-world application.",
+        "learningValue": "The reveal provides specific insights into how environmental factors affect lure selection, which is actionable for learners.",
+        "intentAlignment": "The question directly addresses the user's current focus on fishing lures, aligning well with their learning intent.",
+        "nextQuestionQuality": "Each next direction offers a distinct and relevant follow-up that deepens understanding of lure selection and fishing strategies."
+      },
+      "weightedScore": 84,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question builds on the current focus by exploring specific lure types for bass, which is a natural progression."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects lure selection to fish behavior, enhancing understanding of the fishing process."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question introduces an unexpected angle by discussing unusual lures, which can intrigue learners."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different lures and their effectiveness in various conditions could enhance understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible language for beginners.",
+        "Directly relevant to the user's current focus.",
+        "Engaging and practical application of knowledge."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding visual examples of lures to enhance engagement and understanding.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=84 CODE=83",
+      "journeyQualityScore: LLM=80 CODE=90"
+    ]
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 5,
+    "topicString": "fishing — fish feeding behavior lure selection",
+    "currentFocus": "fishing — experienced anglers preferences fishing lures",
+    "priorQuestions": [
+      "Can you match these beginner fishing techniques to their descriptions?",
+      "Which essential gear items do you need for a successful fishing trip?",
+      "Which types of bait are best suited for attracting different fish species?",
+      "What factors should you consider when deciding between live bait and artificial lures for fishing?",
+      "What factors do experienced anglers consider when selecting fishing lures for specific conditions?"
+    ],
+    "priorTopics": [
+      "fishing — Techniques",
+      "fishing — fishing gear techniques",
+      "fishing — fishing bait types fish species",
+      "fishing — fishing live bait vs artificial lures",
+      "fishing — experienced anglers preferences fishing lures"
+    ],
+    "card": {
+      "id": "fishing-lure-selection-feeding-behavior",
+      "question": "What key behavior of fish should you consider to choose the most effective lure?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing",
+      "thumbId": "fishing-default",
+      "knowledgeReveal": "Understanding a fish's feeding behavior is crucial for effective lure selection. For instance, predator fish are often attracted to lures that mimic injured prey, while scavengers might respond better to more subtle movements. Knowing how and when fish feed can significantly enhance your chances of success.",
+      "conversationTakeaway": "Choosing the right lure means understanding how fish behave when they're hunting or foraging for food.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fish are more likely to bite when they are actively hunting near the surface."
+        },
+        {
+          "id": "b",
+          "text": "Fish prefer lures that match the water temperature."
+        },
+        {
+          "id": "c",
+          "text": "Fish are attracted to lures that mimic their normal prey's movement."
+        },
+        {
+          "id": "d",
+          "text": "Fish only feed at specific times of the day regardless of conditions."
+        }
+      ],
+      "correctIds": [
+        "c"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "How do seasonal changes affect fish feeding behavior and lure effectiveness?",
+        "topic": "seasonal changes fish behavior lure selection"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "Which types of lures are most effective for specific fish species based on their feeding habits?",
+        "topic": "lure types fish species feeding habits"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unusual feeding behavior might increase your chances of catching fish during tough conditions?",
+        "topic": "fish feeding behavior tough conditions"
+      }
+    ],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terminology related to fishing, making it accessible for beginners.",
+        "logicalValidity": "The correct answer 'c' is specific and defensible, as it directly relates to fish behavior and lure effectiveness without ambiguity.",
+        "engagementCreativity": "While the question is relevant, it lacks a more engaging or interactive element that could enhance the learning experience.",
+        "learningValue": "The reveal provides specific insights into how understanding fish behavior can improve lure selection, which is actionable for learners.",
+        "intentAlignment": "The question directly addresses the user's current focus on experienced anglers' preferences for fishing lures.",
+        "nextQuestionQuality": "Each next question direction offers a distinct and relevant exploration of fishing behavior and lure selection."
+      },
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question expands on the topic of fish behavior by introducing seasonal changes, which is relevant and insightful."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects lure types to specific fish species, enhancing practical knowledge for the learner."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question introduces an unexpected angle on fishing behavior, which could lead to new strategies for learners."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different lures and their effectiveness based on fish behavior could enhance understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and relevant question that aligns with user intent.",
+        "Defensible correct answer with a strong rationale.",
+        "Next question directions are diverse and engaging."
+      ],
+      "issues": [
+        "Lacks interactive or multimedia elements that could enhance engagement."
+      ],
+      "topImprovement": "Incorporate visual aids or examples to illustrate the concepts discussed in the question and reveal.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 80,
+      "questionQualityScore": 76,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=83 CODE=80",
+      "questionQualityScore: LLM=80 CODE=76"
+    ]
+  },
+  {
+    "sessionTopic": "classic rock",
+    "cardIndex": 0,
+    "topicString": "classic rock — classic rock",
+    "currentFocus": null,
+    "priorQuestions": [],
+    "priorTopics": [],
+    "card": {
+      "id": "classic-rock-bands-songs",
+      "question": "Can you match these iconic classic rock bands to their famous songs?",
+      "mechanic": "matching",
+      "topic": "classic rock",
+      "thumbId": "classic-rock-default",
+      "knowledgeReveal": "These bands shaped classic rock with unforgettable hits: Led Zeppelin's 'Stairway to Heaven' became a defining anthem of the genre, while The Rolling Stones' 'Paint It Black' showcased their unique blend of rock and blues. Fleetwood Mac's 'Go Your Own Way' became a hallmark of the 70s sound, and The Eagles' 'Hotel California' is often considered one of the greatest rock songs ever.",
+      "conversationTakeaway": "Led Zeppelin, The Rolling Stones, Fleetwood Mac, and The Eagles each contributed timeless tracks that continue to influence music today.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Led Zeppelin",
+          "right": "Stairway to Heaven"
+        },
+        {
+          "id": "p2",
+          "left": "The Rolling Stones",
+          "right": "Paint It Black"
+        },
+        {
+          "id": "p3",
+          "left": "Fleetwood Mac",
+          "right": "Go Your Own Way"
+        },
+        {
+          "id": "p4",
+          "left": "The Eagles",
+          "right": "Hotel California"
+        }
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What themes and sounds make 'Stairway to Heaven' a classic rock masterpiece?",
+        "topic": "stairway to heaven themes sounds"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How did the social and political climate of the 70s influence classic rock music?",
+        "topic": "classic rock 70s social influence"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unexpected events inspired The Rolling Stones' 'Paint It Black'?",
+        "topic": "paint it black inspiration"
+      }
+    ],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 5,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question uses familiar band names and song titles, making it accessible for beginners interested in classic rock.",
+        "logicalValidity": "Each band is correctly matched to a distinct song, with no overlaps or ambiguities in the pairs provided.",
+        "engagementCreativity": "The matching mechanic encourages active participation and engagement with iconic music, enhancing the learning experience.",
+        "learningValue": "The reveal provides specific insights into the cultural significance of the songs and bands, offering new knowledge about classic rock.",
+        "intentAlignment": "The question directly addresses the user's focus on key bands and songs in classic rock, aligning well with their learning intent.",
+        "nextQuestionQuality": "Each next direction offers a distinct and relevant exploration of classic rock, encouraging deeper understanding and connections."
+      },
+      "weightedScore": 87,
+      "questionQualityScore": 83,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "Explores specific themes and sounds of a classic song, deepening appreciation for its artistry."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "Links classic rock to its historical context, enhancing understanding of its cultural impact."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "Offers unexpected insights into the inspiration behind a well-known song, adding intrigue."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "audio",
+        "reason": "Incorporating song clips could enhance engagement and provide a richer learning experience."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and engaging matching mechanic.",
+        "Strong alignment with user learning intent.",
+        "Provides specific cultural insights in the reveal."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding audio clips of the songs for a more immersive experience.",
+      "verdict": "excellent"
+    },
+    "codeScores": {
+      "weightedScore": 87,
+      "questionQualityScore": 86,
+      "journeyQualityScore": 90,
+      "verdict": "excellent"
+    },
+    "discrepancies": [
+      "questionQualityScore: LLM=83 CODE=86"
+    ]
+  },
+  {
+    "sessionTopic": "classic rock",
+    "cardIndex": 1,
+    "topicString": "classic rock — stairway to heaven themes sounds",
+    "currentFocus": "classic rock — classic rock",
+    "priorQuestions": [
+      "Can you match these iconic classic rock bands to their famous songs?"
+    ],
+    "priorTopics": [
+      "classic rock — classic rock"
+    ],
+    "card": {
+      "id": "classic-rock-stairway-to-heaven-sounds",
+      "question": "What musical elements contribute to the iconic sound of 'Stairway to Heaven' by Led Zeppelin?",
+      "mechanic": "multiple-choice",
+      "topic": "classic rock",
+      "thumbId": "classic-rock-default",
+      "knowledgeReveal": "'Stairway to Heaven' features a blend of acoustic and electric guitar, a gradual build-up in intensity, and dynamic shifts that culminate in a powerful climax. This combination not only showcases the band's versatility but also contributes to the song's enduring appeal, making it a staple in classic rock music.",
+      "conversationTakeaway": "'Stairway to Heaven' is unique for its mix of soft and loud passages, creating a musical journey that has captivated listeners for decades.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A steady drum beat and repetitive lyrics"
+        },
+        {
+          "id": "b",
+          "text": "A blend of acoustic and electric guitar with dynamic shifts"
+        },
+        {
+          "id": "c",
+          "text": "Heavy use of synthesizers and electronic sounds"
+        },
+        {
+          "id": "d",
+          "text": "A focus on vocal harmonies and background choirs"
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "How did 'Stairway to Heaven' influence the development of rock ballads?",
+        "topic": "stairway to heaven rock ballads influence"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "What are some other classic rock songs that use similar musical techniques?",
+        "topic": "classic rock songs musical techniques"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why was 'Stairway to Heaven' initially misunderstood by some listeners?",
+        "topic": "stairway to heaven listener misconceptions"
+      }
+    ],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question uses straightforward language and concepts that are accessible to someone with basic knowledge of classic rock.",
+        "logicalValidity": "The correct answer 'b' (A blend of acoustic and electric guitar with dynamic shifts) is distinct and accurately reflects the song's elements, with no overlap in the distractors.",
+        "engagementCreativity": "'Stairway to Heaven' is a well-known song, and the question invites exploration of its musical elements, which is engaging for fans of classic rock.",
+        "learningValue": "The knowledge reveal provides specific insights about the song's structure and appeal, enhancing understanding of its significance in classic rock.",
+        "intentAlignment": "The question directly addresses the user's intent to discover and appreciate classic rock music, focusing on a key song.",
+        "nextQuestionQuality": "The next directions offer meaningful exploration of related topics, maintaining engagement with the subject matter."
+      },
+      "weightedScore": 84,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "Explores the influence of 'Stairway to Heaven' on rock ballads, deepening understanding of its impact."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "Encourages comparison with other classic rock songs, reinforcing learning through connections."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "Addresses misconceptions about the song, adding an unexpected layer to its appreciation."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "audio",
+        "reason": "Listening to 'Stairway to Heaven' while discussing its elements would enhance engagement and understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible language for beginners.",
+        "Distinct and valid answer options.",
+        "Engaging exploration of a classic rock staple."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding audio clips to enhance the learning experience.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=84 CODE=83"
+    ]
+  },
+  {
+    "sessionTopic": "classic rock",
+    "cardIndex": 2,
+    "topicString": "classic rock — classic rock songs musical techniques",
+    "currentFocus": "classic rock — stairway to heaven themes sounds",
+    "priorQuestions": [
+      "Can you match these iconic classic rock bands to their famous songs?",
+      "What musical elements contribute to the iconic sound of 'Stairway to Heaven' by Led Zeppelin?"
+    ],
+    "priorTopics": [
+      "classic rock — classic rock",
+      "classic rock — stairway to heaven themes sounds"
+    ],
+    "card": {
+      "id": "classic-rock-songs-techniques",
+      "question": "Which of these classic rock songs is known for incorporating complex time signatures?",
+      "mechanic": "multiple-choice",
+      "topic": "classic rock",
+      "thumbId": "classic-rock-default",
+      "knowledgeReveal": "Songs like 'Kashmir' by Led Zeppelin and 'Money' by Pink Floyd use unusual time signatures that create distinct rhythmic feels, adding depth and interest to their compositions. This complexity sets them apart from more straightforward rock songs, showcasing the innovative spirit of classic rock artists.",
+      "conversationTakeaway": "'Kashmir' features a 3/4 and 6/8 time signature that gives it a unique, hypnotic rhythm, emphasizing how classic rock artists pushed musical boundaries.",
+      "options": [
+        {
+          "id": "a",
+          "text": "'Bohemian Rhapsody' by Queen"
+        },
+        {
+          "id": "b",
+          "text": "'Kashmir' by Led Zeppelin"
+        },
+        {
+          "id": "c",
+          "text": "'Sweet Child o' Mine' by Guns N' Roses"
+        },
+        {
+          "id": "d",
+          "text": "'Hotel California' by Eagles"
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What are the vocal techniques that set Freddie Mercury apart in classic rock?",
+        "topic": "freddie mercury vocal techniques"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How did the use of unconventional song structures influence the progression of rock music?",
+        "topic": "unconventional structures rock music"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Which classic rock song is famous for its innovative use of a synthesizer in a predominantly guitar-driven genre?",
+        "topic": "classic rock synthesizer use"
+      }
+    ],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses familiar song titles, making it accessible for beginners.",
+        "logicalValidity": "The correct answer, 'Kashmir' by Led Zeppelin, is accurately identified as incorporating complex time signatures, while the other options do not fit this criterion.",
+        "engagementCreativity": "The question engages with a specific aspect of classic rock but lacks a more dynamic or interactive element.",
+        "learningValue": "The reveal provides specific insights about the time signatures in 'Kashmir' and 'Money', enhancing understanding of musical complexity in classic rock.",
+        "intentAlignment": "The question directly relates to the user's focus on classic rock themes and sounds, particularly in the context of musical techniques.",
+        "nextQuestionQuality": "The next directions offer a good mix of deeper exploration, connections to broader concepts, and surprising facts, maintaining engagement."
+      },
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "Explores a specific artist's vocal techniques, which is relevant to classic rock appreciation."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "Links unconventional song structures to the evolution of rock music, broadening the learner's understanding."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "Introduces an unexpected element regarding synthesizers in classic rock, which can intrigue learners."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "audio",
+        "reason": "Incorporating audio clips of the songs mentioned could enhance engagement and understanding of the musical techniques discussed."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question format.",
+        "Directly relevant to the user's current focus.",
+        "Provides specific learning insights about classic rock."
+      ],
+      "issues": [
+        "Lacks a more interactive or dynamic engagement element.",
+        "Could benefit from additional multimedia support."
+      ],
+      "topImprovement": "Incorporate audio clips of the songs to enhance the learning experience.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 80,
+      "questionQualityScore": 76,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=83 CODE=80",
+      "questionQualityScore: LLM=80 CODE=76"
+    ]
+  },
+  {
+    "sessionTopic": "classic rock",
+    "cardIndex": 3,
+    "topicString": "classic rock — freddie mercury vocal techniques",
+    "currentFocus": "classic rock — classic rock songs musical techniques",
+    "priorQuestions": [
+      "Can you match these iconic classic rock bands to their famous songs?",
+      "What musical elements contribute to the iconic sound of 'Stairway to Heaven' by Led Zeppelin?",
+      "Which of these classic rock songs is known for incorporating complex time signatures?"
+    ],
+    "priorTopics": [
+      "classic rock — classic rock",
+      "classic rock — stairway to heaven themes sounds",
+      "classic rock — classic rock songs musical techniques"
+    ],
+    "card": {
+      "id": "classic-rock-freddie-mercury-techniques",
+      "question": "Which vocal technique is Freddie Mercury known for that helped define Queen's sound?",
+      "mechanic": "multiple-choice",
+      "topic": "classic rock",
+      "thumbId": "classic-rock-default",
+      "knowledgeReveal": "Freddie Mercury mastered a technique called 'melismatic singing,' where multiple notes are sung on a single syllable. This was evident in songs like 'Somebody to Love,' where his expressive vocal runs added emotional depth and showcased his incredible range, making Queen's music instantly recognizable and impactful.",
+      "conversationTakeaway": "Freddie Mercury's ability to blend rock with operatic vocal techniques set Queen apart from other classic rock bands."
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What specific vocal exercises did Mercury use to maintain his impressive range?",
+        "topic": "freddie mercury vocal exercises"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How did Queen's use of studio techniques enhance Mercury's vocal performances?",
+        "topic": "queen studio techniques vocal enhancements"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What do Freddie Mercury's vocal techniques have in common with operatic singing?",
+        "topic": "freddie mercury operatic influences"
+      }
+    ],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 5,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terminology related to vocal techniques, making it accessible for beginners.",
+        "logicalValidity": "The question's answer key correctly identifies 'melismatic singing' as a technique associated with Freddie Mercury, which is a valid and specific answer.",
+        "engagementCreativity": "The question invites exploration of a unique aspect of a well-known artist, which can engage learners interested in classic rock.",
+        "learningValue": "The reveal provides specific information about 'melismatic singing' and its impact on Queen's sound, offering a concrete takeaway.",
+        "intentAlignment": "The question directly addresses the user's focus on classic rock and Freddie Mercury's techniques, aligning well with the learning intent.",
+        "nextQuestionQuality": 4
+      },
+      "weightedScore": 85,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question builds on the current focus by exploring specific exercises, deepening the understanding of Mercury's technique."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects studio techniques to vocal performance, enhancing the learner's appreciation of production in classic rock."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question introduces an unexpected comparison to operatic singing, which can intrigue learners and broaden their perspective."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "audio",
+        "reason": "Audio examples of Freddie Mercury's vocal techniques could enhance understanding and appreciation of his style."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question for beginners.",
+        "Specific and valid answer key.",
+        "Engaging content that invites exploration of a famous artist's techniques."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding audio clips of Freddie Mercury's performances to enhance the learning experience.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 87,
+      "questionQualityScore": 86,
+      "journeyQualityScore": 90,
+      "verdict": "excellent"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=85 CODE=87",
+      "questionQualityScore: LLM=80 CODE=86",
+      "journeyQualityScore: LLM=80 CODE=90",
+      "verdict: LLM=good CODE=excellent"
+    ]
+  },
+  {
+    "sessionTopic": "classic rock",
+    "cardIndex": 4,
+    "topicString": "classic rock — freddie mercury operatic influences",
+    "currentFocus": "classic rock — freddie mercury vocal techniques",
+    "priorQuestions": [
+      "Can you match these iconic classic rock bands to their famous songs?",
+      "What musical elements contribute to the iconic sound of 'Stairway to Heaven' by Led Zeppelin?",
+      "Which of these classic rock songs is known for incorporating complex time signatures?",
+      "Which vocal technique is Freddie Mercury known for that helped define Queen's sound?"
+    ],
+    "priorTopics": [
+      "classic rock — classic rock",
+      "classic rock — stairway to heaven themes sounds",
+      "classic rock — classic rock songs musical techniques",
+      "classic rock — freddie mercury vocal techniques"
+    ],
+    "card": {
+      "id": "classic-rock-freddie-mercury-operatic-influences",
+      "question": "Which operatic elements did Freddie Mercury incorporate into Queen's music, particularly in 'Bohemian Rhapsody'?",
+      "mechanic": "multiple-choice",
+      "topic": "classic rock",
+      "thumbId": "classic-rock-default",
+      "knowledgeReveal": "Freddie Mercury combined classical operatic structures with rock, using multi-layered harmonies, dramatic vocal shifts, and theatrical storytelling in 'Bohemian Rhapsody'. This fusion created a unique sound that broke conventions of contemporary rock and showcased his background in opera, influencing countless musicians after him.",
+      "conversationTakeaway": "Freddie's operatic approach in songs like 'Bohemian Rhapsody' helped redefine what a rock song could be, blending genres in a way that was revolutionary for its time.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Use of traditional operatic singing techniques with heavy vibrato."
+        },
+        {
+          "id": "b",
+          "text": "Incorporation of elaborate vocal harmonies and theatrical storytelling."
+        },
+        {
+          "id": "c",
+          "text": "Focus on orchestral instrumentation instead of a rock band setup."
+        },
+        {
+          "id": "d",
+          "text": "Experimenting with spoken word segments without melody."
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "How did Freddie Mercury's background in opera influence his songwriting?",
+        "topic": "freddie mercury opera songwriting influence"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "What other classic rock songs feature operatic influences?",
+        "topic": "classic rock operatic influences"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What was the reaction of audiences and critics to the operatic style in 'Bohemian Rhapsody' upon its release?",
+        "topic": "bohemian rhapsody audience reaction"
+      }
+    ],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses accessible language, making it easy for a beginner to understand the task.",
+        "logicalValidity": "The correct answer 'b' (Incorporation of elaborate vocal harmonies and theatrical storytelling) is distinct and does not overlap with other options, ensuring clarity in the multiple-choice format.",
+        "engagementCreativity": "The question invites exploration of a unique blend of genres, which is engaging and encourages curiosity about Mercury's influences.",
+        "learningValue": "The knowledge reveal provides specific insights into Mercury's operatic influences, highlighting the fusion of genres and its impact on rock music.",
+        "intentAlignment": "The question directly addresses the user's current focus on Freddie Mercury's vocal techniques and aligns with the broader learning intent of appreciating classic rock.",
+        "nextQuestionQuality": 4
+      },
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question builds on the current focus by exploring the influence of Mercury's opera background on his songwriting, providing depth."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This option connects to the broader theme of operatic influences in classic rock, encouraging exploration of similar songs."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question offers an unexpected angle by examining audience and critic reactions, adding an interesting historical context."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids such as clips from 'Bohemian Rhapsody' or images of Mercury performing could enhance understanding of his operatic style."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question format.",
+        "Distinct and valid answer options.",
+        "Engaging content that encourages exploration of musical influences."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding multimedia elements to enhance engagement and understanding of the operatic influences discussed.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": []
+  },
+  {
+    "sessionTopic": "classic rock",
+    "cardIndex": 5,
+    "topicString": "classic rock — classic rock operatic influences",
+    "currentFocus": "classic rock — freddie mercury operatic influences",
+    "priorQuestions": [
+      "Can you match these iconic classic rock bands to their famous songs?",
+      "What musical elements contribute to the iconic sound of 'Stairway to Heaven' by Led Zeppelin?",
+      "Which of these classic rock songs is known for incorporating complex time signatures?",
+      "Which vocal technique is Freddie Mercury known for that helped define Queen's sound?",
+      "Which operatic elements did Freddie Mercury incorporate into Queen's music, particularly in 'Bohemian Rhapsody'?"
+    ],
+    "priorTopics": [
+      "classic rock — classic rock",
+      "classic rock — stairway to heaven themes sounds",
+      "classic rock — classic rock songs musical techniques",
+      "classic rock — freddie mercury vocal techniques",
+      "classic rock — freddie mercury operatic influences"
+    ],
+    "card": {
+      "id": "interest-classic-rock-operatic-influences",
+      "question": "Which classic rock song features a multi-part harmony reminiscent of operatic structures, famously blending rock and opera?",
+      "mechanic": "multiple-choice",
+      "topic": "interests",
+      "thumbId": "interests-default",
+      "knowledgeReveal": "Queen's 'Bohemian Rhapsody' is renowned for its operatic influences, featuring intricate vocal harmonies and dramatic shifts in style. This song's unique structure and theatrical elements reflect Freddie Mercury's fascination with opera, paving the way for a new genre fusion in rock music.",
+      "conversationTakeaway": "'Bohemian Rhapsody' isn't just a song; it's a mini-opera that showcases how rock can transcend traditional boundaries through theatrical storytelling and complex arrangements.",
+      "options": [
+        {
+          "id": "a",
+          "text": "'Bohemian Rhapsody' by Queen"
+        },
+        {
+          "id": "b",
+          "text": "'Hotel California' by The Eagles"
+        },
+        {
+          "id": "c",
+          "text": "'Dream On' by Aerosmith"
+        },
+        {
+          "id": "d",
+          "text": "'Free Bird' by Lynyrd Skynyrd"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What specific operatic techniques did Freddie Mercury employ in 'Bohemian Rhapsody'?",
+        "topic": "freddie mercury bohemian rhapsody operatic techniques"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How have other classic rock bands incorporated operatic elements into their music?",
+        "topic": "classic rock operatic influences"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What was the public's initial reaction to 'Bohemian Rhapsody' when it was first released?",
+        "topic": "bohemian rhapsody public reaction"
+      }
+    ],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 5,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses familiar terms like 'classic rock' and 'operatic structures', making it accessible to learners with basic knowledge of the genre.",
+        "logicalValidity": "The correct answer is clearly 'Bohemian Rhapsody' by Queen, which is the only song listed that is widely recognized for its operatic influences, ensuring no ambiguity in the answer key.",
+        "engagementCreativity": "'Bohemian Rhapsody' is a well-known song that invites curiosity about its unique structure, making the question engaging and relevant to the learner's interests.",
+        "learningValue": "The reveal provides specific insights into the song's operatic influences and its impact on rock music, offering new knowledge beyond just identifying the song.",
+        "intentAlignment": "The question directly addresses the learner's current focus on Freddie Mercury's operatic influences, aligning perfectly with their intent to appreciate classic rock.",
+        "nextQuestionQuality": "The next directions offer a mix of deeper exploration, connections to broader themes in classic rock, and surprising historical context, all of which are relevant and engaging."
+      },
+      "weightedScore": 88,
+      "questionQualityScore": 83,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question encourages a deeper dive into specific techniques used by Freddie Mercury, which is relevant and insightful."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This option broadens the discussion to other bands, fostering a connection to the wider classic rock genre while remaining relevant."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "Exploring the public's initial reaction to the song adds an unexpected historical perspective that enriches the learning experience."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "audio",
+        "reason": "Incorporating audio clips of 'Bohemian Rhapsody' or similar operatic rock songs could enhance engagement and understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question format.",
+        "Directly relevant to the learner's current focus.",
+        "Engaging content that invites curiosity."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding a multimedia element to enhance engagement, such as audio clips of the song.",
+      "verdict": "excellent"
+    },
+    "codeScores": {
+      "weightedScore": 87,
+      "questionQualityScore": 86,
+      "journeyQualityScore": 90,
+      "verdict": "excellent"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=88 CODE=87",
+      "questionQualityScore: LLM=83 CODE=86"
+    ]
+  },
+  {
+    "sessionTopic": "wine pairing",
+    "cardIndex": 0,
+    "topicString": "wine pairing — wine pairing",
+    "currentFocus": null,
+    "priorQuestions": [],
+    "priorTopics": [],
+    "card": {
+      "id": "wine-pairing-basics",
+      "question": "Can you match these types of wine with the foods they pair best with?",
+      "mechanic": "matching",
+      "topic": "wine pairing",
+      "thumbId": "wine-pairing-default",
+      "knowledgeReveal": "The right wine can elevate a meal by balancing flavors. For example, a crisp Sauvignon Blanc complements the freshness of salads, while a rich Cabernet Sauvignon pairs wonderfully with hearty red meats. Understanding these matches can enhance your dining experiences and impress your guests.",
+      "conversationTakeaway": "Pairing a light white wine with seafood makes the dish more refreshing — it's all about balancing flavors.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Sauvignon Blanc",
+          "right": "Salad with vinaigrette"
+        },
+        {
+          "id": "p2",
+          "left": "Cabernet Sauvignon",
+          "right": "Grilled steak"
+        },
+        {
+          "id": "p3",
+          "left": "Pinot Noir",
+          "right": "Roasted chicken"
+        },
+        {
+          "id": "p4",
+          "left": "Chardonnay",
+          "right": "Creamy pasta dishes"
+        }
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What makes a wine's acidity important for food pairing?",
+        "topic": "wine acidity food pairing"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do different wine aromas enhance the food experience?",
+        "topic": "wine aromas food pairing"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why do some wines taste better when paired with certain foods, even if they seem mismatched?",
+        "topic": "unexpected wine pairings"
+      }
+    ],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 5,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common wine and food terms, making it accessible for beginners.",
+        "logicalValidity": "Each wine type has a clear and appropriate food pairing, such as 'Sauvignon Blanc' with 'Salad with vinaigrette', which is a valid match.",
+        "engagementCreativity": "The matching mechanic encourages active participation and exploration of wine pairings, which is engaging.",
+        "learningValue": "The knowledge reveal provides specific examples of how wine can enhance meals, such as 'a crisp Sauvignon Blanc complements the freshness of salads'.",
+        "intentAlignment": "The question directly addresses the user's intent to learn about wine pairing by focusing on matching wines with foods.",
+        "nextQuestionQuality": "The next questions offer deeper insights into wine characteristics and their impact on food pairing, maintaining relevance."
+      },
+      "weightedScore": 85,
+      "questionQualityScore": 83,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "Explores the importance of acidity in wine, which is crucial for understanding food pairing."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "Links wine aromas to food experiences, broadening the learner's understanding of pairing."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "Challenges assumptions about wine pairings, encouraging critical thinking about flavor interactions."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing wine and food pairings could enhance understanding and retention."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question format for beginners.",
+        "Valid and relevant wine-food pairings.",
+        "Engaging matching mechanic encourages active learning.",
+        "Specific and practical knowledge reveal enhances learning."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding visual aids to enhance the learning experience.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 87,
+      "questionQualityScore": 86,
+      "journeyQualityScore": 90,
+      "verdict": "excellent"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=85 CODE=87",
+      "questionQualityScore: LLM=83 CODE=86",
+      "verdict: LLM=good CODE=excellent"
+    ]
+  },
+  {
+    "sessionTopic": "wine pairing",
+    "cardIndex": 1,
+    "topicString": "wine pairing — wine acidity food pairing",
+    "currentFocus": "wine pairing — wine pairing",
+    "priorQuestions": [
+      "Can you match these types of wine with the foods they pair best with?"
+    ],
+    "priorTopics": [
+      "wine pairing — wine pairing"
+    ],
+    "card": {
+      "id": "wine-pairing-acidity",
+      "question": "What food would you pair with a high-acidity wine like Sauvignon Blanc?",
+      "mechanic": "multiple-choice",
+      "topic": "wine pairing",
+      "thumbId": "wine-pairing-default",
+      "knowledgeReveal": "High-acidity wines, such as Sauvignon Blanc, excel with dishes that can match or complement their tartness. Foods like goat cheese, seafood, or salads with vinaigrette enhance the wine's refreshing qualities, making each sip more vibrant. This pairing principle highlights how acidity in wine can balance and elevate flavors in food.",
+      "conversationTakeaway": "Sauvignon Blanc is perfect with goat cheese because the wine's acidity cuts through the creaminess, creating a delightful contrast."
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "How does acidity in white wine affect the overall taste of seafood dishes?",
+        "topic": "white wine acidity seafood pairing"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "What are the best food pairings for low-acidity wines like Merlot?",
+        "topic": "low acidity wine food pairing"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why do some chefs recommend pairing acidic wines with spicy dishes?",
+        "topic": "acidic wines spicy food pairing"
+      }
+    ],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terms related to wine pairing, making it accessible for beginners.",
+        "logicalValidity": "The correct answer is likely goat cheese, as it pairs well with high-acidity wines like Sauvignon Blanc, demonstrating a clear relationship.",
+        "engagementCreativity": "The question engages the learner with a practical scenario but lacks a more interactive or sensory element.",
+        "learningValue": "The reveal explains how high-acidity wines enhance food flavors, providing specific insights into wine pairing principles.",
+        "intentAlignment": "The question directly addresses the user's intent to learn about wine pairing with food.",
+        "nextQuestionQuality": "The next questions offer deeper exploration, connections to other wine types, and surprising insights, maintaining relevance."
+      },
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question expands on the concept of acidity in wine and its impact on food, which is relevant and informative."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects to the broader topic of wine pairing by exploring low-acidity wines, which is a logical next step."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question introduces an unexpected pairing concept, which can intrigue learners and encourage further exploration."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing food and wine pairings could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question for beginners.",
+        "Directly aligns with the user's learning intent.",
+        "Provides valuable insights into wine pairing principles."
+      ],
+      "issues": [
+        "Lacks interactive or sensory elements that could enhance engagement."
+      ],
+      "topImprovement": "Incorporate visual aids or examples to enhance the learning experience.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 80,
+      "questionQualityScore": 76,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=83 CODE=80",
+      "questionQualityScore: LLM=80 CODE=76"
+    ]
+  },
+  {
+    "sessionTopic": "wine pairing",
+    "cardIndex": 2,
+    "topicString": "wine pairing — low acidity wine food pairing",
+    "currentFocus": "wine pairing — wine acidity food pairing",
+    "priorQuestions": [
+      "Can you match these types of wine with the foods they pair best with?",
+      "What food would you pair with a high-acidity wine like Sauvignon Blanc?"
+    ],
+    "priorTopics": [
+      "wine pairing — wine pairing",
+      "wine pairing — wine acidity food pairing"
+    ],
+    "card": {
+      "id": "wine_pairing_low_acidity",
+      "question": "What food pairs best with a low-acidity wine like Merlot?",
+      "mechanic": "multiple-choice",
+      "topic": "wine pairing",
+      "thumbId": "wine-pairing-default",
+      "knowledgeReveal": "Low-acidity wines like Merlot often complement rich, savory dishes such as grilled meats, pasta with creamy sauces, or roasted vegetables. The wine's smoother profile allows it to enhance the flavors of these foods without overwhelming them, creating a balanced dining experience.",
+      "conversationTakeaway": "For a smooth Merlot, try pairing it with creamy pasta — it enhances the dish without clashing with its richness.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Spicy Thai curry"
+        },
+        {
+          "id": "b",
+          "text": "Grilled steak with a mushroom sauce"
+        },
+        {
+          "id": "c",
+          "text": "Sushi with soy sauce"
+        },
+        {
+          "id": "d",
+          "text": "Lemon herb chicken salad"
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What are some other low-acidity wines and their ideal food pairings?",
+        "topic": "low acidity wines food pairing"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How does the flavor profile of low-acidity wines affect food pairing choices?",
+        "topic": "wine flavor profile food pairing"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why might low-acidity wines sometimes be a better choice for certain desserts?",
+        "topic": "low acidity wines dessert pairing"
+      }
+    ],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terms related to wine pairing, making it accessible for beginners.",
+        "logicalValidity": "The correct answer is 'Grilled steak with a mushroom sauce', which is a reasonable pairing for low-acidity wines like Merlot, but the other options could also be argued as plausible pairings, leading to some ambiguity.",
+        "engagementCreativity": "The question engages the learner with a practical scenario, but it lacks a creative twist or unique framing that could enhance interest.",
+        "learningValue": "The reveal provides specific insights about low-acidity wines and their food pairings, enhancing the learner's understanding of how to select wines.",
+        "intentAlignment": "The question directly addresses the user's focus on low-acidity wine pairing, aligning well with their learning intent.",
+        "nextQuestionQuality": 4
+      },
+      "weightedScore": 80,
+      "questionQualityScore": 76,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question expands knowledge by exploring other low-acidity wines, which is relevant and informative."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects the flavor profile of low-acidity wines to food pairing, enhancing understanding of the topic."
+        },
+        {
+          "type": "surprise",
+          "score": 3,
+          "reason": "This question introduces an unexpected angle by discussing dessert pairings, but it may not be directly relevant to the current focus."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing food and wine pairings could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question for beginners.",
+        "Directly aligns with the user's learning intent.",
+        "Provides valuable insights into wine and food pairing."
+      ],
+      "issues": [
+        "Some answer options may lead to ambiguity in correct pairings.",
+        "Lacks a creative or engaging framing."
+      ],
+      "topImprovement": "Consider refining answer options to ensure only one clear correct pairing to avoid ambiguity.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 76,
+      "questionQualityScore": 70,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=80 CODE=76",
+      "questionQualityScore: LLM=76 CODE=70"
+    ]
+  },
+  {
+    "sessionTopic": "wine pairing",
+    "cardIndex": 3,
+    "topicString": "wine pairing — low acidity wines food pairing",
+    "currentFocus": "wine pairing — low acidity wine food pairing",
+    "priorQuestions": [
+      "Can you match these types of wine with the foods they pair best with?",
+      "What food would you pair with a high-acidity wine like Sauvignon Blanc?",
+      "What food pairs best with a low-acidity wine like Merlot?"
+    ],
+    "priorTopics": [
+      "wine pairing — wine pairing",
+      "wine pairing — wine acidity food pairing",
+      "wine pairing — low acidity wine food pairing"
+    ],
+    "card": {
+      "id": "wine-pairing-low-acidity",
+      "question": "Which of these low-acidity wines would pair best with a creamy pasta dish?",
+      "mechanic": "multiple-choice",
+      "topic": "wine pairing",
+      "thumbId": "wine-pairing-default",
+      "knowledgeReveal": "Low-acidity wines like Viognier and Chardonnay complement creamy pasta dishes because their round, smooth textures enhance the richness of the sauce without overpowering it. This balance creates a harmonious dining experience, letting both the wine and food shine.",
+      "conversationTakeaway": "A creamy pasta dish is perfectly matched with a smooth low-acidity wine like Chardonnay, which elevates the flavors without clashing."
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What are some common mistakes when pairing low-acidity wines with food?",
+        "topic": "low-acidity wine pairing mistakes"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do texture and flavor profiles influence wine and food pairings?",
+        "topic": "wine texture flavor pairing principles"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Which unexpected food pairs surprisingly well with low-acidity wines?",
+        "topic": "unique food pairings low-acidity wine"
+      }
+    ],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terms like 'creamy pasta dish' and 'low-acidity wines', making it accessible for beginners.",
+        "logicalValidity": "The question presents a clear multiple-choice format, and the answer key aligns with the knowledge reveal about low-acidity wines like Chardonnay complementing creamy dishes.",
+        "engagementCreativity": "The question invites players to think about food and wine pairing creatively, enhancing engagement through practical application.",
+        "learningValue": "The reveal explains why low-acidity wines like Viognier and Chardonnay work well with creamy pasta, providing specific insights into flavor balance.",
+        "intentAlignment": "The question directly addresses the user's focus on pairing low-acidity wines with food, aligning perfectly with the learning intent.",
+        "nextQuestionQuality": "Each next direction offers a distinct angle on wine pairing, encouraging deeper exploration of the topic."
+      },
+      "weightedScore": 84,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question prompts reflection on common mistakes, which is valuable for improving pairing skills."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "Exploring how texture and flavor profiles influence pairings connects well to the current focus on wine and food."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "Unexpected food pairings with low-acidity wines can spark curiosity and broaden understanding of wine versatility."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing wine and food pairings could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question format.",
+        "Directly relevant to the user's learning intent.",
+        "Provides specific insights into wine pairing."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding visual elements to enhance the learning experience.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=84 CODE=83"
+    ]
+  },
+  {
+    "sessionTopic": "wine pairing",
+    "cardIndex": 4,
+    "topicString": "wine pairing — unique food pairings low-acidity wine",
+    "currentFocus": "wine pairing — low acidity wines food pairing",
+    "priorQuestions": [
+      "Can you match these types of wine with the foods they pair best with?",
+      "What food would you pair with a high-acidity wine like Sauvignon Blanc?",
+      "What food pairs best with a low-acidity wine like Merlot?",
+      "Which of these low-acidity wines would pair best with a creamy pasta dish?"
+    ],
+    "priorTopics": [
+      "wine pairing — wine pairing",
+      "wine pairing — wine acidity food pairing",
+      "wine pairing — low acidity wine food pairing",
+      "wine pairing — low acidity wines food pairing"
+    ],
+    "card": {
+      "id": "wine-pairing-unique-low-acid-combinations",
+      "question": "Which unique dish would you pair with a low-acidity wine like Viognier to enhance its flavors?",
+      "mechanic": "multiple-choice",
+      "topic": "wine pairing",
+      "thumbId": "wine-pairing-default",
+      "knowledgeReveal": "Viognier, known for its floral and fruity aromas, pairs excellently with dishes like spicy Thai curry, where the wine's richness and lower acidity balance the heat and complement the aromatic spices. This pairing elevates both the dish and the wine, creating a delightful dining experience.",
+      "conversationTakeaway": "Trying low-acidity wines like Viognier with spicy dishes can enhance both flavors, creating a harmonious balance."
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What unique dessert would pair well with a low-acidity white wine?",
+        "topic": "low acidity wine dessert pairings"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How does the flavor profile of low-acidity red wines influence food pairing choices?",
+        "topic": "low acidity red wine food pairings"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unexpected dish can enhance the experience of drinking a low-acidity wine?",
+        "topic": "low acidity wine unique dishes"
+      }
+    ],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses familiar terms related to wine pairing, making it accessible for beginners.",
+        "logicalValidity": "The question's answer options likely include dishes that complement Viognier, which is known for its pairing with spicy Thai curry, indicating a valid relationship.",
+        "engagementCreativity": "The question invites exploration of unique pairings, which is engaging and encourages curiosity about food and wine.",
+        "learningValue": "The reveal provides specific insights about Viognier's pairing with spicy dishes, enhancing the learner's understanding of flavor balance.",
+        "intentAlignment": "The question directly addresses the user's focus on low-acidity wine pairings, aligning perfectly with their learning intent.",
+        "nextQuestionQuality": "Each next question offers a distinct angle on wine pairing, maintaining relevance and encouraging further exploration."
+      },
+      "weightedScore": 84,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "Explores dessert pairings, which is a natural extension of the topic."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "Links low-acidity red wines to food pairing, broadening the learner's understanding."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "Encourages thinking outside the box with unexpected dish pairings, which can be intriguing."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visuals of dishes paired with Viognier could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question format.",
+        "Directly relevant to the user's learning intent.",
+        "Engaging and encourages exploration of unique pairings."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding a visual element to illustrate the dish and wine pairing.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=84 CODE=83"
+    ]
+  },
+  {
+    "sessionTopic": "wine pairing",
+    "cardIndex": 5,
+    "topicString": "wine pairing — low acidity red wine food pairings",
+    "currentFocus": "wine pairing — unique food pairings low-acidity wine",
+    "priorQuestions": [
+      "Can you match these types of wine with the foods they pair best with?",
+      "What food would you pair with a high-acidity wine like Sauvignon Blanc?",
+      "What food pairs best with a low-acidity wine like Merlot?",
+      "Which of these low-acidity wines would pair best with a creamy pasta dish?",
+      "Which unique dish would you pair with a low-acidity wine like Viognier to enhance its flavors?"
+    ],
+    "priorTopics": [
+      "wine pairing — wine pairing",
+      "wine pairing — wine acidity food pairing",
+      "wine pairing — low acidity wine food pairing",
+      "wine pairing — low acidity wines food pairing",
+      "wine pairing — unique food pairings low-acidity wine"
+    ],
+    "card": {
+      "id": "wine-pairing-low-acidity-reds",
+      "question": "Which low-acidity red wine would best complement a rich, savory dish like beef bourguignon?",
+      "mechanic": "multiple-choice",
+      "topic": "wine pairing",
+      "thumbId": "wine-pairing-reds",
+      "knowledgeReveal": "A low-acidity red like Pinot Noir pairs wonderfully with beef bourguignon. Its light fruitiness and soft tannins balance the rich flavors of the dish without overpowering them. Low-acidity red wines enhance the savory, earthy notes while maintaining a refreshing quality that complements heavier meals.",
+      "conversationTakeaway": "Pinot Noir is a great choice for hearty dishes like beef bourguignon because its flavor profile enhances the savory elements of the meal.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Merlot"
+        },
+        {
+          "id": "b",
+          "text": "Pinot Noir"
+        },
+        {
+          "id": "c",
+          "text": "Cabernet Sauvignon"
+        },
+        {
+          "id": "d",
+          "text": "Zinfandel"
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What unique dishes might enhance the qualities of a low-acidity red wine like Grenache?",
+        "topic": "wine pairing unique dishes Grenache"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do the flavor profiles of low-acidity reds vary across regions?",
+        "topic": "regional differences low-acidity red wines"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why might a low-acidity red wine be preferable for certain spicy dishes?",
+        "topic": "wine pairing low-acidity red wine spicy food"
+      }
+    ],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common wine terminology that a beginner can understand, such as 'low-acidity red wine' and 'beef bourguignon.'",
+        "logicalValidity": "The correct answer, Pinot Noir, is a well-known low-acidity red wine that pairs well with beef bourguignon, making the key unambiguous.",
+        "engagementCreativity": "The question invites players to think about food and wine pairing creatively, enhancing engagement through practical application.",
+        "learningValue": "The reveal explains why Pinot Noir is a good choice, detailing its flavor profile and how it complements the dish, providing specific new insights.",
+        "intentAlignment": "The question directly addresses the user's focus on low-acidity red wine pairings with rich dishes, aligning perfectly with the learning intent.",
+        "nextQuestionQuality": 4
+      },
+      "weightedScore": 84,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "Explores unique dishes that can enhance Grenache, expanding the learner's understanding of low-acidity wines."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "Examines regional variations in flavor profiles, connecting broader knowledge of wine to specific pairings."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "Addresses the unexpected pairing of low-acidity wines with spicy dishes, prompting curiosity about flavor interactions."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing food and wine pairings could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question for beginners.",
+        "Logical and unambiguous answer key.",
+        "Engaging and practical application of knowledge.",
+        "Provides specific insights into wine pairing."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding visual elements to enhance the learning experience.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=84 CODE=83",
+      "journeyQualityScore: LLM=80 CODE=90"
+    ]
+  }
+]

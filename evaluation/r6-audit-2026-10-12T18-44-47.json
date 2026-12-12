@@ -1,0 +1,2536 @@
+[
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 0,
+    "topicString": "fishing — Techniques",
+    "currentFocus": null,
+    "priorQuestions": [],
+    "priorCards": [],
+    "priorTopics": [],
+    "card": {
+      "id": "fishing-beginners-techniques",
+      "question": "Can you match these fishing techniques to their descriptions?",
+      "mechanic": "matching",
+      "topic": "fishing",
+      "thumbId": "fishing-default",
+      "knowledgeReveal": "Different fishing techniques cater to various environments and fish species. For instance, bait fishing relies on lures or live bait to attract fish, while fly fishing uses artificially made flies that mimic insects. Understanding these techniques helps beginners choose the right method for their fishing trips.",
+      "conversationTakeaway": "Bait fishing is popular for beginners because it requires less specialized gear than fly fishing.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Bait Fishing",
+          "right": "Using lures or live bait to attract fish"
+        },
+        {
+          "id": "p2",
+          "left": "Fly Fishing",
+          "right": "Casting lightweight flies to imitate insects"
+        },
+        {
+          "id": "p3",
+          "left": "Trolling",
+          "right": "Dragging bait or lures behind a moving boat"
+        },
+        {
+          "id": "p4",
+          "left": "Ice Fishing",
+          "right": "Fishing through a hole in frozen water"
+        }
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What basic equipment do you need for bait fishing as a beginner?",
+        "topic": "bait fishing equipment"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do water conditions affect the choice of fishing technique?",
+        "topic": "fishing techniques water conditions"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unique challenges does ice fishing present compared to regular fishing?",
+        "topic": "ice fishing challenges"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 5,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common fishing terms that a beginner can understand.",
+        "logicalValidity": "All pairs are unique and correctly matched, such as 'Bait Fishing' with 'Using lures or live bait to attract fish'.",
+        "engagementCreativity": "The matching mechanic encourages active participation and reinforces learning through interaction.",
+        "learningValue": "The reveal explains the differences between techniques, providing a clear understanding of why bait fishing is suitable for beginners.",
+        "intentAlignment": "The question directly addresses the user's focus on how beginners catch fish and what they need to get started.",
+        "nextQuestionQuality": "Each direction offers a meaningful follow-up, but the connection option is slightly less engaging than the others."
+      },
+      "weightedScore": 85,
+      "questionQualityScore": 83,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction builds on the bait fishing technique, providing practical information for beginners."
+        },
+        {
+          "type": "connection",
+          "score": 3,
+          "reason": "While relevant, the connection to water conditions may not be as directly actionable for a beginner."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This direction introduces a unique aspect of fishing that may intrigue beginners and expand their understanding."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Images or videos demonstrating each fishing technique could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible language for beginners.",
+        "Effective use of a matching mechanic to reinforce learning.",
+        "Relevant and practical follow-up questions."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding visual aids to enhance the learning experience.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 87,
+      "questionQualityScore": 86,
+      "journeyQualityScore": 90,
+      "verdict": "excellent"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=85 CODE=87",
+      "questionQualityScore: LLM=83 CODE=86",
+      "verdict: LLM=good CODE=excellent"
+    ]
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 1,
+    "topicString": "fishing — bait fishing equipment",
+    "currentFocus": "fishing — Techniques",
+    "priorQuestions": [
+      "Can you match these fishing techniques to their descriptions?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these fishing techniques to their descriptions?",
+        "knowledgeReveal": "Different fishing techniques cater to various environments and fish species. For instance, bait fishing relies on lures or live bait to attract fish, while fly fishing uses artificially made flies that mimic insects. Understanding these techniques helps beginners choose the right method for their fishing trips.",
+        "conversationTakeaway": "Bait fishing is popular for beginners because it requires less specialized gear than fly fishing."
+      }
+    ],
+    "priorTopics": [
+      "fishing — Techniques"
+    ],
+    "card": {
+      "id": "fishing-bait-types",
+      "question": "What type of bait would you use for catching catfish?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing",
+      "thumbId": "fishing-default",
+      "knowledgeReveal": "Catfish are often attracted to strong-smelling baits, which can include stink bait, chicken liver, or worms. These types of bait release odors that draw catfish to the hook, making them effective choices, especially in murky waters.",
+      "conversationTakeaway": "Catfish love strong-smelling baits like chicken liver — it’s all about that scent in the water!",
+      "options": [
+        {
+          "id": "a",
+          "text": "Live minnows"
+        },
+        {
+          "id": "b",
+          "text": "Worms"
+        },
+        {
+          "id": "c",
+          "text": "Chicken liver"
+        },
+        {
+          "id": "d",
+          "text": "Artificial lures"
+        }
+      ],
+      "correctIds": [
+        "c"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What essential gear do you need for bait fishing?",
+        "topic": "fishing bait fishing gear"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How does the type of bait influence the fishing technique you should use?",
+        "topic": "fishing bait techniques"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unusual baits have anglers used successfully over the years?",
+        "topic": "fishing unique bait"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terms that a beginner can understand, such as 'bait' and 'catfish'.",
+        "logicalValidity": "The correct answer is 'Chicken liver', but 'Worms' is also a plausible bait for catfish, making the key nonexclusive.",
+        "engagementCreativity": "The question engages the learner by focusing on a specific fish type and its bait preferences, but lacks a surprising element.",
+        "learningValue": "The knowledge reveal provides specific information about effective baits for catfish, enhancing understanding of bait selection.",
+        "intentAlignment": "The question directly addresses the user's focus on fishing techniques and bait, aligning well with the learning intent.",
+        "nextQuestionQuality": "The direction 'What essential gear do you need for bait fishing?' is somewhat generic and lacks a specific curiosity hook."
+      },
+      "weightedScore": 75,
+      "questionQualityScore": 75,
+      "journeyQualityScore": 80,
+      "criticalFailure": true,
+      "criticalFailureReasons": [
+        "The correct answer 'Chicken liver' is not exclusive as 'Worms' is also a valid bait for catfish, making the key nonexclusive."
+      ],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 3,
+          "reason": "While it asks about essential gear, it lacks specificity that would make it more engaging."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This direction effectively connects bait type to fishing technique, which is relevant and insightful."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "Asking about unusual baits can pique curiosity and lead to interesting discoveries."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Images of different baits and their effectiveness could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Directly addresses beginner fishing techniques.",
+        "Provides specific and useful information about bait."
+      ],
+      "issues": [
+        "Nonexclusive answer key due to plausible alternative options.",
+        "One next direction is too generic."
+      ],
+      "topImprovement": "Ensure the answer key is exclusive by revising the options to avoid plausible alternatives.",
+      "verdict": "needs_improvement"
+    },
+    "codeScores": {
+      "weightedScore": 73,
+      "questionQualityScore": 70,
+      "journeyQualityScore": 80,
+      "verdict": "poor"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=75 CODE=73",
+      "questionQualityScore: LLM=75 CODE=70",
+      "verdict: LLM=needs_improvement CODE=poor"
+    ]
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 2,
+    "topicString": "fishing — fishing bait techniques",
+    "currentFocus": "fishing — bait fishing equipment",
+    "priorQuestions": [
+      "Can you match these fishing techniques to their descriptions?",
+      "What type of bait would you use for catching catfish?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these fishing techniques to their descriptions?",
+        "knowledgeReveal": "Different fishing techniques cater to various environments and fish species. For instance, bait fishing relies on lures or live bait to attract fish, while fly fishing uses artificially made flies that mimic insects. Understanding these techniques helps beginners choose the right method for their fishing trips.",
+        "conversationTakeaway": "Bait fishing is popular for beginners because it requires less specialized gear than fly fishing."
+      },
+      {
+        "question": "What type of bait would you use for catching catfish?",
+        "knowledgeReveal": "Catfish are often attracted to strong-smelling baits, which can include stink bait, chicken liver, or worms. These types of bait release odors that draw catfish to the hook, making them effective choices, especially in murky waters.",
+        "conversationTakeaway": "Catfish love strong-smelling baits like chicken liver — it’s all about that scent in the water!"
+      }
+    ],
+    "priorTopics": [
+      "fishing — Techniques",
+      "fishing — bait fishing equipment"
+    ],
+    "card": {
+      "id": "fishing-bait-techniques",
+      "question": "What is the primary advantage of using live bait compared to artificial lures when fishing?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing",
+      "thumbId": "fishing-bait-techniques",
+      "knowledgeReveal": "Live bait tends to be more appealing to fish due to its natural movement and scent, which can trigger instinctual feeding responses in various species. This makes live bait particularly effective in certain conditions, especially when targeting species like bass or catfish that respond well to natural foraging behaviors.",
+      "conversationTakeaway": "Using live bait can significantly increase your chances of catching fish because it mimics their natural food sources more effectively than artificial lures.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Live bait mimics natural food, attracting fish more effectively."
+        },
+        {
+          "id": "b",
+          "text": "Live bait is often cheaper than artificial lures."
+        },
+        {
+          "id": "c",
+          "text": "Live bait can be reused multiple times without replacement."
+        },
+        {
+          "id": "d",
+          "text": "Live bait is more environmentally friendly than artificial lures."
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What are the best types of live bait for freshwater fishing?",
+        "topic": "freshwater fishing live bait types"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do different water temperatures affect fish preferences for bait?",
+        "topic": "water temperature fish bait preferences"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why do some experienced anglers prefer artificial lures over live bait?",
+        "topic": "artificial lures advantages"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terminology related to fishing, making it accessible for beginners.",
+        "logicalValidity": "The correct answer is 'a', but options 'b', 'c', and 'd' could be seen as plausible in certain contexts, which creates ambiguity.",
+        "engagementCreativity": "The question engages the learner by prompting them to think about the advantages of different bait types, but it lacks a surprising element.",
+        "learningValue": "The knowledge reveal provides specific insights about the effectiveness of live bait, which is a practical takeaway for beginners.",
+        "intentAlignment": "The question directly addresses the user's focus on bait fishing equipment and techniques, aligning well with their learning intent.",
+        "nextQuestionQuality": "The weakest direction is the SURPRISE option, which does not provide a compelling or unexpected angle on the topic."
+      },
+      "weightedScore": 75,
+      "questionQualityScore": 75,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages exploration of specific live bait types, which is relevant and informative."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects bait preferences to environmental factors, enhancing understanding of fishing conditions."
+        },
+        {
+          "type": "surprise",
+          "score": 2,
+          "reason": "This direction lacks a strong hook or unexpected element, making it less engaging."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Images of different types of live bait and artificial lures could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question for beginners.",
+        "Directly aligns with the user's focus on bait fishing.",
+        "Provides a practical and useful knowledge reveal."
+      ],
+      "issues": [
+        "Ambiguity in multiple-choice options could confuse learners.",
+        "Lacks a surprising element in the question."
+      ],
+      "topImprovement": "Clarify the multiple-choice options to ensure only one defensible correct answer.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 73,
+      "questionQualityScore": 70,
+      "journeyQualityScore": 80,
+      "verdict": "needs_improvement"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=75 CODE=73",
+      "questionQualityScore: LLM=75 CODE=70",
+      "verdict: LLM=good CODE=needs_improvement"
+    ]
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 3,
+    "topicString": "fishing — freshwater fishing live bait types",
+    "currentFocus": "fishing — fishing bait techniques",
+    "priorQuestions": [
+      "Can you match these fishing techniques to their descriptions?",
+      "What type of bait would you use for catching catfish?",
+      "What is the primary advantage of using live bait compared to artificial lures when fishing?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these fishing techniques to their descriptions?",
+        "knowledgeReveal": "Different fishing techniques cater to various environments and fish species. For instance, bait fishing relies on lures or live bait to attract fish, while fly fishing uses artificially made flies that mimic insects. Understanding these techniques helps beginners choose the right method for their fishing trips.",
+        "conversationTakeaway": "Bait fishing is popular for beginners because it requires less specialized gear than fly fishing."
+      },
+      {
+        "question": "What type of bait would you use for catching catfish?",
+        "knowledgeReveal": "Catfish are often attracted to strong-smelling baits, which can include stink bait, chicken liver, or worms. These types of bait release odors that draw catfish to the hook, making them effective choices, especially in murky waters.",
+        "conversationTakeaway": "Catfish love strong-smelling baits like chicken liver — it’s all about that scent in the water!"
+      },
+      {
+        "question": "What is the primary advantage of using live bait compared to artificial lures when fishing?",
+        "knowledgeReveal": "Live bait tends to be more appealing to fish due to its natural movement and scent, which can trigger instinctual feeding responses in various species. This makes live bait particularly effective in certain conditions, especially when targeting species like bass or catfish that respond well to natural foraging behaviors.",
+        "conversationTakeaway": "Using live bait can significantly increase your chances of catching fish because it mimics their natural food sources more effectively than artificial lures."
+      }
+    ],
+    "priorTopics": [
+      "fishing — Techniques",
+      "fishing — bait fishing equipment",
+      "fishing — fishing bait techniques"
+    ],
+    "card": {
+      "id": "fishing-live-bait-types",
+      "question": "Which types of live bait are most effective for freshwater fishing?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing",
+      "thumbId": "fishing-live-bait",
+      "knowledgeReveal": "Common types of live bait for freshwater fishing include nightcrawlers, minnows, and worms. Nightcrawlers are great for a variety of freshwater species, while minnows are particularly effective for predatory fish like bass and pike. Understanding which species respond best to each type of bait can greatly enhance your fishing success.",
+      "conversationTakeaway": "Using nightcrawlers and minnows can significantly increase your chances of catching different freshwater fish species.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nightcrawlers"
+        },
+        {
+          "id": "b",
+          "text": "Fake flies"
+        },
+        {
+          "id": "c",
+          "text": "Chocolate bars"
+        },
+        {
+          "id": "d",
+          "text": "Minnows"
+        }
+      ],
+      "correctIds": [
+        "a",
+        "d"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What techniques can be used to effectively present live bait to freshwater fish?",
+        "topic": "fishing live bait techniques"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How does the choice of live bait affect the type of tackle and rigging you should use?",
+        "topic": "fishing tackle rigging live bait"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why do some anglers prefer using live bait in specific seasons or weather conditions?",
+        "topic": "fishing seasons live bait effectiveness"
+      }
+    ],
+    "schemaFailures": [
+      {
+        "field": "correctIds",
+        "rule": "array with exactly 1 option id",
+        "found": "[\"a\",\"d\"]"
+      }
+    ],
+    "llmEval": null,
+    "codeScores": {
+      "weightedScore": null,
+      "questionQualityScore": null,
+      "journeyQualityScore": null,
+      "verdict": "poor"
+    },
+    "discrepancies": []
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 4,
+    "topicString": "fishing — fishing seasons live bait effectiveness",
+    "currentFocus": "fishing — freshwater fishing live bait types",
+    "priorQuestions": [
+      "Can you match these fishing techniques to their descriptions?",
+      "What type of bait would you use for catching catfish?",
+      "What is the primary advantage of using live bait compared to artificial lures when fishing?",
+      "Which types of live bait are most effective for freshwater fishing?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these fishing techniques to their descriptions?",
+        "knowledgeReveal": "Different fishing techniques cater to various environments and fish species. For instance, bait fishing relies on lures or live bait to attract fish, while fly fishing uses artificially made flies that mimic insects. Understanding these techniques helps beginners choose the right method for their fishing trips.",
+        "conversationTakeaway": "Bait fishing is popular for beginners because it requires less specialized gear than fly fishing."
+      },
+      {
+        "question": "What type of bait would you use for catching catfish?",
+        "knowledgeReveal": "Catfish are often attracted to strong-smelling baits, which can include stink bait, chicken liver, or worms. These types of bait release odors that draw catfish to the hook, making them effective choices, especially in murky waters.",
+        "conversationTakeaway": "Catfish love strong-smelling baits like chicken liver — it’s all about that scent in the water!"
+      },
+      {
+        "question": "What is the primary advantage of using live bait compared to artificial lures when fishing?",
+        "knowledgeReveal": "Live bait tends to be more appealing to fish due to its natural movement and scent, which can trigger instinctual feeding responses in various species. This makes live bait particularly effective in certain conditions, especially when targeting species like bass or catfish that respond well to natural foraging behaviors.",
+        "conversationTakeaway": "Using live bait can significantly increase your chances of catching fish because it mimics their natural food sources more effectively than artificial lures."
+      },
+      {
+        "question": "Which types of live bait are most effective for freshwater fishing?",
+        "knowledgeReveal": "Common types of live bait for freshwater fishing include nightcrawlers, minnows, and worms. Nightcrawlers are great for a variety of freshwater species, while minnows are particularly effective for predatory fish like bass and pike. Understanding which species respond best to each type of bait can greatly enhance your fishing success.",
+        "conversationTakeaway": "Using nightcrawlers and minnows can significantly increase your chances of catching different freshwater fish species."
+      }
+    ],
+    "priorTopics": [
+      "fishing — Techniques",
+      "fishing — bait fishing equipment",
+      "fishing — fishing bait techniques",
+      "fishing — freshwater fishing live bait types"
+    ],
+    "card": {
+      "id": "fishing-seasons-live-bait-effectiveness",
+      "question": "During which season is live bait most effective for freshwater fishing, especially for species like bass and trout?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing",
+      "thumbId": "fishing-default",
+      "knowledgeReveal": "Live bait tends to be most effective during the spring and fall. In spring, fish are actively feeding to prepare for spawning, while in fall, they feed heavily to prepare for winter. Using bait like minnows or worms can significantly increase your chances during these peak feeding times.",
+      "conversationTakeaway": "Spring and fall are the prime seasons for using live bait to catch bass and trout because fish are more likely to bite as they prepare for spawning and winter.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Winter"
+        },
+        {
+          "id": "b",
+          "text": "Spring"
+        },
+        {
+          "id": "c",
+          "text": "Summer"
+        },
+        {
+          "id": "d",
+          "text": "Fall"
+        }
+      ],
+      "correctIds": [
+        "b",
+        "d"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What specific live bait is most effective for targeting bass in spring?",
+        "topic": "bass live bait spring effectiveness"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do water temperature changes affect fish behavior and bait choice?",
+        "topic": "water temperature fish behavior"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why do some anglers prefer live bait over artificial lures during certain seasons?",
+        "topic": "live bait advantages over artificial"
+      }
+    ],
+    "schemaFailures": [
+      {
+        "field": "correctIds",
+        "rule": "array with exactly 1 option id",
+        "found": "[\"b\",\"d\"]"
+      }
+    ],
+    "llmEval": null,
+    "codeScores": {
+      "weightedScore": null,
+      "questionQualityScore": null,
+      "journeyQualityScore": null,
+      "verdict": "poor"
+    },
+    "discrepancies": []
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 5,
+    "topicString": "fishing — water temperature fish behavior",
+    "currentFocus": "fishing — fishing seasons live bait effectiveness",
+    "priorQuestions": [
+      "Can you match these fishing techniques to their descriptions?",
+      "What type of bait would you use for catching catfish?",
+      "What is the primary advantage of using live bait compared to artificial lures when fishing?",
+      "Which types of live bait are most effective for freshwater fishing?",
+      "During which season is live bait most effective for freshwater fishing, especially for species like bass and trout?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these fishing techniques to their descriptions?",
+        "knowledgeReveal": "Different fishing techniques cater to various environments and fish species. For instance, bait fishing relies on lures or live bait to attract fish, while fly fishing uses artificially made flies that mimic insects. Understanding these techniques helps beginners choose the right method for their fishing trips.",
+        "conversationTakeaway": "Bait fishing is popular for beginners because it requires less specialized gear than fly fishing."
+      },
+      {
+        "question": "What type of bait would you use for catching catfish?",
+        "knowledgeReveal": "Catfish are often attracted to strong-smelling baits, which can include stink bait, chicken liver, or worms. These types of bait release odors that draw catfish to the hook, making them effective choices, especially in murky waters.",
+        "conversationTakeaway": "Catfish love strong-smelling baits like chicken liver — it’s all about that scent in the water!"
+      },
+      {
+        "question": "What is the primary advantage of using live bait compared to artificial lures when fishing?",
+        "knowledgeReveal": "Live bait tends to be more appealing to fish due to its natural movement and scent, which can trigger instinctual feeding responses in various species. This makes live bait particularly effective in certain conditions, especially when targeting species like bass or catfish that respond well to natural foraging behaviors.",
+        "conversationTakeaway": "Using live bait can significantly increase your chances of catching fish because it mimics their natural food sources more effectively than artificial lures."
+      },
+      {
+        "question": "Which types of live bait are most effective for freshwater fishing?",
+        "knowledgeReveal": "Common types of live bait for freshwater fishing include nightcrawlers, minnows, and worms. Nightcrawlers are great for a variety of freshwater species, while minnows are particularly effective for predatory fish like bass and pike. Understanding which species respond best to each type of bait can greatly enhance your fishing success.",
+        "conversationTakeaway": "Using nightcrawlers and minnows can significantly increase your chances of catching different freshwater fish species."
+      },
+      {
+        "question": "During which season is live bait most effective for freshwater fishing, especially for species like bass and trout?",
+        "knowledgeReveal": "Live bait tends to be most effective during the spring and fall. In spring, fish are actively feeding to prepare for spawning, while in fall, they feed heavily to prepare for winter. Using bait like minnows or worms can significantly increase your chances during these peak feeding times.",
+        "conversationTakeaway": "Spring and fall are the prime seasons for using live bait to catch bass and trout because fish are more likely to bite as they prepare for spawning and winter."
+      }
+    ],
+    "priorTopics": [
+      "fishing — Techniques",
+      "fishing — bait fishing equipment",
+      "fishing — fishing bait techniques",
+      "fishing — freshwater fishing live bait types",
+      "fishing — fishing seasons live bait effectiveness"
+    ],
+    "card": {
+      "id": "fishing-water-temperature-fish-behavior",
+      "question": "How does water temperature affect fish behavior and their feeding habits?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing",
+      "thumbId": "fishing-water-temperature",
+      "knowledgeReveal": "Fish are ectothermic, meaning their body temperature matches the water around them. Warmer water typically increases metabolic rates, leading to heightened activity and feeding, while colder temperatures can slow their movement and appetite. Understanding temperature preferences helps anglers choose the best times to fish and which species are likely to be active.",
+      "conversationTakeaway": "In warmer months, fish are generally more active and feeding more aggressively, making it a prime time for anglers to fish.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fish are more likely to feed actively in warmer water."
+        },
+        {
+          "id": "b",
+          "text": "Colder water increases fish metabolism and feeding."
+        },
+        {
+          "id": "c",
+          "text": "Fish behavior is unaffected by water temperature."
+        },
+        {
+          "id": "d",
+          "text": "Fish will always feed equally regardless of temperature."
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What specific water temperature ranges do different fish species prefer?",
+        "topic": "fishing species temperature preferences"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do changing temperatures throughout the day affect fishing success?",
+        "topic": "fishing daily temperature patterns"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unusual fish behavior can occur during extreme temperature fluctuations?",
+        "topic": "fishing extreme temperature fish behavior"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and relates directly to fish behavior, which is accessible for beginners.",
+        "logicalValidity": "The correct answer is 'a', but option 'b' is misleading as colder water does not increase metabolism.",
+        "engagementCreativity": "The question engages learners by connecting water temperature to fish behavior, which is a practical aspect of fishing.",
+        "learningValue": "The knowledge reveal explains how temperature affects fish metabolism and behavior, providing actionable insights for anglers.",
+        "intentAlignment": "The question directly addresses the user's focus on fishing seasons and live bait effectiveness by linking temperature to fish activity.",
+        "nextQuestionQuality": "The weakest direction is the CONNECTION option, which is somewhat generic and lacks specificity about temperature changes."
+      },
+      "weightedScore": 76,
+      "questionQualityScore": 76,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages exploration of specific temperature preferences, which is valuable for understanding fish behavior."
+        },
+        {
+          "type": "connection",
+          "score": 3,
+          "reason": "While relevant, this direction could be more specific about how temperature changes impact fishing success."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This direction introduces an unexpected aspect of fish behavior, which can intrigue learners."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing temperature ranges and corresponding fish species could enhance understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Directly addresses beginner fishing concepts.",
+        "Engaging and relevant to practical fishing scenarios.",
+        "Provides actionable insights for anglers."
+      ],
+      "issues": [
+        "One distractor option is misleading regarding fish metabolism in colder water."
+      ],
+      "topImprovement": "Clarify the misleading option about colder water and fish metabolism.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 76,
+      "questionQualityScore": 74,
+      "journeyQualityScore": 80,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "questionQualityScore: LLM=76 CODE=74"
+    ]
+  },
+  {
+    "sessionTopic": "origami",
+    "cardIndex": 0,
+    "topicString": "origami — origami",
+    "currentFocus": null,
+    "priorQuestions": [],
+    "priorCards": [],
+    "priorTopics": [],
+    "card": {
+      "id": "origami-basic-folds",
+      "question": "Can you identify these fundamental origami folds by matching them to their descriptions?",
+      "mechanic": "matching",
+      "topic": "origami",
+      "thumbId": "origami-default",
+      "knowledgeReveal": "Mastering the basic folds is essential for all origami. The Valley Fold creates a crease by folding the paper towards you, while the Mountain Fold is made by folding away from you. Understanding these folds allows you to tackle a variety of simple origami projects effectively.",
+      "conversationTakeaway": "The Valley and Mountain Folds are the foundational techniques that will let you create almost any origami shape.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Valley Fold",
+          "right": "Folding the paper towards you to create a crease"
+        },
+        {
+          "id": "p2",
+          "left": "Mountain Fold",
+          "right": "Folding the paper away from you to create a crease"
+        },
+        {
+          "id": "p3",
+          "left": "Reverse Fold",
+          "right": "Making a fold in the opposite direction of the existing crease"
+        },
+        {
+          "id": "p4",
+          "left": "Squash Fold",
+          "right": "Flattening a point of paper to create a new shape"
+        }
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What is the process of making a simple origami crane?",
+        "topic": "simple origami crane instructions"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do basic folds apply to more complex origami designs?",
+        "topic": "origami complex designs basic folds"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What common paper types work best for beginners in origami?",
+        "topic": "origami paper types for beginners"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 5,
+        "logicalValidity": 5,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terminology that beginners can easily understand.",
+        "logicalValidity": "All pairs are correctly matched with unique IDs and clear descriptions, ensuring no ambiguity in the answers.",
+        "engagementCreativity": "The matching mechanic encourages active participation and reinforces learning through interaction.",
+        "learningValue": "The knowledge reveal provides specific insights about the Valley and Mountain Folds, which are essential for creating origami shapes.",
+        "intentAlignment": "The question directly addresses the user's focus on basic origami folds and techniques.",
+        "nextQuestionQuality": "The directions are relevant, but the connection option could be more specific about how basic folds lead to specific designs."
+      },
+      "weightedScore": 85,
+      "questionQualityScore": 84,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "The question about making a simple origami crane is relevant and builds on the basic folds learned."
+        },
+        {
+          "type": "connection",
+          "score": 3,
+          "reason": "The connection question is somewhat vague; it could specify which complex designs to discuss."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "The question about common paper types is engaging and provides practical advice for beginners."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing the folds and examples of origami figures could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible language for beginners.",
+        "Effective use of a matching mechanic to reinforce learning.",
+        "Relevant and practical knowledge reveal."
+      ],
+      "issues": [
+        "The connection question could be more specific."
+      ],
+      "topImprovement": "Clarify the connection question to specify which complex designs relate to the basic folds.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 90,
+      "questionQualityScore": 90,
+      "journeyQualityScore": 90,
+      "verdict": "excellent"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=85 CODE=90",
+      "questionQualityScore: LLM=84 CODE=90",
+      "verdict: LLM=good CODE=excellent"
+    ]
+  },
+  {
+    "sessionTopic": "origami",
+    "cardIndex": 1,
+    "topicString": "origami — simple origami crane instructions",
+    "currentFocus": "origami — origami",
+    "priorQuestions": [
+      "Can you identify these fundamental origami folds by matching them to their descriptions?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you identify these fundamental origami folds by matching them to their descriptions?",
+        "knowledgeReveal": "Mastering the basic folds is essential for all origami. The Valley Fold creates a crease by folding the paper towards you, while the Mountain Fold is made by folding away from you. Understanding these folds allows you to tackle a variety of simple origami projects effectively.",
+        "conversationTakeaway": "The Valley and Mountain Folds are the foundational techniques that will let you create almost any origami shape."
+      }
+    ],
+    "priorTopics": [
+      "origami — origami"
+    ],
+    "card": {
+      "id": "origami-simple-crane-steps",
+      "question": "What are the correct steps to fold a simple origami crane?",
+      "mechanic": "sequence",
+      "topic": "origami",
+      "thumbId": "origami-default",
+      "knowledgeReveal": "To create a simple origami crane, begin with a square piece of paper and follow these steps: 1. Fold the paper diagonally in half to form a triangle. 2. Fold the top corners down to meet the bottom tip of the triangle, creating a diamond shape. 3. Fold the bottom flaps upwards towards the top point. 4. Open the wings by pulling the sides apart while pushing the base down. This step-by-step process allows you to transform a flat sheet into a classic design.",
+      "conversationTakeaway": "Folding an origami crane involves a series of simple, specific steps that can be mastered with practice.",
+      "sequence": [
+        {
+          "id": "1",
+          "text": "Fold the square paper diagonally in half to form a triangle."
+        },
+        {
+          "id": "2",
+          "text": "Fold the top corners down to the bottom tip of the triangle."
+        },
+        {
+          "id": "3",
+          "text": "Fold the bottom flaps upwards towards the top point."
+        },
+        {
+          "id": "4",
+          "text": "Pull the sides apart while pushing the base down to open the wings."
+        }
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What common mistakes should you avoid when folding an origami crane?",
+        "topic": "origami common mistakes"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do different paper types affect your origami creations?",
+        "topic": "origami paper types"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why is the crane considered a significant symbol in origami culture?",
+        "topic": "origami crane symbolism"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 5,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The steps are clearly outlined and easy to follow for a beginner, making it accessible.",
+        "logicalValidity": "The sequence of steps is logically ordered and accurately describes how to fold an origami crane.",
+        "engagementCreativity": "The question engages the learner with a practical task that is creative and hands-on.",
+        "learningValue": "The knowledge reveal provides a clear understanding of the folding process, enhancing the learner's skills.",
+        "intentAlignment": "The question directly addresses the user's intent to learn basic origami techniques.",
+        "nextQuestionQuality": "The connection question about paper types is somewhat relevant but lacks a direct tie to the crane folding process."
+      },
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question encourages learners to reflect on their technique, which is valuable for improvement."
+        },
+        {
+          "type": "connection",
+          "score": 3,
+          "reason": "While relevant, the question about paper types could be more directly tied to the crane folding process."
+        },
+        {
+          "type": "surprise",
+          "score": 3,
+          "reason": "The significance of the crane in culture is interesting but may not directly enhance the practical skills of the learner."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "A video demonstration of the folding process could greatly enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and logical sequence of steps for beginners.",
+        "Engaging and practical task that encourages hands-on learning.",
+        "Directly aligns with the user's intent to learn basic origami."
+      ],
+      "issues": [
+        "The connection question could be more relevant to the specific task of folding a crane."
+      ],
+      "topImprovement": "Enhance the connection question to tie it more closely to the crane folding process.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 84,
+      "questionQualityScore": 86,
+      "journeyQualityScore": 80,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=83 CODE=84",
+      "questionQualityScore: LLM=80 CODE=86"
+    ]
+  },
+  {
+    "sessionTopic": "origami",
+    "cardIndex": 2,
+    "topicString": "origami — origami paper types",
+    "currentFocus": "origami — simple origami crane instructions",
+    "priorQuestions": [
+      "Can you identify these fundamental origami folds by matching them to their descriptions?",
+      "What are the correct steps to fold a simple origami crane?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you identify these fundamental origami folds by matching them to their descriptions?",
+        "knowledgeReveal": "Mastering the basic folds is essential for all origami. The Valley Fold creates a crease by folding the paper towards you, while the Mountain Fold is made by folding away from you. Understanding these folds allows you to tackle a variety of simple origami projects effectively.",
+        "conversationTakeaway": "The Valley and Mountain Folds are the foundational techniques that will let you create almost any origami shape."
+      },
+      {
+        "question": "What are the correct steps to fold a simple origami crane?",
+        "knowledgeReveal": "To create a simple origami crane, begin with a square piece of paper and follow these steps: 1. Fold the paper diagonally in half to form a triangle. 2. Fold the top corners down to meet the bottom tip of the triangle, creating a diamond shape. 3. Fold the bottom flaps upwards towards the top point. 4. Open the wings by pulling the sides apart while pushing the base down. This step-by-step process allows you to transform a flat sheet into a classic design.",
+        "conversationTakeaway": "Folding an origami crane involves a series of simple, specific steps that can be mastered with practice."
+      }
+    ],
+    "priorTopics": [
+      "origami — origami",
+      "origami — simple origami crane instructions"
+    ],
+    "card": {
+      "id": "origami-paper-types",
+      "question": "Which type of paper is best suited for origami, considering factors like weight, texture, and color?",
+      "mechanic": "multiple-choice",
+      "topic": "origami",
+      "thumbId": "origami-paper-types",
+      "knowledgeReveal": "Origami paper, such as kami, is specifically designed for folding — it's light yet strong, allowing for sharp creases and intricate designs. Other options like printer paper or tissue paper can work but may not yield the same results due to their weight and flexibility. Choosing the right paper affects the overall success of your origami project.",
+      "conversationTakeaway": "Using the right origami paper makes folding easier and your designs sharper and more defined.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kami paper, specifically designed for origami"
+        },
+        {
+          "id": "b",
+          "text": "Printer paper, commonly used for everyday tasks"
+        },
+        {
+          "id": "c",
+          "text": "Tissue paper, which is light but too fragile for detailed folds"
+        },
+        {
+          "id": "d",
+          "text": "Construction paper, which is thick and hard to fold"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What are the differences between various types of origami paper, like kami and washi?",
+        "topic": "origami paper types comparison"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How does the choice of paper affect the durability and appearance of your origami figures?",
+        "topic": "origami paper effects on figures"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unusual materials can be used for origami beyond traditional paper?",
+        "topic": "origami alternative materials"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terms related to origami paper, making it accessible for beginners.",
+        "logicalValidity": "The correct answer is 'Kami paper, specifically designed for origami', which is accurate and distinct from the other options.",
+        "engagementCreativity": "The question invites learners to think about the practical aspects of paper choice, which is engaging and relevant to their origami practice.",
+        "learningValue": "The knowledge reveal explains the importance of using the right paper for origami, providing specific insights that enhance understanding.",
+        "intentAlignment": "The question directly addresses the user's focus on origami basics and paper types, aligning well with their learning intent.",
+        "nextQuestionQuality": "The weakest direction is the SURPRISE option, which, while interesting, may not directly connect to the immediate learning goals of a beginner."
+      },
+      "weightedScore": 80,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "Exploring differences between types of origami paper builds on the current knowledge and encourages deeper understanding."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "Discussing how paper choice affects durability and appearance connects practical knowledge with outcomes in origami."
+        },
+        {
+          "type": "surprise",
+          "score": 2,
+          "reason": "While intriguing, the SURPRISE option about unusual materials may not be as relevant for beginners focused on traditional techniques."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual examples of different types of origami paper could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question for beginners.",
+        "Directly relevant to the user's current focus on origami.",
+        "Provides valuable insights into the importance of paper choice."
+      ],
+      "issues": [],
+      "topImprovement": "Enhance the SURPRISE direction to better connect with beginner interests in practical origami techniques.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 80,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 80,
+      "verdict": "good"
+    },
+    "discrepancies": []
+  },
+  {
+    "sessionTopic": "origami",
+    "cardIndex": 3,
+    "topicString": "origami — origami paper types comparison",
+    "currentFocus": "origami — origami paper types",
+    "priorQuestions": [
+      "Can you identify these fundamental origami folds by matching them to their descriptions?",
+      "What are the correct steps to fold a simple origami crane?",
+      "Which type of paper is best suited for origami, considering factors like weight, texture, and color?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you identify these fundamental origami folds by matching them to their descriptions?",
+        "knowledgeReveal": "Mastering the basic folds is essential for all origami. The Valley Fold creates a crease by folding the paper towards you, while the Mountain Fold is made by folding away from you. Understanding these folds allows you to tackle a variety of simple origami projects effectively.",
+        "conversationTakeaway": "The Valley and Mountain Folds are the foundational techniques that will let you create almost any origami shape."
+      },
+      {
+        "question": "What are the correct steps to fold a simple origami crane?",
+        "knowledgeReveal": "To create a simple origami crane, begin with a square piece of paper and follow these steps: 1. Fold the paper diagonally in half to form a triangle. 2. Fold the top corners down to meet the bottom tip of the triangle, creating a diamond shape. 3. Fold the bottom flaps upwards towards the top point. 4. Open the wings by pulling the sides apart while pushing the base down. This step-by-step process allows you to transform a flat sheet into a classic design.",
+        "conversationTakeaway": "Folding an origami crane involves a series of simple, specific steps that can be mastered with practice."
+      },
+      {
+        "question": "Which type of paper is best suited for origami, considering factors like weight, texture, and color?",
+        "knowledgeReveal": "Origami paper, such as kami, is specifically designed for folding — it's light yet strong, allowing for sharp creases and intricate designs. Other options like printer paper or tissue paper can work but may not yield the same results due to their weight and flexibility. Choosing the right paper affects the overall success of your origami project.",
+        "conversationTakeaway": "Using the right origami paper makes folding easier and your designs sharper and more defined."
+      }
+    ],
+    "priorTopics": [
+      "origami — origami",
+      "origami — simple origami crane instructions",
+      "origami — origami paper types"
+    ],
+    "card": {
+      "id": "origami-paper-types-comparison",
+      "question": "Which of these origami papers is most suitable for creating intricate designs, considering factors like folding ability and durability?",
+      "mechanic": "multiple-choice",
+      "topic": "origami",
+      "thumbId": "origami-basic",
+      "knowledgeReveal": "Tissue paper is lightweight and folds easily, making it ideal for intricate designs. However, it can tear easily. On the other hand, kami paper is thicker and more durable, providing a balance of foldability and strength, which is useful for both simple and complex models. Understanding these differences helps you choose the right paper for your origami projects.",
+      "conversationTakeaway": "For detailed origami designs, tissue paper offers flexibility, but it's important to know it can be fragile compared to sturdier options like kami paper.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tissue paper"
+        },
+        {
+          "id": "b",
+          "text": "Kami paper"
+        },
+        {
+          "id": "c",
+          "text": "Cardstock"
+        },
+        {
+          "id": "d",
+          "text": "Newspaper"
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What unique properties make kami paper a popular choice for origami artists?",
+        "topic": "kami paper properties"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How does the weight of the paper affect the folding technique and final appearance?",
+        "topic": "origami paper weight effects"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What happens when you use the wrong type of paper for complex origami designs?",
+        "topic": "origami paper mistakes"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 4,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terms related to origami paper, making it accessible for beginners.",
+        "logicalValidity": "The correct answer is 'Kami paper', but 'Tissue paper' could also be seen as suitable for intricate designs, leading to ambiguity.",
+        "engagementCreativity": "The question engages the learner by prompting them to think about the suitability of different paper types, but it lacks a surprising element.",
+        "learningValue": "The knowledge reveal provides specific insights about the properties of tissue and kami paper, enhancing understanding of paper selection for origami.",
+        "intentAlignment": "The question aligns well with the user's focus on origami paper types and their practical applications.",
+        "nextQuestionQuality": "The connection direction is somewhat generic, lacking a specific hook to deepen understanding."
+      },
+      "weightedScore": 73,
+      "questionQualityScore": 74,
+      "journeyQualityScore": 70,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages exploration of kami paper's unique properties, which is relevant and informative."
+        },
+        {
+          "type": "connection",
+          "score": 3,
+          "reason": "While it connects paper weight to folding techniques, it lacks specificity that would make it more engaging."
+        },
+        {
+          "type": "surprise",
+          "score": 3,
+          "reason": "This direction hints at consequences of using the wrong paper, but it could be more specific to enhance curiosity."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual examples of different origami papers and their effects on designs could enhance understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question for beginners.",
+        "Relevant knowledge reveal that enhances understanding of paper types.",
+        "Good alignment with user intent regarding origami paper."
+      ],
+      "issues": [
+        "Ambiguity in the correct answer due to the potential suitability of multiple paper types.",
+        "Connection direction lacks specificity and engagement."
+      ],
+      "topImprovement": "Clarify the correct answer to avoid ambiguity and enhance the engagement of the connection direction.",
+      "verdict": "needs_improvement"
+    },
+    "codeScores": {
+      "weightedScore": 70,
+      "questionQualityScore": 70,
+      "journeyQualityScore": 70,
+      "verdict": "needs_improvement"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=73 CODE=70",
+      "questionQualityScore: LLM=74 CODE=70"
+    ]
+  },
+  {
+    "sessionTopic": "origami",
+    "cardIndex": 4,
+    "topicString": "origami — origami paper mistakes",
+    "currentFocus": "origami — origami paper types comparison",
+    "priorQuestions": [
+      "Can you identify these fundamental origami folds by matching them to their descriptions?",
+      "What are the correct steps to fold a simple origami crane?",
+      "Which type of paper is best suited for origami, considering factors like weight, texture, and color?",
+      "Which of these origami papers is most suitable for creating intricate designs, considering factors like folding ability and durability?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you identify these fundamental origami folds by matching them to their descriptions?",
+        "knowledgeReveal": "Mastering the basic folds is essential for all origami. The Valley Fold creates a crease by folding the paper towards you, while the Mountain Fold is made by folding away from you. Understanding these folds allows you to tackle a variety of simple origami projects effectively.",
+        "conversationTakeaway": "The Valley and Mountain Folds are the foundational techniques that will let you create almost any origami shape."
+      },
+      {
+        "question": "What are the correct steps to fold a simple origami crane?",
+        "knowledgeReveal": "To create a simple origami crane, begin with a square piece of paper and follow these steps: 1. Fold the paper diagonally in half to form a triangle. 2. Fold the top corners down to meet the bottom tip of the triangle, creating a diamond shape. 3. Fold the bottom flaps upwards towards the top point. 4. Open the wings by pulling the sides apart while pushing the base down. This step-by-step process allows you to transform a flat sheet into a classic design.",
+        "conversationTakeaway": "Folding an origami crane involves a series of simple, specific steps that can be mastered with practice."
+      },
+      {
+        "question": "Which type of paper is best suited for origami, considering factors like weight, texture, and color?",
+        "knowledgeReveal": "Origami paper, such as kami, is specifically designed for folding — it's light yet strong, allowing for sharp creases and intricate designs. Other options like printer paper or tissue paper can work but may not yield the same results due to their weight and flexibility. Choosing the right paper affects the overall success of your origami project.",
+        "conversationTakeaway": "Using the right origami paper makes folding easier and your designs sharper and more defined."
+      },
+      {
+        "question": "Which of these origami papers is most suitable for creating intricate designs, considering factors like folding ability and durability?",
+        "knowledgeReveal": "Tissue paper is lightweight and folds easily, making it ideal for intricate designs. However, it can tear easily. On the other hand, kami paper is thicker and more durable, providing a balance of foldability and strength, which is useful for both simple and complex models. Understanding these differences helps you choose the right paper for your origami projects.",
+        "conversationTakeaway": "For detailed origami designs, tissue paper offers flexibility, but it's important to know it can be fragile compared to sturdier options like kami paper."
+      }
+    ],
+    "priorTopics": [
+      "origami — origami",
+      "origami — simple origami crane instructions",
+      "origami — origami paper types",
+      "origami — origami paper types comparison"
+    ],
+    "card": {
+      "id": "origami-paper-mistakes",
+      "question": "What common mistakes can occur when selecting and using origami paper that might affect your folding results?",
+      "mechanic": "multiple-choice",
+      "topic": "origami",
+      "thumbId": "origami-basic",
+      "knowledgeReveal": "Using the wrong type of paper can lead to issues like tears or inability to hold creases. For instance, glossy paper tends to slip and may not hold folds well, while too-thick paper can be difficult to manipulate. Understanding these common pitfalls helps ensure a smoother origami experience.",
+      "conversationTakeaway": "Choosing the right origami paper is crucial — using glossy or overly thick paper can ruin your folds and designs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Choosing glossy paper can make it easier to fold and create smoother designs."
+        },
+        {
+          "id": "b",
+          "text": "Using paper that's too thick can make folds difficult and lead to tears."
+        },
+        {
+          "id": "c",
+          "text": "Regular printer paper is always the best choice for all origami projects."
+        },
+        {
+          "id": "d",
+          "text": "Ignoring the paper's weight and color has no impact on the folding process."
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What are some techniques to fix common mistakes made with origami paper?",
+        "topic": "origami paper mistake fixes"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do different types of origami paper affect the final appearance of a model?",
+        "topic": "origami paper types and model quality"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unexpected materials can be used for origami, and how do they compare to traditional paper?",
+        "topic": "alternative origami materials"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 1,
+        "engagementCreativity": 3,
+        "learningValue": 3,
+        "intentAlignment": 4,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and focuses on common mistakes, which is accessible for beginners.",
+        "logicalValidity": "The correct answer is 'b', but 'c' is misleading as it suggests regular printer paper is always the best choice, which is not true for all projects.",
+        "engagementCreativity": "The question engages learners by addressing common pitfalls, but it lacks a surprising or creative element.",
+        "learningValue": "The reveal provides useful information about the impact of paper choice on folding, but it does not introduce a new concept beyond what has been previously covered.",
+        "intentAlignment": "The question aligns well with the user's focus on origami paper types and their effects on folding.",
+        "nextQuestionQuality": "The weakest direction is the CONNECTION option, which is somewhat generic and does not provide a strong new angle."
+      },
+      "weightedScore": 61,
+      "questionQualityScore": 66,
+      "journeyQualityScore": 70,
+      "criticalFailure": true,
+      "criticalFailureReasons": [
+        "The answer key is nonexclusive; both 'b' and 'c' can be argued based on context, as some may find regular printer paper suitable for certain simple projects."
+      ],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages exploration of techniques to correct mistakes, which is valuable for learners."
+        },
+        {
+          "type": "connection",
+          "score": 2,
+          "reason": "This option is generic and does not provide a strong new angle on the topic."
+        },
+        {
+          "type": "surprise",
+          "score": 3,
+          "reason": "This direction introduces unexpected materials, which could be intriguing but lacks specificity."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual examples of different types of origami paper and their effects on folding could enhance understanding."
+      },
+      "factualVerificationNeeded": true,
+      "strengths": [
+        "Addresses common mistakes, which is relevant for beginners.",
+        "Aligns well with the user's current focus on origami paper types."
+      ],
+      "issues": [
+        "The answer key is nonexclusive, leading to potential confusion.",
+        "The engagement could be improved with more creative or surprising elements."
+      ],
+      "topImprovement": "Clarify the answer key to ensure exclusivity and accuracy.",
+      "verdict": "needs_improvement"
+    },
+    "codeScores": {
+      "weightedScore": 58,
+      "questionQualityScore": 53,
+      "journeyQualityScore": 70,
+      "verdict": "poor"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=61 CODE=58",
+      "questionQualityScore: LLM=66 CODE=53",
+      "verdict: LLM=needs_improvement CODE=poor"
+    ]
+  },
+  {
+    "sessionTopic": "origami",
+    "cardIndex": 5,
+    "topicString": "origami — origami paper types and model quality",
+    "currentFocus": "origami — origami paper mistakes",
+    "priorQuestions": [
+      "Can you identify these fundamental origami folds by matching them to their descriptions?",
+      "What are the correct steps to fold a simple origami crane?",
+      "Which type of paper is best suited for origami, considering factors like weight, texture, and color?",
+      "Which of these origami papers is most suitable for creating intricate designs, considering factors like folding ability and durability?",
+      "What common mistakes can occur when selecting and using origami paper that might affect your folding results?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you identify these fundamental origami folds by matching them to their descriptions?",
+        "knowledgeReveal": "Mastering the basic folds is essential for all origami. The Valley Fold creates a crease by folding the paper towards you, while the Mountain Fold is made by folding away from you. Understanding these folds allows you to tackle a variety of simple origami projects effectively.",
+        "conversationTakeaway": "The Valley and Mountain Folds are the foundational techniques that will let you create almost any origami shape."
+      },
+      {
+        "question": "What are the correct steps to fold a simple origami crane?",
+        "knowledgeReveal": "To create a simple origami crane, begin with a square piece of paper and follow these steps: 1. Fold the paper diagonally in half to form a triangle. 2. Fold the top corners down to meet the bottom tip of the triangle, creating a diamond shape. 3. Fold the bottom flaps upwards towards the top point. 4. Open the wings by pulling the sides apart while pushing the base down. This step-by-step process allows you to transform a flat sheet into a classic design.",
+        "conversationTakeaway": "Folding an origami crane involves a series of simple, specific steps that can be mastered with practice."
+      },
+      {
+        "question": "Which type of paper is best suited for origami, considering factors like weight, texture, and color?",
+        "knowledgeReveal": "Origami paper, such as kami, is specifically designed for folding — it's light yet strong, allowing for sharp creases and intricate designs. Other options like printer paper or tissue paper can work but may not yield the same results due to their weight and flexibility. Choosing the right paper affects the overall success of your origami project.",
+        "conversationTakeaway": "Using the right origami paper makes folding easier and your designs sharper and more defined."
+      },
+      {
+        "question": "Which of these origami papers is most suitable for creating intricate designs, considering factors like folding ability and durability?",
+        "knowledgeReveal": "Tissue paper is lightweight and folds easily, making it ideal for intricate designs. However, it can tear easily. On the other hand, kami paper is thicker and more durable, providing a balance of foldability and strength, which is useful for both simple and complex models. Understanding these differences helps you choose the right paper for your origami projects.",
+        "conversationTakeaway": "For detailed origami designs, tissue paper offers flexibility, but it's important to know it can be fragile compared to sturdier options like kami paper."
+      },
+      {
+        "question": "What common mistakes can occur when selecting and using origami paper that might affect your folding results?",
+        "knowledgeReveal": "Using the wrong type of paper can lead to issues like tears or inability to hold creases. For instance, glossy paper tends to slip and may not hold folds well, while too-thick paper can be difficult to manipulate. Understanding these common pitfalls helps ensure a smoother origami experience.",
+        "conversationTakeaway": "Choosing the right origami paper is crucial — using glossy or overly thick paper can ruin your folds and designs."
+      }
+    ],
+    "priorTopics": [
+      "origami — origami",
+      "origami — simple origami crane instructions",
+      "origami — origami paper types",
+      "origami — origami paper types comparison",
+      "origami — origami paper mistakes"
+    ],
+    "card": {
+      "id": "origami-model-quality-selection",
+      "question": "When choosing paper for a specific origami model, what characteristics should you consider to ensure the best model quality?",
+      "mechanic": "multiple-choice",
+      "topic": "origami",
+      "thumbId": "origami-default",
+      "knowledgeReveal": "The ideal origami paper for complex models should have a balance of thickness and flexibility. It should be thin enough to allow for precise folds but sturdy enough to hold its shape, so lighter papers may be suitable for intricate details while heavier papers can add stability to larger models. Additionally, the paper's texture can affect how cleanly the folds are made.",
+      "conversationTakeaway": "Choosing the right paper can dramatically affect the final appearance and durability of your origami model.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Choose paper that is very thick to support heavy folds."
+        },
+        {
+          "id": "b",
+          "text": "Select paper that has a smooth texture for cleaner folds."
+        },
+        {
+          "id": "c",
+          "text": "Use paper that is the same weight for all models, regardless of complexity."
+        },
+        {
+          "id": "d",
+          "text": "Pick glossy paper to enhance color vibrancy."
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "How does the weight of origami paper affect the ability to create sharp folds?",
+        "topic": "origami paper weight effects"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "What types of origami models benefit from using recycled paper versus traditional origami paper?",
+        "topic": "origami recycled paper usage"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why might some experienced folders prefer using wrapping paper for certain origami projects?",
+        "topic": "origami wrapping paper advantages"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and focuses on a key aspect of origami, making it accessible for beginners.",
+        "logicalValidity": "The correct answer is 'b', but 'a' could also be seen as reasonable since thickness can support folds, leading to ambiguity.",
+        "engagementCreativity": "The question engages learners by prompting them to think about the characteristics of paper, but it lacks a surprising element.",
+        "learningValue": "The reveal provides specific insights about paper characteristics that affect model quality, enhancing understanding.",
+        "intentAlignment": "The question directly addresses the learner's focus on origami paper mistakes and model quality.",
+        "nextQuestionQuality": "The weakest direction is the CONNECTION option, which could be more specific about the benefits of recycled paper."
+      },
+      "weightedScore": 75,
+      "questionQualityScore": 75,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question encourages exploration of how weight affects folding, which is relevant and insightful."
+        },
+        {
+          "type": "connection",
+          "score": 2,
+          "reason": "The question is too vague and does not specify how recycled paper compares to traditional paper in terms of specific models."
+        },
+        {
+          "type": "surprise",
+          "score": 3,
+          "reason": "This question introduces an unexpected material choice (wrapping paper), which could lead to interesting discussions."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual examples of different paper types and their effects on origami models could enhance understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Directly addresses key characteristics of origami paper.",
+        "Provides a clear and relevant learning outcome.",
+        "Engages learners with practical considerations."
+      ],
+      "issues": [
+        "Ambiguity in the correct answer due to the potential validity of distractor 'a'.",
+        "Connection direction lacks specificity."
+      ],
+      "topImprovement": "Clarify the correct answer to eliminate ambiguity and enhance the connection question's specificity.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 73,
+      "questionQualityScore": 70,
+      "journeyQualityScore": 80,
+      "verdict": "needs_improvement"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=75 CODE=73",
+      "questionQualityScore: LLM=75 CODE=70",
+      "verdict: LLM=good CODE=needs_improvement"
+    ]
+  },
+  {
+    "sessionTopic": "volcanoes",
+    "cardIndex": 0,
+    "topicString": "volcanoes — volcanoes",
+    "currentFocus": null,
+    "priorQuestions": [],
+    "priorCards": [],
+    "priorTopics": [],
+    "card": {
+      "id": "explore-volcanoes-types",
+      "question": "Can you match these types of volcanoes to their descriptions?",
+      "mechanic": "image-matching",
+      "topic": "volcanoes",
+      "thumbId": "volcanoes-default",
+      "knowledgeReveal": "There are three primary types of volcanoes: shield volcanoes, which have broad, gentle slopes and are built from low-viscosity lava; stratovolcanoes, which are steep and composed of alternating layers of lava and ash; and cinder cone volcanoes, the simplest type, formed from small fragments of lava ejected during eruptions. Understanding these types helps predict eruption styles and associated hazards.",
+      "conversationTakeaway": "Shield volcanoes produce flowing lava, while stratovolcanoes can create explosive eruptions due to their viscous lava.",
+      "pairs": [
+        {
+          "id": "p1",
+          "searchTerm": "Mauna Loa",
+          "right": "Shield Volcano"
+        },
+        {
+          "id": "p2",
+          "searchTerm": "Mount St. Helens",
+          "right": "Stratovolcano"
+        },
+        {
+          "id": "p3",
+          "searchTerm": "Paricutin",
+          "right": "Cinder Cone Volcano"
+        },
+        {
+          "id": "p4",
+          "searchTerm": "Kilauea",
+          "right": "Shield Volcano"
+        }
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What are the main processes involved in the formation of shield volcanoes?",
+        "topic": "shield volcano formation"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How does the type of volcano influence the surrounding environment during an eruption?",
+        "topic": "volcano type eruption impact"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unusual effects can volcanoes have on climate and weather patterns?",
+        "topic": "volcano climate effects"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common volcano names, making it accessible for beginners.",
+        "logicalValidity": "The pairs match specific volcanoes to their types, but the option for 'Kilauea' as a shield volcano could be confused with other types due to its complex activity.",
+        "engagementCreativity": "The image-matching mechanic is engaging, but the task itself is somewhat predictable and lacks a surprising element.",
+        "learningValue": "The knowledge reveal provides specific distinctions between volcano types, enhancing understanding beyond the answer key.",
+        "intentAlignment": "The question directly addresses the user's focus on types of volcanoes and their descriptions.",
+        "nextQuestionQuality": "The connection direction is somewhat generic and could be more specific about the environmental impacts."
+      },
+      "weightedScore": 75,
+      "questionQualityScore": 75,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages exploration of specific processes, which aligns well with the user's intent."
+        },
+        {
+          "type": "connection",
+          "score": 3,
+          "reason": "While relevant, it lacks specificity about the environmental impacts of different volcano types."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This direction introduces an unexpected aspect of volcanoes, which could lead to interesting discoveries."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Images of the different types of volcanoes could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question for beginners.",
+        "Engaging image-matching mechanic.",
+        "Provides specific distinctions between volcano types."
+      ],
+      "issues": [
+        "Potential confusion with the classification of Kilauea.",
+        "Connection direction could be more specific."
+      ],
+      "topImprovement": "Clarify the classification of Kilauea to avoid confusion.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 73,
+      "questionQualityScore": 70,
+      "journeyQualityScore": 80,
+      "verdict": "needs_improvement"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=75 CODE=73",
+      "questionQualityScore: LLM=75 CODE=70",
+      "verdict: LLM=good CODE=needs_improvement"
+    ]
+  },
+  {
+    "sessionTopic": "volcanoes",
+    "cardIndex": 1,
+    "topicString": "volcanoes — shield volcano formation",
+    "currentFocus": "volcanoes — volcanoes",
+    "priorQuestions": [
+      "Can you match these types of volcanoes to their descriptions?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these types of volcanoes to their descriptions?",
+        "knowledgeReveal": "There are three primary types of volcanoes: shield volcanoes, which have broad, gentle slopes and are built from low-viscosity lava; stratovolcanoes, which are steep and composed of alternating layers of lava and ash; and cinder cone volcanoes, the simplest type, formed from small fragments of lava ejected during eruptions. Understanding these types helps predict eruption styles and associated hazards.",
+        "conversationTakeaway": "Shield volcanoes produce flowing lava, while stratovolcanoes can create explosive eruptions due to their viscous lava."
+      }
+    ],
+    "priorTopics": [
+      "volcanoes — volcanoes"
+    ],
+    "card": {
+      "id": "volcanoes-shield-formation",
+      "question": "What unique feature distinguishes a shield volcano from other types of volcanoes in terms of its formation?",
+      "mechanic": "multiple-choice",
+      "topic": "volcanoes",
+      "thumbId": "volcanoes-default",
+      "knowledgeReveal": "Shield volcanoes are characterized by their broad, gently sloping sides formed by the eruption of low-viscosity lava that can flow over great distances. This flow pattern results in the volcano's distinctive shield-like shape, as opposed to steep-sided stratovolcanoes formed by more viscous lava that piles up near the vent.",
+      "conversationTakeaway": "The gentle slopes of shield volcanoes result from the fluid nature of their lava, allowing it to travel far from the eruption site.",
+      "options": [
+        {
+          "id": "a",
+          "text": "They erupt only explosive materials, like ash and pumice."
+        },
+        {
+          "id": "b",
+          "text": "They form from low-viscosity lava that flows easily."
+        },
+        {
+          "id": "c",
+          "text": "They are characterized by steep, rugged slopes."
+        },
+        {
+          "id": "d",
+          "text": "They only form underwater and are not found on land."
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What types of lava flows are typically associated with shield volcanoes?",
+        "topic": "shield volcano lava types"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do shield volcanoes compare to stratovolcanoes in their eruption styles?",
+        "topic": "shield vs stratovolcanoes eruption styles"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What famous shield volcano is located in Hawaii and how does it impact the local environment?",
+        "topic": "Hawaii shield volcano impact"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses accessible language, making it easy for a beginner to understand the task.",
+        "logicalValidity": "The correct answer is 'b', but options 'a' and 'c' could mislead a learner since they describe characteristics of other volcano types, indicating some ambiguity.",
+        "engagementCreativity": "The question engages the learner by prompting them to think about the unique features of shield volcanoes, but it lacks a surprising element.",
+        "learningValue": "The knowledge reveal provides a clear distinction about shield volcanoes, enhancing understanding beyond the answer key.",
+        "intentAlignment": "The question directly addresses the user's focus on shield volcanoes and their formation, aligning well with the learning intent.",
+        "nextQuestionQuality": "The direction 'What types of lava flows are typically associated with shield volcanoes?' is somewhat generic and lacks a specific curiosity hook."
+      },
+      "weightedScore": 73,
+      "questionQualityScore": 75,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 3,
+          "reason": "The question is relevant but lacks a specific curiosity hook to deepen understanding."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This direction effectively connects shield volcanoes to stratovolcanoes, enhancing comparative understanding."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "Identifying a famous shield volcano in Hawaii adds an element of surprise and relevance to the local environment."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "A visual representation of shield volcanoes and their lava flows could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question for beginners.",
+        "Directly aligns with the user's learning intent.",
+        "Provides a solid knowledge reveal that enhances understanding."
+      ],
+      "issues": [
+        "Some answer options could mislead learners due to ambiguity.",
+        "Next question directions could be more engaging and specific."
+      ],
+      "topImprovement": "Enhance the next question directions to include more specific curiosity hooks.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 73,
+      "questionQualityScore": 70,
+      "journeyQualityScore": 80,
+      "verdict": "needs_improvement"
+    },
+    "discrepancies": [
+      "questionQualityScore: LLM=75 CODE=70",
+      "verdict: LLM=good CODE=needs_improvement"
+    ]
+  },
+  {
+    "sessionTopic": "volcanoes",
+    "cardIndex": 2,
+    "topicString": "volcanoes — shield vs stratovolcanoes eruption styles",
+    "currentFocus": "volcanoes — shield volcano formation",
+    "priorQuestions": [
+      "Can you match these types of volcanoes to their descriptions?",
+      "What unique feature distinguishes a shield volcano from other types of volcanoes in terms of its formation?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these types of volcanoes to their descriptions?",
+        "knowledgeReveal": "There are three primary types of volcanoes: shield volcanoes, which have broad, gentle slopes and are built from low-viscosity lava; stratovolcanoes, which are steep and composed of alternating layers of lava and ash; and cinder cone volcanoes, the simplest type, formed from small fragments of lava ejected during eruptions. Understanding these types helps predict eruption styles and associated hazards.",
+        "conversationTakeaway": "Shield volcanoes produce flowing lava, while stratovolcanoes can create explosive eruptions due to their viscous lava."
+      },
+      {
+        "question": "What unique feature distinguishes a shield volcano from other types of volcanoes in terms of its formation?",
+        "knowledgeReveal": "Shield volcanoes are characterized by their broad, gently sloping sides formed by the eruption of low-viscosity lava that can flow over great distances. This flow pattern results in the volcano's distinctive shield-like shape, as opposed to steep-sided stratovolcanoes formed by more viscous lava that piles up near the vent.",
+        "conversationTakeaway": "The gentle slopes of shield volcanoes result from the fluid nature of their lava, allowing it to travel far from the eruption site."
+      }
+    ],
+    "priorTopics": [
+      "volcanoes — volcanoes",
+      "volcanoes — shield volcano formation"
+    ],
+    "card": {
+      "id": "volcanoes-shield-vs-stratovolcanoes-eruption-styles",
+      "question": "What is the primary difference in eruption style between shield volcanoes and stratovolcanoes?",
+      "mechanic": "multiple-choice",
+      "topic": "volcanoes",
+      "thumbId": "volcanoes-default",
+      "knowledgeReveal": "Shield volcanoes typically produce gentle, effusive eruptions, allowing lava to flow easily across wide areas. In contrast, stratovolcanoes are known for their explosive eruptions, which result from the buildup of pressure from thicker magma. This difference in eruption style significantly impacts surrounding environments and communities.",
+      "conversationTakeaway": "Shield volcanoes are like slow-motion lava rivers, while stratovolcanoes can unleash powerful, explosive eruptions that reshape landscapes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Shield volcanoes erupt explosively, while stratovolcanoes have gentle eruptions."
+        },
+        {
+          "id": "b",
+          "text": "Stratovolcanoes primarily erupt lava flows, while shield volcanoes produce explosive ash."
+        },
+        {
+          "id": "c",
+          "text": "Shield volcanoes have effusive eruptions, whereas stratovolcanoes are known for explosive eruptions."
+        },
+        {
+          "id": "d",
+          "text": "Both types of volcanoes have the same eruption styles, differing only in shape."
+        }
+      ],
+      "correctIds": [
+        "c"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What are the environmental effects of shield and stratovolcano eruptions?",
+        "topic": "volcanoes eruption environmental effects"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do the eruption styles of shield and stratovolcanoes affect the surrounding ecosystems?",
+        "topic": "volcanoes ecosystems eruption impact"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Which famous stratovolcano is known for its catastrophic eruption in 1980?",
+        "topic": "mount st helens eruption"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 1,
+        "engagementCreativity": 3,
+        "learningValue": 3,
+        "intentAlignment": 4,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terminology related to volcanoes, making it accessible for beginners.",
+        "logicalValidity": "The correct answer (c) states that shield volcanoes have effusive eruptions, whereas stratovolcanoes are known for explosive eruptions. However, option a incorrectly states the opposite, creating ambiguity.",
+        "engagementCreativity": "The question engages learners by contrasting two types of volcanoes, which can spark curiosity about their differences.",
+        "learningValue": "The knowledge reveal provides a clear distinction between the eruption styles of shield and stratovolcanoes, enhancing understanding.",
+        "intentAlignment": "The question aligns well with the user's focus on shield volcano formation and eruption styles.",
+        "nextQuestionQuality": "The weakest direction is the SURPRISE option, which asks about a specific event (the 1980 eruption) that may not directly connect to the broader understanding of eruption styles."
+      },
+      "weightedScore": 56,
+      "questionQualityScore": 62,
+      "journeyQualityScore": 70,
+      "criticalFailure": true,
+      "criticalFailureReasons": [
+        "The correct answer (c) is not exclusive as option a presents a plausible but incorrect alternative, leading to ambiguity."
+      ],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages exploration of the environmental impacts of different eruption styles, which is relevant and informative."
+        },
+        {
+          "type": "connection",
+          "score": 3,
+          "reason": "This option connects eruption styles to ecosystems, but could be more specific in its framing to enhance engagement."
+        },
+        {
+          "type": "surprise",
+          "score": 2,
+          "reason": "Asking about a specific historical event may not effectively surprise or deepen understanding of eruption styles."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids such as diagrams or videos showing the differences in eruption styles could enhance understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear distinction between eruption styles in the knowledge reveal.",
+        "Engaging question format that encourages exploration."
+      ],
+      "issues": [
+        "Ambiguity in the answer options, particularly between options a and c."
+      ],
+      "topImprovement": "Clarify answer options to ensure exclusivity of the correct answer.",
+      "verdict": "poor"
+    },
+    "codeScores": {
+      "weightedScore": 58,
+      "questionQualityScore": 53,
+      "journeyQualityScore": 70,
+      "verdict": "poor"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=56 CODE=58",
+      "questionQualityScore: LLM=62 CODE=53"
+    ]
+  },
+  {
+    "sessionTopic": "volcanoes",
+    "cardIndex": 3,
+    "topicString": "volcanoes — volcanoes eruption environmental effects",
+    "currentFocus": "volcanoes — shield vs stratovolcanoes eruption styles",
+    "priorQuestions": [
+      "Can you match these types of volcanoes to their descriptions?",
+      "What unique feature distinguishes a shield volcano from other types of volcanoes in terms of its formation?",
+      "What is the primary difference in eruption style between shield volcanoes and stratovolcanoes?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these types of volcanoes to their descriptions?",
+        "knowledgeReveal": "There are three primary types of volcanoes: shield volcanoes, which have broad, gentle slopes and are built from low-viscosity lava; stratovolcanoes, which are steep and composed of alternating layers of lava and ash; and cinder cone volcanoes, the simplest type, formed from small fragments of lava ejected during eruptions. Understanding these types helps predict eruption styles and associated hazards.",
+        "conversationTakeaway": "Shield volcanoes produce flowing lava, while stratovolcanoes can create explosive eruptions due to their viscous lava."
+      },
+      {
+        "question": "What unique feature distinguishes a shield volcano from other types of volcanoes in terms of its formation?",
+        "knowledgeReveal": "Shield volcanoes are characterized by their broad, gently sloping sides formed by the eruption of low-viscosity lava that can flow over great distances. This flow pattern results in the volcano's distinctive shield-like shape, as opposed to steep-sided stratovolcanoes formed by more viscous lava that piles up near the vent.",
+        "conversationTakeaway": "The gentle slopes of shield volcanoes result from the fluid nature of their lava, allowing it to travel far from the eruption site."
+      },
+      {
+        "question": "What is the primary difference in eruption style between shield volcanoes and stratovolcanoes?",
+        "knowledgeReveal": "Shield volcanoes typically produce gentle, effusive eruptions, allowing lava to flow easily across wide areas. In contrast, stratovolcanoes are known for their explosive eruptions, which result from the buildup of pressure from thicker magma. This difference in eruption style significantly impacts surrounding environments and communities.",
+        "conversationTakeaway": "Shield volcanoes are like slow-motion lava rivers, while stratovolcanoes can unleash powerful, explosive eruptions that reshape landscapes."
+      }
+    ],
+    "priorTopics": [
+      "volcanoes — volcanoes",
+      "volcanoes — shield volcano formation",
+      "volcanoes — shield vs stratovolcanoes eruption styles"
+    ],
+    "card": {
+      "id": "volcanoes-eruption-environmental-effects",
+      "question": "What are some of the key environmental effects of volcanic eruptions on surrounding ecosystems?",
+      "mechanic": "multiple-choice",
+      "topic": "volcanoes",
+      "thumbId": "volcanoes-default",
+      "knowledgeReveal": "Volcanic eruptions can significantly alter local ecosystems. They can lead to ash fallout, which enriches soil but can also suffocate plant life. The release of gases like sulfur dioxide leads to acid rain, impacting water systems and vegetation over large areas. Additionally, eruptions can destroy habitats and alter landscapes, but the long-term effects often include the creation of new habitats as the land recovers.",
+      "conversationTakeaway": "While volcanic eruptions can be devastating, they also contribute to soil fertility and the formation of new ecosystems over time.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Volcanic eruptions always lead to immediate long-term destruction with no recovery."
+        },
+        {
+          "id": "b",
+          "text": "Eruptions can cause soil enrichment and create new habitats after initial destruction."
+        },
+        {
+          "id": "c",
+          "text": "Volcanic ash has no impact on surrounding ecosystems."
+        },
+        {
+          "id": "d",
+          "text": "Gases released during eruptions are harmless to the environment."
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "How does volcanic ash contribute to soil fertility after an eruption?",
+        "topic": "volcanoes ash soil fertility"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "What role do humans play in mitigating the environmental effects of volcanic eruptions?",
+        "topic": "volcanoes human impact mitigation"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unexpected benefits have arisen from volcanic eruptions in certain regions?",
+        "topic": "volcanoes benefits ecosystems"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses accessible language, making it easy for beginners to understand the task.",
+        "logicalValidity": "The correct answer is 'b', but the distractor 'a' is misleading as it suggests no recovery, which is not accurate based on the knowledge reveal.",
+        "engagementCreativity": "The question encourages exploration of the environmental effects of volcanic eruptions, which is engaging and relevant to the topic.",
+        "learningValue": "The knowledge reveal provides specific insights into how volcanic eruptions can enrich soil and create new habitats, which is a valuable takeaway.",
+        "intentAlignment": "The question directly addresses the user's focus on the environmental effects of volcanic eruptions, aligning well with their learning intent.",
+        "nextQuestionQuality": "The weakest direction is the CONNECTION option, which is somewhat generic and lacks a specific hook to engage the learner."
+      },
+      "weightedScore": 76,
+      "questionQualityScore": 76,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages a deeper understanding of volcanic ash's role in soil fertility, which is a specific and relevant inquiry."
+        },
+        {
+          "type": "connection",
+          "score": 3,
+          "reason": "While relevant, this direction is somewhat generic and could benefit from a more specific context or example."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This direction invites exploration of unexpected benefits, which can lead to intriguing discoveries about volcanic eruptions."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids such as diagrams of volcanic eruptions and their effects on ecosystems could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible language for beginners.",
+        "Engaging question that aligns well with the user's focus.",
+        "Provides valuable insights into the environmental effects of volcanic eruptions."
+      ],
+      "issues": [
+        "One distractor is misleading, suggesting no recovery from eruptions.",
+        "The CONNECTION direction lacks specificity."
+      ],
+      "topImprovement": "Refine the CONNECTION direction to provide a more specific context or example.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 76,
+      "questionQualityScore": 74,
+      "journeyQualityScore": 80,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "questionQualityScore: LLM=76 CODE=74"
+    ]
+  },
+  {
+    "sessionTopic": "volcanoes",
+    "cardIndex": 4,
+    "topicString": "volcanoes — volcanoes benefits ecosystems",
+    "currentFocus": "volcanoes — volcanoes eruption environmental effects",
+    "priorQuestions": [
+      "Can you match these types of volcanoes to their descriptions?",
+      "What unique feature distinguishes a shield volcano from other types of volcanoes in terms of its formation?",
+      "What is the primary difference in eruption style between shield volcanoes and stratovolcanoes?",
+      "What are some of the key environmental effects of volcanic eruptions on surrounding ecosystems?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these types of volcanoes to their descriptions?",
+        "knowledgeReveal": "There are three primary types of volcanoes: shield volcanoes, which have broad, gentle slopes and are built from low-viscosity lava; stratovolcanoes, which are steep and composed of alternating layers of lava and ash; and cinder cone volcanoes, the simplest type, formed from small fragments of lava ejected during eruptions. Understanding these types helps predict eruption styles and associated hazards.",
+        "conversationTakeaway": "Shield volcanoes produce flowing lava, while stratovolcanoes can create explosive eruptions due to their viscous lava."
+      },
+      {
+        "question": "What unique feature distinguishes a shield volcano from other types of volcanoes in terms of its formation?",
+        "knowledgeReveal": "Shield volcanoes are characterized by their broad, gently sloping sides formed by the eruption of low-viscosity lava that can flow over great distances. This flow pattern results in the volcano's distinctive shield-like shape, as opposed to steep-sided stratovolcanoes formed by more viscous lava that piles up near the vent.",
+        "conversationTakeaway": "The gentle slopes of shield volcanoes result from the fluid nature of their lava, allowing it to travel far from the eruption site."
+      },
+      {
+        "question": "What is the primary difference in eruption style between shield volcanoes and stratovolcanoes?",
+        "knowledgeReveal": "Shield volcanoes typically produce gentle, effusive eruptions, allowing lava to flow easily across wide areas. In contrast, stratovolcanoes are known for their explosive eruptions, which result from the buildup of pressure from thicker magma. This difference in eruption style significantly impacts surrounding environments and communities.",
+        "conversationTakeaway": "Shield volcanoes are like slow-motion lava rivers, while stratovolcanoes can unleash powerful, explosive eruptions that reshape landscapes."
+      },
+      {
+        "question": "What are some of the key environmental effects of volcanic eruptions on surrounding ecosystems?",
+        "knowledgeReveal": "Volcanic eruptions can significantly alter local ecosystems. They can lead to ash fallout, which enriches soil but can also suffocate plant life. The release of gases like sulfur dioxide leads to acid rain, impacting water systems and vegetation over large areas. Additionally, eruptions can destroy habitats and alter landscapes, but the long-term effects often include the creation of new habitats as the land recovers.",
+        "conversationTakeaway": "While volcanic eruptions can be devastating, they also contribute to soil fertility and the formation of new ecosystems over time."
+      }
+    ],
+    "priorTopics": [
+      "volcanoes — volcanoes",
+      "volcanoes — shield volcano formation",
+      "volcanoes — shield vs stratovolcanoes eruption styles",
+      "volcanoes — volcanoes eruption environmental effects"
+    ],
+    "card": {
+      "id": "volcanoes-ecosystem-benefits",
+      "question": "How do volcanic eruptions contribute positively to ecosystems in the long term?",
+      "mechanic": "multiple-choice",
+      "topic": "volcanoes",
+      "thumbId": "volcanoes-default",
+      "knowledgeReveal": "Volcanic eruptions can enrich the soil with vital nutrients and minerals, fostering plant growth and leading to increased biodiversity. The new land formed from lava flow can create habitats for various species, and the heat from volcanic activity can also support unique ecosystems in otherwise inhospitable environments.",
+      "conversationTakeaway": "Volcanic eruptions can rejuvenate ecosystems by enriching soils and creating new habitats, ultimately supporting diverse plant and animal life.",
+      "options": [
+        {
+          "id": "a",
+          "text": "They destroy habitats and cause permanent ecological damage."
+        },
+        {
+          "id": "b",
+          "text": "They provide nutrients that enhance soil fertility."
+        },
+        {
+          "id": "c",
+          "text": "They lead to a decrease in biodiversity due to toxic gases."
+        },
+        {
+          "id": "d",
+          "text": "They have no significant effect on surrounding ecosystems."
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What specific nutrients do volcanic eruptions add to the soil?",
+        "topic": "volcanic eruption soil nutrients"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do volcanic eruptions influence local climate and weather patterns?",
+        "topic": "volcanoes climate impact"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What role do volcanic islands play in oceanic biodiversity?",
+        "topic": "volcanic islands biodiversity"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and focuses on a clear aspect of volcanic eruptions, making it accessible to learners with basic knowledge.",
+        "logicalValidity": "The correct answer 'b' is defensible as volcanic eruptions do provide nutrients that enhance soil fertility, while the distractors are plausible but incorrect.",
+        "engagementCreativity": "The question invites exploration of a positive aspect of volcanic eruptions, which is engaging and encourages curiosity about ecosystems.",
+        "learningValue": "The knowledge reveal provides specific insights into how volcanic eruptions enrich soil and create habitats, which is a new and actionable understanding.",
+        "intentAlignment": "The question directly addresses the current focus on the environmental effects of volcanic eruptions, aligning well with the user's learning intent.",
+        "nextQuestionQuality": "The weakest direction is the surprise option, as it may not directly connect to the immediate effects of volcanic eruptions on ecosystems."
+      },
+      "weightedScore": 80,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages further exploration of specific nutrients, which is relevant and informative."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects volcanic activity to broader environmental impacts, enhancing understanding of ecosystem dynamics."
+        },
+        {
+          "type": "surprise",
+          "score": 2,
+          "reason": "While interesting, the role of volcanic islands in oceanic biodiversity may not directly relate to the immediate effects of eruptions."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing the nutrient cycle in volcanic soils or the biodiversity of volcanic islands could enhance understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question format.",
+        "Engaging exploration of volcanic benefits.",
+        "Strong alignment with user learning intent."
+      ],
+      "issues": [
+        "The surprise direction may not directly connect to the current focus."
+      ],
+      "topImprovement": "Enhance the surprise direction to better connect with the immediate effects of volcanic eruptions.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 80,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 80,
+      "verdict": "good"
+    },
+    "discrepancies": []
+  },
+  {
+    "sessionTopic": "volcanoes",
+    "cardIndex": 5,
+    "topicString": "volcanoes — volcanoes climate impact",
+    "currentFocus": "volcanoes — volcanoes benefits ecosystems",
+    "priorQuestions": [
+      "Can you match these types of volcanoes to their descriptions?",
+      "What unique feature distinguishes a shield volcano from other types of volcanoes in terms of its formation?",
+      "What is the primary difference in eruption style between shield volcanoes and stratovolcanoes?",
+      "What are some of the key environmental effects of volcanic eruptions on surrounding ecosystems?",
+      "How do volcanic eruptions contribute positively to ecosystems in the long term?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these types of volcanoes to their descriptions?",
+        "knowledgeReveal": "There are three primary types of volcanoes: shield volcanoes, which have broad, gentle slopes and are built from low-viscosity lava; stratovolcanoes, which are steep and composed of alternating layers of lava and ash; and cinder cone volcanoes, the simplest type, formed from small fragments of lava ejected during eruptions. Understanding these types helps predict eruption styles and associated hazards.",
+        "conversationTakeaway": "Shield volcanoes produce flowing lava, while stratovolcanoes can create explosive eruptions due to their viscous lava."
+      },
+      {
+        "question": "What unique feature distinguishes a shield volcano from other types of volcanoes in terms of its formation?",
+        "knowledgeReveal": "Shield volcanoes are characterized by their broad, gently sloping sides formed by the eruption of low-viscosity lava that can flow over great distances. This flow pattern results in the volcano's distinctive shield-like shape, as opposed to steep-sided stratovolcanoes formed by more viscous lava that piles up near the vent.",
+        "conversationTakeaway": "The gentle slopes of shield volcanoes result from the fluid nature of their lava, allowing it to travel far from the eruption site."
+      },
+      {
+        "question": "What is the primary difference in eruption style between shield volcanoes and stratovolcanoes?",
+        "knowledgeReveal": "Shield volcanoes typically produce gentle, effusive eruptions, allowing lava to flow easily across wide areas. In contrast, stratovolcanoes are known for their explosive eruptions, which result from the buildup of pressure from thicker magma. This difference in eruption style significantly impacts surrounding environments and communities.",
+        "conversationTakeaway": "Shield volcanoes are like slow-motion lava rivers, while stratovolcanoes can unleash powerful, explosive eruptions that reshape landscapes."
+      },
+      {
+        "question": "What are some of the key environmental effects of volcanic eruptions on surrounding ecosystems?",
+        "knowledgeReveal": "Volcanic eruptions can significantly alter local ecosystems. They can lead to ash fallout, which enriches soil but can also suffocate plant life. The release of gases like sulfur dioxide leads to acid rain, impacting water systems and vegetation over large areas. Additionally, eruptions can destroy habitats and alter landscapes, but the long-term effects often include the creation of new habitats as the land recovers.",
+        "conversationTakeaway": "While volcanic eruptions can be devastating, they also contribute to soil fertility and the formation of new ecosystems over time."
+      },
+      {
+        "question": "How do volcanic eruptions contribute positively to ecosystems in the long term?",
+        "knowledgeReveal": "Volcanic eruptions can enrich the soil with vital nutrients and minerals, fostering plant growth and leading to increased biodiversity. The new land formed from lava flow can create habitats for various species, and the heat from volcanic activity can also support unique ecosystems in otherwise inhospitable environments.",
+        "conversationTakeaway": "Volcanic eruptions can rejuvenate ecosystems by enriching soils and creating new habitats, ultimately supporting diverse plant and animal life."
+      }
+    ],
+    "priorTopics": [
+      "volcanoes — volcanoes",
+      "volcanoes — shield volcano formation",
+      "volcanoes — shield vs stratovolcanoes eruption styles",
+      "volcanoes — volcanoes eruption environmental effects",
+      "volcanoes — volcanoes benefits ecosystems"
+    ],
+    "card": {
+      "id": "volcanoes-climate-impact",
+      "question": "What is one significant way that volcanic eruptions can influence climate over the long term?",
+      "mechanic": "multiple-choice",
+      "topic": "volcanoes",
+      "thumbId": "volcanoes-default",
+      "knowledgeReveal": "Volcanic eruptions can inject large amounts of sulfur dioxide into the stratosphere, which forms sulfate aerosols. These aerosols reflect sunlight, leading to temporary cooling of the Earth's surface. For example, the 1991 eruption of Mount Pinatubo caused a global temperature drop of about 0.5 degrees Celsius for a couple of years due to this effect.",
+      "conversationTakeaway": "Volcanic eruptions can cool the global climate by releasing aerosols that reflect sunlight, impacting temperatures for years.",
+      "options": [
+        {
+          "id": "a",
+          "text": "They can increase global temperatures by releasing large amounts of carbon dioxide."
+        },
+        {
+          "id": "b",
+          "text": "They can cause long-term cooling by releasing sulfate aerosols into the atmosphere."
+        },
+        {
+          "id": "c",
+          "text": "They have no significant impact on climate due to their short duration."
+        },
+        {
+          "id": "d",
+          "text": "They can only affect the local climate around the volcano."
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "How do different volcanic gases affect the atmosphere and climate?",
+        "topic": "volcanic gases climate impact"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "What role do volcanic eruptions play in long-term climate patterns?",
+        "topic": "volcanic eruptions climate patterns"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "How did the eruption of Krakatoa in 1883 influence global weather patterns?",
+        "topic": "krakatoa eruption impact"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 1,
+        "engagementCreativity": 3,
+        "learningValue": 3,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses accessible language, making it understandable for beginners.",
+        "logicalValidity": "The correct answer is 'b', but the distractor 'a' is also plausible as carbon dioxide is a known greenhouse gas, creating ambiguity.",
+        "engagementCreativity": "The question engages with a relevant topic but lacks a surprising or creative element in its framing.",
+        "learningValue": "The reveal provides specific information about the cooling effect of volcanic eruptions, which is a new insight for learners.",
+        "intentAlignment": "The question directly addresses the user's focus on the benefits and impacts of volcanoes on ecosystems and climate.",
+        "nextQuestionQuality": "The direction 'How do different volcanic gases affect the atmosphere and climate?' is somewhat generic and lacks a specific hook."
+      },
+      "weightedScore": 61,
+      "questionQualityScore": 63,
+      "journeyQualityScore": 80,
+      "criticalFailure": true,
+      "criticalFailureReasons": [
+        "The answer key is nonexclusive; both 'b' and 'a' could be seen as correct under different interpretations of volcanic impact on climate."
+      ],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 3,
+          "reason": "While it explores volcanic gases, it lacks a specific angle or surprising element to deepen understanding."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This direction effectively connects volcanic eruptions to broader climate patterns, enhancing relevance."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "The historical context of Krakatoa provides an engaging and unexpected angle on volcanic impacts."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing the effects of volcanic eruptions on climate could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": true,
+      "strengths": [
+        "The question is relevant to the user's current focus on volcanoes and their impacts.",
+        "The reveal provides a clear and specific example of volcanic influence on climate."
+      ],
+      "issues": [
+        "The answer key is ambiguous, as both the correct answer and one distractor could be interpreted as valid.",
+        "The next question directions could be more engaging and specific."
+      ],
+      "topImprovement": "Clarify the answer key to ensure exclusivity of the correct option.",
+      "verdict": "needs_improvement"
+    },
+    "codeScores": {
+      "weightedScore": 61,
+      "questionQualityScore": 53,
+      "journeyQualityScore": 80,
+      "verdict": "poor"
+    },
+    "discrepancies": [
+      "questionQualityScore: LLM=63 CODE=53",
+      "verdict: LLM=needs_improvement CODE=poor"
+    ]
+  }
+]

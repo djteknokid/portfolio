@@ -1,0 +1,2647 @@
+[
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 0,
+    "topicString": "fishing — Techniques",
+    "currentFocus": null,
+    "priorQuestions": [],
+    "priorCards": [],
+    "priorTopics": [],
+    "card": {
+      "id": "fishing-beginner-techniques",
+      "question": "Can you match these basic fishing techniques to their descriptions?",
+      "mechanic": "image-matching",
+      "topic": "fishing",
+      "thumbId": "fishing-techniques-default",
+      "knowledgeReveal": "These techniques are essential for beginners: 'Casting' involves throwing a baited line to attract fish, 'Trolling' uses a boat to pull bait through the water, 'Fly Fishing' mimics insects to draw fish near, and 'Bottom Fishing' targets species that feed on the sea floor. Understanding these methods will help you choose the right approach for your first outing.",
+      "conversationTakeaway": "Each fishing technique offers a unique way to reach different types of fish, making it essential to understand which method to use.",
+      "pairs": [
+        {
+          "id": "p1",
+          "searchTerm": "Casting technique",
+          "right": "Casting"
+        },
+        {
+          "id": "p2",
+          "searchTerm": "Trolling technique",
+          "right": "Trolling"
+        },
+        {
+          "id": "p3",
+          "searchTerm": "Fly Fishing technique",
+          "right": "Fly Fishing"
+        },
+        {
+          "id": "p4",
+          "searchTerm": "Bottom Fishing technique",
+          "right": "Bottom Fishing"
+        }
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What are the best baits for each fishing technique?",
+        "topic": "fishing baits techniques"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do water conditions affect which fishing technique to use?",
+        "topic": "fishing water conditions techniques"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What common mistakes do beginners make when starting to fish?",
+        "topic": "beginner fishing mistakes"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 5,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terminology related to fishing techniques, making it accessible for beginners.",
+        "logicalValidity": "The pairs are correctly matched with unique IDs and clear descriptions, ensuring the mechanic is valid.",
+        "engagementCreativity": "The image-matching mechanic is engaging and encourages interaction with the content, enhancing the learning experience.",
+        "learningValue": "The knowledge reveal provides specific insights into each technique, helping beginners understand their applications.",
+        "intentAlignment": "The question directly addresses the user's focus on basic fishing techniques, aligning well with their learning intent.",
+        "nextQuestionQuality": "Each next direction offers a distinct avenue for exploration, with the potential for deeper understanding of fishing techniques."
+      },
+      "weightedScore": 87,
+      "questionQualityScore": 84,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "Exploring the best baits for each technique provides practical knowledge that is essential for beginners."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "Understanding how water conditions affect fishing techniques connects environmental factors to practical fishing strategies."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "Identifying common mistakes can help beginners avoid pitfalls, making it a valuable and unexpected learning opportunity."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Including images or videos demonstrating each fishing technique could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question for beginners.",
+        "Engaging image-matching mechanic.",
+        "Specific and practical knowledge reveal."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding visual aids to enhance the learning experience.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 87,
+      "questionQualityScore": 86,
+      "journeyQualityScore": 90,
+      "verdict": "excellent"
+    },
+    "discrepancies": [
+      "questionQualityScore: LLM=84 CODE=86",
+      "verdict: LLM=good CODE=excellent"
+    ]
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 1,
+    "topicString": "fishing — fishing baits techniques",
+    "currentFocus": "fishing — Techniques",
+    "priorQuestions": [
+      "Can you match these basic fishing techniques to their descriptions?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these basic fishing techniques to their descriptions?",
+        "knowledgeReveal": "These techniques are essential for beginners: 'Casting' involves throwing a baited line to attract fish, 'Trolling' uses a boat to pull bait through the water, 'Fly Fishing' mimics insects to draw fish near, and 'Bottom Fishing' targets species that feed on the sea floor. Understanding these methods will help you choose the right approach for your first outing.",
+        "conversationTakeaway": "Each fishing technique offers a unique way to reach different types of fish, making it essential to understand which method to use."
+      }
+    ],
+    "priorTopics": [
+      "fishing — Techniques"
+    ],
+    "card": {
+      "id": "fishing-baits-techniques",
+      "question": "Which type of bait is best suited for catching bass in freshwater lakes?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing",
+      "thumbId": "fishing-baits",
+      "knowledgeReveal": "Live bait like minnows or worms tend to be very effective for bass fishing because they mimic the natural prey of the fish. Bass are also known to respond well to artificial lures that imitate the movement of these live baits, particularly in the warmer months when they are more active.",
+      "conversationTakeaway": "Using live minnows or worms can significantly increase your chances of catching bass in lakes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Artificial lures"
+        },
+        {
+          "id": "b",
+          "text": "Live minnows"
+        },
+        {
+          "id": "c",
+          "text": "Dried pasta"
+        },
+        {
+          "id": "d",
+          "text": "Cheese"
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What are the advantages of using artificial lures versus live bait?",
+        "topic": "fishing techniques artificial vs live bait"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do different types of bait affect fishing strategies in various environments?",
+        "topic": "fishing bait strategies environments"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unexpected bait has been known to catch fish effectively?",
+        "topic": "unusual fishing bait success"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terms like 'bait' and 'bass', making it accessible for beginners.",
+        "logicalValidity": "The correct answer is 'Live minnows', but 'Artificial lures' could also be considered effective, leading to ambiguity.",
+        "engagementCreativity": "The question engages the learner by focusing on a practical aspect of fishing, but the options are somewhat predictable.",
+        "learningValue": "The knowledge reveal provides specific insights about why live bait is effective, enhancing understanding beyond the answer key.",
+        "intentAlignment": "The question directly addresses the user's focus on fishing techniques and bait, aligning well with the learning intent.",
+        "nextQuestionQuality": "The DEEPER option is relevant but could be seen as slightly generic, lacking a unique angle."
+      },
+      "weightedScore": 75,
+      "questionQualityScore": 75,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 3,
+          "reason": "While it explores a relevant topic, the question about advantages of artificial lures versus live bait is somewhat generic."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This direction effectively broadens the learner's understanding of how bait types influence fishing strategies."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "The unexpected bait question adds an element of curiosity, which can engage learners."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Images of different bait types could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question for beginners.",
+        "Directly relevant to the user's current focus on fishing techniques.",
+        "Provides a specific and useful knowledge reveal."
+      ],
+      "issues": [
+        "Ambiguity in the multiple-choice options, as both live minnows and artificial lures can be effective.",
+        "Some options are less plausible (e.g., dried pasta, cheese), which could detract from engagement."
+      ],
+      "topImprovement": "Clarify the multiple-choice options to avoid ambiguity and enhance engagement.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 73,
+      "questionQualityScore": 70,
+      "journeyQualityScore": 80,
+      "verdict": "needs_improvement"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=75 CODE=73",
+      "questionQualityScore: LLM=75 CODE=70",
+      "verdict: LLM=good CODE=needs_improvement"
+    ]
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 2,
+    "topicString": "fishing — fishing bait strategies environments",
+    "currentFocus": "fishing — fishing baits techniques",
+    "priorQuestions": [
+      "Can you match these basic fishing techniques to their descriptions?",
+      "Which type of bait is best suited for catching bass in freshwater lakes?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these basic fishing techniques to their descriptions?",
+        "knowledgeReveal": "These techniques are essential for beginners: 'Casting' involves throwing a baited line to attract fish, 'Trolling' uses a boat to pull bait through the water, 'Fly Fishing' mimics insects to draw fish near, and 'Bottom Fishing' targets species that feed on the sea floor. Understanding these methods will help you choose the right approach for your first outing.",
+        "conversationTakeaway": "Each fishing technique offers a unique way to reach different types of fish, making it essential to understand which method to use."
+      },
+      {
+        "question": "Which type of bait is best suited for catching bass in freshwater lakes?",
+        "knowledgeReveal": "Live bait like minnows or worms tend to be very effective for bass fishing because they mimic the natural prey of the fish. Bass are also known to respond well to artificial lures that imitate the movement of these live baits, particularly in the warmer months when they are more active.",
+        "conversationTakeaway": "Using live minnows or worms can significantly increase your chances of catching bass in lakes."
+      }
+    ],
+    "priorTopics": [
+      "fishing — Techniques",
+      "fishing — fishing baits techniques"
+    ],
+    "card": {
+      "id": "fishing-bait-strategies-environments",
+      "question": "In which types of environments would you typically use live bait compared to artificial lures?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing",
+      "thumbId": "fishing-default",
+      "knowledgeReveal": "Live bait tends to be more effective in natural environments like rivers and lakes where fish are accustomed to seeing it, while artificial lures shine in areas with specific conditions, like open water or when targeting fish that respond more to visual stimuli. Understanding these strategies can greatly enhance your chances of a successful catch.",
+      "conversationTakeaway": "Using the right bait in the right environment can significantly boost your fishing success.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Live bait is best used in clear, deep water; artificial lures are better in murky waters."
+        },
+        {
+          "id": "b",
+          "text": "Live bait is typically used in rivers and lakes; artificial lures are effective in both shallow and deep waters."
+        },
+        {
+          "id": "c",
+          "text": "Live bait works only in saltwater; artificial lures are preferred in freshwater."
+        },
+        {
+          "id": "d",
+          "text": "Live bait is most effective for large fish; artificial lures are better for small fish."
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What specific live bait works best for seasonal fishing in different environments?",
+        "topic": "live bait seasonal fishing"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do water temperature and clarity affect your choice of bait?",
+        "topic": "fishing water conditions bait choice"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unique advantages do some artificial lures have over live bait in specific fishing conditions?",
+        "topic": "artificial lures advantages fishing strategies"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terms related to fishing, making it accessible for beginners.",
+        "logicalValidity": "The correct answer is 'b', but the option 'a' could be misleading as it suggests a specific condition that is not universally true.",
+        "engagementCreativity": "The question engages players by prompting them to think about different environments, but it lacks a surprising element.",
+        "learningValue": "The knowledge reveal provides a clear distinction between the effectiveness of live bait and artificial lures in different environments, enhancing understanding.",
+        "intentAlignment": "The question directly addresses the user's focus on fishing bait techniques and environments, aligning well with their learning intent.",
+        "nextQuestionQuality": "The first direction is strong, but the second and third options could be more distinct and engaging."
+      },
+      "weightedScore": 75,
+      "questionQualityScore": 75,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages exploration of specific live bait types, which is relevant and informative."
+        },
+        {
+          "type": "connection",
+          "score": 3,
+          "reason": "While it connects water conditions to bait choice, it could be more specific about how these factors influence decisions."
+        },
+        {
+          "type": "surprise",
+          "score": 3,
+          "reason": "This option hints at unique advantages but lacks specificity that would make it more engaging."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different types of live bait and artificial lures in their respective environments could enhance understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question for beginners.",
+        "Directly aligns with the user's learning intent.",
+        "Provides valuable insights into bait effectiveness."
+      ],
+      "issues": [
+        "Some answer options could be misleading or ambiguous.",
+        "Next question directions could be more distinct and engaging."
+      ],
+      "topImprovement": "Clarify and strengthen the answer options to avoid ambiguity.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 73,
+      "questionQualityScore": 70,
+      "journeyQualityScore": 80,
+      "verdict": "needs_improvement"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=75 CODE=73",
+      "questionQualityScore: LLM=75 CODE=70",
+      "verdict: LLM=good CODE=needs_improvement"
+    ]
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 3,
+    "topicString": "fishing — live bait seasonal fishing",
+    "currentFocus": "fishing — fishing bait strategies environments",
+    "priorQuestions": [
+      "Can you match these basic fishing techniques to their descriptions?",
+      "Which type of bait is best suited for catching bass in freshwater lakes?",
+      "In which types of environments would you typically use live bait compared to artificial lures?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these basic fishing techniques to their descriptions?",
+        "knowledgeReveal": "These techniques are essential for beginners: 'Casting' involves throwing a baited line to attract fish, 'Trolling' uses a boat to pull bait through the water, 'Fly Fishing' mimics insects to draw fish near, and 'Bottom Fishing' targets species that feed on the sea floor. Understanding these methods will help you choose the right approach for your first outing.",
+        "conversationTakeaway": "Each fishing technique offers a unique way to reach different types of fish, making it essential to understand which method to use."
+      },
+      {
+        "question": "Which type of bait is best suited for catching bass in freshwater lakes?",
+        "knowledgeReveal": "Live bait like minnows or worms tend to be very effective for bass fishing because they mimic the natural prey of the fish. Bass are also known to respond well to artificial lures that imitate the movement of these live baits, particularly in the warmer months when they are more active.",
+        "conversationTakeaway": "Using live minnows or worms can significantly increase your chances of catching bass in lakes."
+      },
+      {
+        "question": "In which types of environments would you typically use live bait compared to artificial lures?",
+        "knowledgeReveal": "Live bait tends to be more effective in natural environments like rivers and lakes where fish are accustomed to seeing it, while artificial lures shine in areas with specific conditions, like open water or when targeting fish that respond more to visual stimuli. Understanding these strategies can greatly enhance your chances of a successful catch.",
+        "conversationTakeaway": "Using the right bait in the right environment can significantly boost your fishing success."
+      }
+    ],
+    "priorTopics": [
+      "fishing — Techniques",
+      "fishing — fishing baits techniques",
+      "fishing — fishing bait strategies environments"
+    ],
+    "card": {
+      "id": "fishing-live-bait-seasonal-strategies",
+      "question": "Which types of live bait are most effective during different fishing seasons?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing",
+      "thumbId": "fishing-default",
+      "knowledgeReveal": "Seasonal changes affect fish behavior and feeding patterns. In spring, minnows are effective as fish are active post-winter, while in summer, worms can be more successful as fish seek cooler depths. In fall, crayfish mimic natural prey and are often used, while winter ice fishing may employ small live bait like shiners close to the bottom to entice lethargic fish.",
+      "conversationTakeaway": "Using the right live bait according to the season can significantly improve your chances of catching fish.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Worms in spring, minnows in summer, crayfish in fall, shiners in winter"
+        },
+        {
+          "id": "b",
+          "text": "Minnows in spring, worms in summer, shiners in fall, crayfish in winter"
+        },
+        {
+          "id": "c",
+          "text": "Crayfish in spring, shiners in summer, worms in fall, minnows in winter"
+        },
+        {
+          "id": "d",
+          "text": "Shiners in spring, crayfish in summer, minnows in fall, worms in winter"
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What are the best techniques for using live bait effectively throughout the year?",
+        "topic": "live bait fishing techniques"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How does water temperature influence the choice of live bait in different seasons?",
+        "topic": "water temperature fishing effects"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why might certain fish species prefer live bait over artificial during specific seasons?",
+        "topic": "fish behavior seasonal preferences"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and relates directly to live bait, which is a fundamental concept for beginners.",
+        "logicalValidity": "The correct answer is 'b', but the distractors could confuse learners as they mix up seasonal bait usage, which is not clearly exclusive.",
+        "engagementCreativity": "The question engages learners by asking about seasonal strategies, but the options are somewhat predictable.",
+        "learningValue": "The knowledge reveal provides specific insights about seasonal bait effectiveness, enhancing understanding beyond the answer key.",
+        "intentAlignment": "The question directly addresses the user's current focus on fishing bait strategies in different environments.",
+        "nextQuestionQuality": "The connection option is somewhat generic and could be more specific to enhance engagement."
+      },
+      "weightedScore": 76,
+      "questionQualityScore": 75,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages exploration of techniques, which is relevant and specific to the topic."
+        },
+        {
+          "type": "connection",
+          "score": 3,
+          "reason": "While it connects water temperature to bait choice, it lacks specificity in how this influences fishing strategies."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question prompts learners to think critically about fish behavior, which is engaging and relevant."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different types of live bait and their seasonal effectiveness could enhance understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Directly addresses beginner fishing concepts.",
+        "Provides specific seasonal bait strategies.",
+        "Encourages critical thinking about fish behavior."
+      ],
+      "issues": [
+        "Some distractors in the multiple-choice options could confuse learners.",
+        "Engagement could be improved with more creative options."
+      ],
+      "topImprovement": "Clarify the multiple-choice options to ensure exclusivity and reduce potential confusion.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 73,
+      "questionQualityScore": 70,
+      "journeyQualityScore": 80,
+      "verdict": "needs_improvement"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=76 CODE=73",
+      "questionQualityScore: LLM=75 CODE=70",
+      "verdict: LLM=good CODE=needs_improvement"
+    ]
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 4,
+    "topicString": "fishing — fish behavior seasonal preferences",
+    "currentFocus": "fishing — live bait seasonal fishing",
+    "priorQuestions": [
+      "Can you match these basic fishing techniques to their descriptions?",
+      "Which type of bait is best suited for catching bass in freshwater lakes?",
+      "In which types of environments would you typically use live bait compared to artificial lures?",
+      "Which types of live bait are most effective during different fishing seasons?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these basic fishing techniques to their descriptions?",
+        "knowledgeReveal": "These techniques are essential for beginners: 'Casting' involves throwing a baited line to attract fish, 'Trolling' uses a boat to pull bait through the water, 'Fly Fishing' mimics insects to draw fish near, and 'Bottom Fishing' targets species that feed on the sea floor. Understanding these methods will help you choose the right approach for your first outing.",
+        "conversationTakeaway": "Each fishing technique offers a unique way to reach different types of fish, making it essential to understand which method to use."
+      },
+      {
+        "question": "Which type of bait is best suited for catching bass in freshwater lakes?",
+        "knowledgeReveal": "Live bait like minnows or worms tend to be very effective for bass fishing because they mimic the natural prey of the fish. Bass are also known to respond well to artificial lures that imitate the movement of these live baits, particularly in the warmer months when they are more active.",
+        "conversationTakeaway": "Using live minnows or worms can significantly increase your chances of catching bass in lakes."
+      },
+      {
+        "question": "In which types of environments would you typically use live bait compared to artificial lures?",
+        "knowledgeReveal": "Live bait tends to be more effective in natural environments like rivers and lakes where fish are accustomed to seeing it, while artificial lures shine in areas with specific conditions, like open water or when targeting fish that respond more to visual stimuli. Understanding these strategies can greatly enhance your chances of a successful catch.",
+        "conversationTakeaway": "Using the right bait in the right environment can significantly boost your fishing success."
+      },
+      {
+        "question": "Which types of live bait are most effective during different fishing seasons?",
+        "knowledgeReveal": "Seasonal changes affect fish behavior and feeding patterns. In spring, minnows are effective as fish are active post-winter, while in summer, worms can be more successful as fish seek cooler depths. In fall, crayfish mimic natural prey and are often used, while winter ice fishing may employ small live bait like shiners close to the bottom to entice lethargic fish.",
+        "conversationTakeaway": "Using the right live bait according to the season can significantly improve your chances of catching fish."
+      }
+    ],
+    "priorTopics": [
+      "fishing — Techniques",
+      "fishing — fishing baits techniques",
+      "fishing — fishing bait strategies environments",
+      "fishing — live bait seasonal fishing"
+    ],
+    "card": {
+      "id": "interest-fish-behavior-seasonal-preferences",
+      "question": "Which fish species are known to exhibit specific behavior changes across seasons, affecting their catchability?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing",
+      "thumbId": "fishing-default",
+      "knowledgeReveal": "Many fish species adapt their behavior with the changing seasons. For example, bass often move to deeper waters in summer to stay cool, while northern pike become more active in spring as they spawn. Understanding these patterns helps anglers choose the right time and tactics for targeting specific fish.",
+      "conversationTakeaway": "Recognizing how fish behavior shifts with the seasons can help you plan your fishing trips for success.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trout are more active in colder months and prefer shallow waters."
+        },
+        {
+          "id": "b",
+          "text": "Catfish become less active in spring as water temperatures rise."
+        },
+        {
+          "id": "c",
+          "text": "Walleye typically spawn in spring, becoming more aggressive in warmer weather."
+        },
+        {
+          "id": "d",
+          "text": "Panfish are most commonly caught in winter when they school together."
+        }
+      ],
+      "correctIds": [
+        "c"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "How do water temperature changes affect fish feeding behavior in different seasons?",
+        "topic": "water temperature fish feeding behavior"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "What seasonal changes in forage species can affect fish behavior?",
+        "topic": "forage species seasonal impact fish behavior"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why do some fish species migrate long distances seasonally?",
+        "topic": "fish migration seasonal patterns"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and relates directly to fish behavior, which is accessible for beginners.",
+        "logicalValidity": "The correct answer is 'c', but 'a' could also be seen as partially correct since trout can be more active in colder months, making the key ambiguous.",
+        "engagementCreativity": "The question engages learners by connecting fish behavior to seasonal changes, but it lacks a surprising element.",
+        "learningValue": "The knowledge reveal provides specific examples of fish behavior changes, enhancing understanding of seasonal fishing strategies.",
+        "intentAlignment": "The question directly addresses the user's focus on live bait seasonal fishing by exploring fish behavior.",
+        "nextQuestionQuality": "The connection option is somewhat generic, lacking a specific tie to the previous content."
+      },
+      "weightedScore": 75,
+      "questionQualityScore": 75,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question builds on the current focus by exploring a specific aspect of fish behavior related to seasonal changes."
+        },
+        {
+          "type": "connection",
+          "score": 3,
+          "reason": "While relevant, the question about forage species is somewhat generic and does not directly tie back to the previous content."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "The migration question introduces an unexpected angle on fish behavior, which could intrigue learners."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing seasonal fish behavior patterns could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Directly addresses fish behavior and seasonal changes.",
+        "Provides specific examples in the knowledge reveal.",
+        "Aligns well with the user's current focus."
+      ],
+      "issues": [
+        "Ambiguity in the correct answer due to potential overlap with other options.",
+        "Connection question lacks specificity to previous content."
+      ],
+      "topImprovement": "Clarify the correct answer to avoid ambiguity with other options.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 73,
+      "questionQualityScore": 70,
+      "journeyQualityScore": 80,
+      "verdict": "needs_improvement"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=75 CODE=73",
+      "questionQualityScore: LLM=75 CODE=70",
+      "verdict: LLM=good CODE=needs_improvement"
+    ]
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 5,
+    "topicString": "fishing — forage species seasonal impact fish behavior",
+    "currentFocus": "fishing — fish behavior seasonal preferences",
+    "priorQuestions": [
+      "Can you match these basic fishing techniques to their descriptions?",
+      "Which type of bait is best suited for catching bass in freshwater lakes?",
+      "In which types of environments would you typically use live bait compared to artificial lures?",
+      "Which types of live bait are most effective during different fishing seasons?",
+      "Which fish species are known to exhibit specific behavior changes across seasons, affecting their catchability?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these basic fishing techniques to their descriptions?",
+        "knowledgeReveal": "These techniques are essential for beginners: 'Casting' involves throwing a baited line to attract fish, 'Trolling' uses a boat to pull bait through the water, 'Fly Fishing' mimics insects to draw fish near, and 'Bottom Fishing' targets species that feed on the sea floor. Understanding these methods will help you choose the right approach for your first outing.",
+        "conversationTakeaway": "Each fishing technique offers a unique way to reach different types of fish, making it essential to understand which method to use."
+      },
+      {
+        "question": "Which type of bait is best suited for catching bass in freshwater lakes?",
+        "knowledgeReveal": "Live bait like minnows or worms tend to be very effective for bass fishing because they mimic the natural prey of the fish. Bass are also known to respond well to artificial lures that imitate the movement of these live baits, particularly in the warmer months when they are more active.",
+        "conversationTakeaway": "Using live minnows or worms can significantly increase your chances of catching bass in lakes."
+      },
+      {
+        "question": "In which types of environments would you typically use live bait compared to artificial lures?",
+        "knowledgeReveal": "Live bait tends to be more effective in natural environments like rivers and lakes where fish are accustomed to seeing it, while artificial lures shine in areas with specific conditions, like open water or when targeting fish that respond more to visual stimuli. Understanding these strategies can greatly enhance your chances of a successful catch.",
+        "conversationTakeaway": "Using the right bait in the right environment can significantly boost your fishing success."
+      },
+      {
+        "question": "Which types of live bait are most effective during different fishing seasons?",
+        "knowledgeReveal": "Seasonal changes affect fish behavior and feeding patterns. In spring, minnows are effective as fish are active post-winter, while in summer, worms can be more successful as fish seek cooler depths. In fall, crayfish mimic natural prey and are often used, while winter ice fishing may employ small live bait like shiners close to the bottom to entice lethargic fish.",
+        "conversationTakeaway": "Using the right live bait according to the season can significantly improve your chances of catching fish."
+      },
+      {
+        "question": "Which fish species are known to exhibit specific behavior changes across seasons, affecting their catchability?",
+        "knowledgeReveal": "Many fish species adapt their behavior with the changing seasons. For example, bass often move to deeper waters in summer to stay cool, while northern pike become more active in spring as they spawn. Understanding these patterns helps anglers choose the right time and tactics for targeting specific fish.",
+        "conversationTakeaway": "Recognizing how fish behavior shifts with the seasons can help you plan your fishing trips for success."
+      }
+    ],
+    "priorTopics": [
+      "fishing — Techniques",
+      "fishing — fishing baits techniques",
+      "fishing — fishing bait strategies environments",
+      "fishing — live bait seasonal fishing",
+      "fishing — fish behavior seasonal preferences"
+    ],
+    "card": {
+      "id": "fishing-matching-forage-species-to-behavior",
+      "question": "Match these forage fish species to the seasonal behavior changes that affect their availability as prey for larger game fish.",
+      "mechanic": "matching",
+      "topic": "fishing",
+      "thumbId": "fishing-default",
+      "knowledgeReveal": "Forage species like shad and minnows often move into shallower waters during warmer months, making them more accessible to larger predatory fish. Conversely, in colder months, these species might school deeper, affecting the targeting strategies of anglers. Understanding these patterns helps improve catch rates.",
+      "conversationTakeaway": "Forage fish behavior varies seasonally, impacting where and how you can effectively catch predatory fish.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Shad",
+          "right": "Move to shallow waters in spring for spawning"
+        },
+        {
+          "id": "p2",
+          "left": "Minnows",
+          "right": "School in deeper waters during winter"
+        },
+        {
+          "id": "p3",
+          "left": "Crawfish",
+          "right": "Active and easy to find in warm weather"
+        },
+        {
+          "id": "p4",
+          "left": "Sculpins",
+          "right": "Burrow into the mud in colder months"
+        }
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "How do water temperatures influence the feeding patterns of different fish species?",
+        "topic": "water temperature fish behavior"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "What role do environmental factors like weather and water clarity play in fish behavior?",
+        "topic": "environment fish behavior"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "How can the presence of certain forage species indicate the best times to fish for larger predators?",
+        "topic": "forage species fishing timing"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The task involves matching forage fish species to their seasonal behavior, which is straightforward for beginners familiar with basic fishing concepts.",
+        "logicalValidity": "The pairs are generally valid, but the match between 'Crawfish' and 'Active and easy to find in warm weather' could be seen as ambiguous since crawfish can be found in various conditions.",
+        "engagementCreativity": "The matching mechanic encourages active participation and critical thinking about fish behavior, making it engaging.",
+        "learningValue": "The knowledge reveal explains how forage species' behavior affects their availability, providing a specific insight into fishing strategies.",
+        "intentAlignment": "The question directly addresses the current focus on fish behavior and seasonal preferences, aligning well with the user's learning intent.",
+        "nextQuestionQuality": "The DEEPER direction is strong, but the CONNECTION option is somewhat generic, lacking a specific focus on the seasonal aspect."
+      },
+      "weightedScore": 78,
+      "questionQualityScore": 78,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "Exploring how water temperatures influence feeding patterns is a relevant and insightful follow-up that deepens understanding of fish behavior."
+        },
+        {
+          "type": "connection",
+          "score": 3,
+          "reason": "While environmental factors are important, the question lacks a direct tie to seasonal behavior, making it less impactful."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "The idea that certain forage species can indicate the best fishing times is intriguing and encourages further exploration of fishing strategies."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing seasonal changes in fish behavior and forage species could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible matching task for beginners.",
+        "Engaging mechanic that encourages active participation.",
+        "Relevant knowledge reveal that enhances fishing strategy understanding."
+      ],
+      "issues": [
+        "Potential ambiguity in the match for crawfish behavior.",
+        "Connection direction could be more focused on seasonal aspects."
+      ],
+      "topImprovement": "Clarify the behavior of crawfish in the context of seasonal changes to avoid ambiguity.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 76,
+      "questionQualityScore": 74,
+      "journeyQualityScore": 80,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=78 CODE=76",
+      "questionQualityScore: LLM=78 CODE=74"
+    ]
+  },
+  {
+    "sessionTopic": "jazz",
+    "cardIndex": 0,
+    "topicString": "jazz — jazz",
+    "currentFocus": null,
+    "priorQuestions": [],
+    "priorCards": [],
+    "priorTopics": [],
+    "card": {
+      "id": "explore-jazz-artists",
+      "question": "Can you match these iconic jazz musicians to their contributions or unique styles?",
+      "mechanic": "image-matching",
+      "topic": "jazz",
+      "thumbId": "jazz-default",
+      "knowledgeReveal": "Each of these musicians brought a unique sound to jazz: Louis Armstrong pioneered improvisation and scat singing, Duke Ellington created rich orchestrations that defined big band jazz, Charlie Parker revolutionized bebop with his complex melodies, and Miles Davis introduced modal jazz, transforming the genre's harmonic structure. Their contributions helped shape the cultural landscape of American music.",
+      "conversationTakeaway": "Louis Armstrong's ability to improvise and use his voice as an instrument changed the way jazz was performed and appreciated.",
+      "pairs": [
+        {
+          "id": "p1",
+          "searchTerm": "Louis Armstrong",
+          "right": "Improvisation and scat singing"
+        },
+        {
+          "id": "p2",
+          "searchTerm": "Duke Ellington",
+          "right": "Big band jazz and orchestration"
+        },
+        {
+          "id": "p3",
+          "searchTerm": "Charlie Parker",
+          "right": "Bebop and complex melodies"
+        },
+        {
+          "id": "p4",
+          "searchTerm": "Miles Davis",
+          "right": "Modal jazz and harmonic innovation"
+        }
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What elements contribute to the unique sound of bebop jazz?",
+        "topic": "bebop jazz characteristics"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How did the Great Migration influence the development of jazz music?",
+        "topic": "great migration jazz influence"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unexpected role did jazz play during the Civil Rights Movement?",
+        "topic": "jazz civil rights significance"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 5,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses familiar terms related to jazz, making it accessible for beginners.",
+        "logicalValidity": "The pairs are correctly matched: Louis Armstrong with improvisation, Duke Ellington with big band jazz, Charlie Parker with bebop, and Miles Davis with modal jazz.",
+        "engagementCreativity": "The image-matching mechanic is engaging and encourages players to connect musicians with their contributions creatively.",
+        "learningValue": "The knowledge reveal provides specific insights into each musician's impact on jazz, enhancing understanding beyond the answer key.",
+        "intentAlignment": "The question directly addresses the user's focus on the origins and evolution of jazz by highlighting key musicians and their contributions.",
+        "nextQuestionQuality": "All three next directions are relevant and encourage deeper exploration of jazz, but the connection option is slightly less engaging than the others."
+      },
+      "weightedScore": 85,
+      "questionQualityScore": 84,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages exploration of bebop, a significant style in jazz, which aligns well with the current focus."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This option connects jazz to historical context, enhancing understanding of its cultural significance."
+        },
+        {
+          "type": "surprise",
+          "score": 5,
+          "reason": "This direction introduces an unexpected aspect of jazz's role in the Civil Rights Movement, which could lead to a rich discussion."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Incorporating images or videos of the musicians and their performances could enhance engagement and appreciation."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and engaging question format.",
+        "Strong alignment with user learning intent.",
+        "Rich knowledge reveal that enhances learning."
+      ],
+      "issues": [
+        "The connection option could be more engaging with a specific example."
+      ],
+      "topImprovement": "Consider adding multimedia elements to enhance the learning experience.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 87,
+      "questionQualityScore": 86,
+      "journeyQualityScore": 90,
+      "verdict": "excellent"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=85 CODE=87",
+      "questionQualityScore: LLM=84 CODE=86",
+      "verdict: LLM=good CODE=excellent"
+    ]
+  },
+  {
+    "sessionTopic": "jazz",
+    "cardIndex": 1,
+    "topicString": "jazz — bebop jazz characteristics",
+    "currentFocus": "jazz — jazz",
+    "priorQuestions": [
+      "Can you match these iconic jazz musicians to their contributions or unique styles?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these iconic jazz musicians to their contributions or unique styles?",
+        "knowledgeReveal": "Each of these musicians brought a unique sound to jazz: Louis Armstrong pioneered improvisation and scat singing, Duke Ellington created rich orchestrations that defined big band jazz, Charlie Parker revolutionized bebop with his complex melodies, and Miles Davis introduced modal jazz, transforming the genre's harmonic structure. Their contributions helped shape the cultural landscape of American music.",
+        "conversationTakeaway": "Louis Armstrong's ability to improvise and use his voice as an instrument changed the way jazz was performed and appreciated."
+      }
+    ],
+    "priorTopics": [
+      "jazz — jazz"
+    ],
+    "card": {
+      "id": "jazz-bebop-characteristics",
+      "question": "Which characteristic best defines bebop jazz, distinguishing it from earlier jazz styles?",
+      "mechanic": "multiple-choice",
+      "topic": "jazz",
+      "thumbId": "jazz-default",
+      "knowledgeReveal": "Bebop jazz, popularized in the 1940s, is known for its complex chord progressions and fast tempos, which require advanced improvisational skills. This marked a shift from the dance-oriented swing style to a focus on artistic expression, allowing musicians to explore intricate musical ideas, often in small ensembles.",
+      "conversationTakeaway": "Bebop jazz turned jazz from dance music into a serious art form, showcasing the improvisational brilliance of musicians like Charlie Parker and Dizzy Gillespie.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Emphasis on simple melodies and danceable rhythms"
+        },
+        {
+          "id": "b",
+          "text": "Complex chord progressions and fast tempos"
+        },
+        {
+          "id": "c",
+          "text": "Focus on vocal performances and lyrics"
+        },
+        {
+          "id": "d",
+          "text": "Use of large orchestras and arranged scores"
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What are some notable bebop compositions, and how do they showcase its characteristics?",
+        "topic": "bebop compositions characteristics"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How did bebop influence later jazz styles, such as cool jazz or hard bop?",
+        "topic": "bebop influence on jazz styles"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unique approaches did bebop musicians take to improvisation that set them apart from their predecessors?",
+        "topic": "bebop improvisation techniques"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terminology related to jazz, making it accessible for beginners.",
+        "logicalValidity": "The correct answer 'Complex chord progressions and fast tempos' is distinct and defensible, while the other options are clearly incorrect or irrelevant to bebop.",
+        "engagementCreativity": "The question invites players to think critically about the defining features of bebop, which is engaging and thought-provoking.",
+        "learningValue": "The knowledge reveal provides specific insights into bebop's characteristics, highlighting its complexity and artistic shift, which is a valuable takeaway.",
+        "intentAlignment": "The question directly addresses the user's focus on jazz and its characteristics, aligning well with the learning intent.",
+        "nextQuestionQuality": "All three next directions are relevant and encourage deeper exploration of bebop, but the connection option is slightly less specific than the others."
+      },
+      "weightedScore": 84,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages exploration of specific bebop compositions, enhancing understanding of the style."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This option connects bebop to later styles, fostering a broader understanding of jazz evolution."
+        },
+        {
+          "type": "surprise",
+          "score": 5,
+          "reason": "This direction highlights unique improvisational techniques, which can intrigue learners and deepen their appreciation."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "audio",
+        "reason": "Incorporating audio examples of bebop music could enhance understanding and appreciation of its characteristics."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and focused question on bebop characteristics.",
+        "Engaging and thought-provoking options.",
+        "Strong alignment with the user's learning intent."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding audio examples to enhance the learning experience.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=84 CODE=83"
+    ]
+  },
+  {
+    "sessionTopic": "jazz",
+    "cardIndex": 2,
+    "topicString": "jazz — bebop influence on jazz styles",
+    "currentFocus": "jazz — bebop jazz characteristics",
+    "priorQuestions": [
+      "Can you match these iconic jazz musicians to their contributions or unique styles?",
+      "Which characteristic best defines bebop jazz, distinguishing it from earlier jazz styles?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these iconic jazz musicians to their contributions or unique styles?",
+        "knowledgeReveal": "Each of these musicians brought a unique sound to jazz: Louis Armstrong pioneered improvisation and scat singing, Duke Ellington created rich orchestrations that defined big band jazz, Charlie Parker revolutionized bebop with his complex melodies, and Miles Davis introduced modal jazz, transforming the genre's harmonic structure. Their contributions helped shape the cultural landscape of American music.",
+        "conversationTakeaway": "Louis Armstrong's ability to improvise and use his voice as an instrument changed the way jazz was performed and appreciated."
+      },
+      {
+        "question": "Which characteristic best defines bebop jazz, distinguishing it from earlier jazz styles?",
+        "knowledgeReveal": "Bebop jazz, popularized in the 1940s, is known for its complex chord progressions and fast tempos, which require advanced improvisational skills. This marked a shift from the dance-oriented swing style to a focus on artistic expression, allowing musicians to explore intricate musical ideas, often in small ensembles.",
+        "conversationTakeaway": "Bebop jazz turned jazz from dance music into a serious art form, showcasing the improvisational brilliance of musicians like Charlie Parker and Dizzy Gillespie."
+      }
+    ],
+    "priorTopics": [
+      "jazz — jazz",
+      "jazz — bebop jazz characteristics"
+    ],
+    "card": {
+      "id": "jazz-bebop-influence",
+      "question": "How did bebop influence subsequent jazz styles like hard bop and cool jazz?",
+      "mechanic": "multiple-choice",
+      "topic": "jazz",
+      "thumbId": "jazz-default",
+      "knowledgeReveal": "Bebop introduced complex harmonies, faster tempos, and improvisational techniques that reshaped jazz. These innovations paved the way for hard bop's blues influences and cool jazz's laid-back sophistication, demonstrating bebop's lasting impact on the evolution of jazz music.",
+      "conversationTakeaway": "Bebop transformed jazz by prioritizing artistic expression and complexity, leading to new styles that continue to influence musicians today.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bebop's emphasis on improvisation led to more individual expression in jazz."
+        },
+        {
+          "id": "b",
+          "text": "Bebop's focus on complex rhythms discouraged later jazz musicians from experimenting."
+        },
+        {
+          "id": "c",
+          "text": "Bebop replaced traditional jazz forms entirely, leading to the end of swing music."
+        },
+        {
+          "id": "d",
+          "text": "Bebop maintained a focus on danceability, influencing rhythm and tempo in all future jazz."
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What are the defining characteristics of hard bop that distinguish it from bebop?",
+        "topic": "hard bop characteristics"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How did bebop influence the development of jazz fusion in the 1970s?",
+        "topic": "bebop jazz fusion influence"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Which unexpected genres have been influenced by bebop jazz techniques?",
+        "topic": "bebop influence on other genres"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses accessible language, making it understandable for beginners interested in jazz.",
+        "logicalValidity": "The correct answer is 'a', but option 'b' could be misleading as it suggests a negative influence of bebop, which is not accurate. This ambiguity affects the clarity of the question.",
+        "engagementCreativity": "The question engages players by connecting bebop to its influence on later styles, but it could be more creatively framed to enhance interest.",
+        "learningValue": "The knowledge reveal provides specific insights into bebop's impact on jazz, highlighting complex harmonies and improvisational techniques.",
+        "intentAlignment": "The question aligns well with the user's focus on bebop characteristics and its influence on jazz styles.",
+        "nextQuestionQuality": "The connection option is somewhat generic, lacking a surprising or deep insight into bebop's influence on jazz fusion."
+      },
+      "weightedScore": 75,
+      "questionQualityScore": 75,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question encourages exploration of hard bop's characteristics, building on the knowledge of bebop."
+        },
+        {
+          "type": "connection",
+          "score": 3,
+          "reason": "While relevant, the connection to jazz fusion lacks specificity and could be more engaging."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question invites exploration of unexpected influences, which can lead to interesting discoveries."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids like charts or videos demonstrating bebop's influence on various genres could enhance understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear connection to bebop's influence on jazz styles.",
+        "Engaging knowledge reveal that highlights specific characteristics of bebop."
+      ],
+      "issues": [
+        "Ambiguity in the multiple-choice options, particularly option 'b'.",
+        "Engagement could be improved with more creative framing."
+      ],
+      "topImprovement": "Clarify the multiple-choice options to eliminate ambiguity and enhance engagement.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 73,
+      "questionQualityScore": 70,
+      "journeyQualityScore": 80,
+      "verdict": "needs_improvement"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=75 CODE=73",
+      "questionQualityScore: LLM=75 CODE=70",
+      "verdict: LLM=good CODE=needs_improvement"
+    ]
+  },
+  {
+    "sessionTopic": "jazz",
+    "cardIndex": 3,
+    "topicString": "jazz — hard bop characteristics",
+    "currentFocus": "jazz — bebop influence on jazz styles",
+    "priorQuestions": [
+      "Can you match these iconic jazz musicians to their contributions or unique styles?",
+      "Which characteristic best defines bebop jazz, distinguishing it from earlier jazz styles?",
+      "How did bebop influence subsequent jazz styles like hard bop and cool jazz?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these iconic jazz musicians to their contributions or unique styles?",
+        "knowledgeReveal": "Each of these musicians brought a unique sound to jazz: Louis Armstrong pioneered improvisation and scat singing, Duke Ellington created rich orchestrations that defined big band jazz, Charlie Parker revolutionized bebop with his complex melodies, and Miles Davis introduced modal jazz, transforming the genre's harmonic structure. Their contributions helped shape the cultural landscape of American music.",
+        "conversationTakeaway": "Louis Armstrong's ability to improvise and use his voice as an instrument changed the way jazz was performed and appreciated."
+      },
+      {
+        "question": "Which characteristic best defines bebop jazz, distinguishing it from earlier jazz styles?",
+        "knowledgeReveal": "Bebop jazz, popularized in the 1940s, is known for its complex chord progressions and fast tempos, which require advanced improvisational skills. This marked a shift from the dance-oriented swing style to a focus on artistic expression, allowing musicians to explore intricate musical ideas, often in small ensembles.",
+        "conversationTakeaway": "Bebop jazz turned jazz from dance music into a serious art form, showcasing the improvisational brilliance of musicians like Charlie Parker and Dizzy Gillespie."
+      },
+      {
+        "question": "How did bebop influence subsequent jazz styles like hard bop and cool jazz?",
+        "knowledgeReveal": "Bebop introduced complex harmonies, faster tempos, and improvisational techniques that reshaped jazz. These innovations paved the way for hard bop's blues influences and cool jazz's laid-back sophistication, demonstrating bebop's lasting impact on the evolution of jazz music.",
+        "conversationTakeaway": "Bebop transformed jazz by prioritizing artistic expression and complexity, leading to new styles that continue to influence musicians today."
+      }
+    ],
+    "priorTopics": [
+      "jazz — jazz",
+      "jazz — bebop jazz characteristics",
+      "jazz — bebop influence on jazz styles"
+    ],
+    "card": {
+      "id": "jazz-hard-bop-characteristics",
+      "question": "Which of the following characteristics is most associated with hard bop, and how does it reflect the cultural context of its time?",
+      "mechanic": "multiple-choice",
+      "topic": "jazz",
+      "thumbId": "jazz-hard-bop",
+      "knowledgeReveal": "Hard bop emerged in the 1950s as a response to the cool jazz movement, reintroducing a heavier emphasis on blues and gospel influences. This style not only showcased fierce improvisation but also resonated with African American cultural experiences, making it a powerful expression of identity and emotion during a time of social change. Artists like Art Blakey and Horace Silver were pivotal in defining this genre.",
+      "conversationTakeaway": "Hard bop brought back the emotional intensity of jazz and connected it to the cultural struggles and joys of the African American experience in the 1950s.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A focus on complex harmony and intricate melodies"
+        },
+        {
+          "id": "b",
+          "text": "An emphasis on blues and gospel roots with a strong rhythmic drive"
+        },
+        {
+          "id": "c",
+          "text": "A preference for orchestration and arrangements over improvisation"
+        },
+        {
+          "id": "d",
+          "text": "Strict adherence to traditional jazz forms and structures"
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What were the key social and cultural influences that shaped the hard bop movement?",
+        "topic": "hard bop social influences"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How did hard bop artists draw on bebop while innovating their own unique styles?",
+        "topic": "hard bop bebop connections"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Which unexpected events or figures played a role in popularizing hard bop during its heyday?",
+        "topic": "hard bop popularity events"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses familiar terms related to jazz, making it accessible for beginners.",
+        "logicalValidity": "The correct option 'b' is clearly associated with hard bop, while the other options do not accurately reflect its characteristics.",
+        "engagementCreativity": "The question invites exploration of cultural context, which adds depth and encourages engagement with the material.",
+        "learningValue": "The knowledge reveal provides specific insights about hard bop's cultural significance and its connection to African American experiences.",
+        "intentAlignment": "The question directly addresses the user's current focus on bebop's influence and the characteristics of hard bop.",
+        "nextQuestionQuality": "All three next directions are relevant and encourage deeper exploration of hard bop, but the connection option is slightly less distinct."
+      },
+      "weightedScore": 84,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages exploration of the social and cultural influences on hard bop, which is a significant aspect of its context."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This option effectively links hard bop to bebop, but could be more specific about the innovations that emerged."
+        },
+        {
+          "type": "surprise",
+          "score": 5,
+          "reason": "This direction is intriguing as it prompts learners to consider unexpected influences on hard bop, which can lead to interesting discoveries."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Incorporating visual elements such as images of key hard bop artists or performance footage could enhance engagement and understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "The question effectively ties hard bop characteristics to cultural context.",
+        "The knowledge reveal provides a rich historical perspective.",
+        "Next directions encourage deeper exploration of the topic."
+      ],
+      "issues": [
+        "The connection option could be more specific about the innovations from bebop to hard bop."
+      ],
+      "topImprovement": "Enhance the connection option to specify the innovations that hard bop artists derived from bebop.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=84 CODE=83"
+    ]
+  },
+  {
+    "sessionTopic": "jazz",
+    "cardIndex": 4,
+    "topicString": "jazz — hard bop popularity events",
+    "currentFocus": "jazz — hard bop characteristics",
+    "priorQuestions": [
+      "Can you match these iconic jazz musicians to their contributions or unique styles?",
+      "Which characteristic best defines bebop jazz, distinguishing it from earlier jazz styles?",
+      "How did bebop influence subsequent jazz styles like hard bop and cool jazz?",
+      "Which of the following characteristics is most associated with hard bop, and how does it reflect the cultural context of its time?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these iconic jazz musicians to their contributions or unique styles?",
+        "knowledgeReveal": "Each of these musicians brought a unique sound to jazz: Louis Armstrong pioneered improvisation and scat singing, Duke Ellington created rich orchestrations that defined big band jazz, Charlie Parker revolutionized bebop with his complex melodies, and Miles Davis introduced modal jazz, transforming the genre's harmonic structure. Their contributions helped shape the cultural landscape of American music.",
+        "conversationTakeaway": "Louis Armstrong's ability to improvise and use his voice as an instrument changed the way jazz was performed and appreciated."
+      },
+      {
+        "question": "Which characteristic best defines bebop jazz, distinguishing it from earlier jazz styles?",
+        "knowledgeReveal": "Bebop jazz, popularized in the 1940s, is known for its complex chord progressions and fast tempos, which require advanced improvisational skills. This marked a shift from the dance-oriented swing style to a focus on artistic expression, allowing musicians to explore intricate musical ideas, often in small ensembles.",
+        "conversationTakeaway": "Bebop jazz turned jazz from dance music into a serious art form, showcasing the improvisational brilliance of musicians like Charlie Parker and Dizzy Gillespie."
+      },
+      {
+        "question": "How did bebop influence subsequent jazz styles like hard bop and cool jazz?",
+        "knowledgeReveal": "Bebop introduced complex harmonies, faster tempos, and improvisational techniques that reshaped jazz. These innovations paved the way for hard bop's blues influences and cool jazz's laid-back sophistication, demonstrating bebop's lasting impact on the evolution of jazz music.",
+        "conversationTakeaway": "Bebop transformed jazz by prioritizing artistic expression and complexity, leading to new styles that continue to influence musicians today."
+      },
+      {
+        "question": "Which of the following characteristics is most associated with hard bop, and how does it reflect the cultural context of its time?",
+        "knowledgeReveal": "Hard bop emerged in the 1950s as a response to the cool jazz movement, reintroducing a heavier emphasis on blues and gospel influences. This style not only showcased fierce improvisation but also resonated with African American cultural experiences, making it a powerful expression of identity and emotion during a time of social change. Artists like Art Blakey and Horace Silver were pivotal in defining this genre.",
+        "conversationTakeaway": "Hard bop brought back the emotional intensity of jazz and connected it to the cultural struggles and joys of the African American experience in the 1950s."
+      }
+    ],
+    "priorTopics": [
+      "jazz — jazz",
+      "jazz — bebop jazz characteristics",
+      "jazz — bebop influence on jazz styles",
+      "jazz — hard bop characteristics"
+    ],
+    "card": {
+      "id": "jazz-hard-bop-popularity-events",
+      "question": "What major event in the 1950s helped establish hard bop's popularity, bringing together artists, audiences, and cultural movements?",
+      "mechanic": "multiple-choice",
+      "topic": "jazz",
+      "thumbId": "jazz-hard-bop",
+      "knowledgeReveal": "The 1956 release of the 'Jazz at the Plaza' concert, featuring iconic hard bop musicians like Art Blakey and Horace Silver, showcased the genre in a prestigious venue, attracting new fans and media attention. This helped solidify hard bop as a leading jazz style, bridging African American culture and mainstream recognition during a pivotal time in U.S. history.",
+      "conversationTakeaway": "The 'Jazz at the Plaza' concert was crucial in elevating hard bop's profile, showing how jazz connected with cultural movements in the 1950s.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The Newport Jazz Festival in 1956"
+        },
+        {
+          "id": "b",
+          "text": "The release of 'Jazz at the Plaza' concert"
+        },
+        {
+          "id": "c",
+          "text": "The incorporation of jazz in films"
+        },
+        {
+          "id": "d",
+          "text": "The rise of bebop in the late 1940s"
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What were the key musical innovations that distinguished hard bop from earlier styles?",
+        "topic": "jazz hard bop musical innovations"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How did hard bop influence later jazz styles, such as soul jazz and modal jazz?",
+        "topic": "jazz hard bop influence later styles"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Which unexpected artists contributed to the hard bop movement, expanding its appeal beyond traditional jazz audiences?",
+        "topic": "jazz hard bop unexpected artists"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses accessible language, making it easy for beginners to understand the task.",
+        "logicalValidity": "The correct answer is 'b', but 'a' (The Newport Jazz Festival in 1956) could also be seen as a significant event in jazz history, creating ambiguity.",
+        "engagementCreativity": "The question invites exploration of a pivotal moment in jazz history, which is engaging for learners interested in cultural movements.",
+        "learningValue": "The knowledge reveal provides specific insights about the 'Jazz at the Plaza' concert and its cultural significance, enhancing understanding of hard bop.",
+        "intentAlignment": "The question directly addresses the user's current focus on hard bop characteristics and its historical context.",
+        "nextQuestionQuality": "The weakest direction is the SURPRISE option, which may not provide a clear connection to hard bop's characteristics."
+      },
+      "weightedScore": 78,
+      "questionQualityScore": 76,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages exploration of hard bop's unique musical elements, which is relevant and insightful."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This option effectively links hard bop to its influence on later styles, fostering a broader understanding of jazz evolution."
+        },
+        {
+          "type": "surprise",
+          "score": 2,
+          "reason": "While interesting, this direction may not directly enhance understanding of hard bop's characteristics and could be seen as tangential."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Incorporating images or videos of the 'Jazz at the Plaza' concert could enhance engagement and provide a richer context."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "The question is well-aligned with the user's current focus on hard bop.",
+        "The knowledge reveal provides valuable historical context and insight into the cultural significance of hard bop."
+      ],
+      "issues": [
+        "The multiple-choice options include an ambiguous answer that could confuse learners.",
+        "The SURPRISE direction may not be as relevant to the core characteristics of hard bop."
+      ],
+      "topImprovement": "Clarify the multiple-choice options to eliminate ambiguity regarding significant events in hard bop's history.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 76,
+      "questionQualityScore": 74,
+      "journeyQualityScore": 80,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=78 CODE=76",
+      "questionQualityScore: LLM=76 CODE=74"
+    ]
+  },
+  {
+    "sessionTopic": "jazz",
+    "cardIndex": 5,
+    "topicString": "jazz — jazz hard bop influence later styles",
+    "currentFocus": "jazz — hard bop popularity events",
+    "priorQuestions": [
+      "Can you match these iconic jazz musicians to their contributions or unique styles?",
+      "Which characteristic best defines bebop jazz, distinguishing it from earlier jazz styles?",
+      "How did bebop influence subsequent jazz styles like hard bop and cool jazz?",
+      "Which of the following characteristics is most associated with hard bop, and how does it reflect the cultural context of its time?",
+      "What major event in the 1950s helped establish hard bop's popularity, bringing together artists, audiences, and cultural movements?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these iconic jazz musicians to their contributions or unique styles?",
+        "knowledgeReveal": "Each of these musicians brought a unique sound to jazz: Louis Armstrong pioneered improvisation and scat singing, Duke Ellington created rich orchestrations that defined big band jazz, Charlie Parker revolutionized bebop with his complex melodies, and Miles Davis introduced modal jazz, transforming the genre's harmonic structure. Their contributions helped shape the cultural landscape of American music.",
+        "conversationTakeaway": "Louis Armstrong's ability to improvise and use his voice as an instrument changed the way jazz was performed and appreciated."
+      },
+      {
+        "question": "Which characteristic best defines bebop jazz, distinguishing it from earlier jazz styles?",
+        "knowledgeReveal": "Bebop jazz, popularized in the 1940s, is known for its complex chord progressions and fast tempos, which require advanced improvisational skills. This marked a shift from the dance-oriented swing style to a focus on artistic expression, allowing musicians to explore intricate musical ideas, often in small ensembles.",
+        "conversationTakeaway": "Bebop jazz turned jazz from dance music into a serious art form, showcasing the improvisational brilliance of musicians like Charlie Parker and Dizzy Gillespie."
+      },
+      {
+        "question": "How did bebop influence subsequent jazz styles like hard bop and cool jazz?",
+        "knowledgeReveal": "Bebop introduced complex harmonies, faster tempos, and improvisational techniques that reshaped jazz. These innovations paved the way for hard bop's blues influences and cool jazz's laid-back sophistication, demonstrating bebop's lasting impact on the evolution of jazz music.",
+        "conversationTakeaway": "Bebop transformed jazz by prioritizing artistic expression and complexity, leading to new styles that continue to influence musicians today."
+      },
+      {
+        "question": "Which of the following characteristics is most associated with hard bop, and how does it reflect the cultural context of its time?",
+        "knowledgeReveal": "Hard bop emerged in the 1950s as a response to the cool jazz movement, reintroducing a heavier emphasis on blues and gospel influences. This style not only showcased fierce improvisation but also resonated with African American cultural experiences, making it a powerful expression of identity and emotion during a time of social change. Artists like Art Blakey and Horace Silver were pivotal in defining this genre.",
+        "conversationTakeaway": "Hard bop brought back the emotional intensity of jazz and connected it to the cultural struggles and joys of the African American experience in the 1950s."
+      },
+      {
+        "question": "What major event in the 1950s helped establish hard bop's popularity, bringing together artists, audiences, and cultural movements?",
+        "knowledgeReveal": "The 1956 release of the 'Jazz at the Plaza' concert, featuring iconic hard bop musicians like Art Blakey and Horace Silver, showcased the genre in a prestigious venue, attracting new fans and media attention. This helped solidify hard bop as a leading jazz style, bridging African American culture and mainstream recognition during a pivotal time in U.S. history.",
+        "conversationTakeaway": "The 'Jazz at the Plaza' concert was crucial in elevating hard bop's profile, showing how jazz connected with cultural movements in the 1950s."
+      }
+    ],
+    "priorTopics": [
+      "jazz — jazz",
+      "jazz — bebop jazz characteristics",
+      "jazz — bebop influence on jazz styles",
+      "jazz — hard bop characteristics",
+      "jazz — hard bop popularity events"
+    ],
+    "card": {
+      "id": "jazz-hard-bop-influence-later-styles",
+      "question": "Which musical elements or innovations from hard bop can you identify in later jazz styles like fusion or neo-soul?",
+      "mechanic": "multiple-choice",
+      "topic": "jazz",
+      "thumbId": "jazz-default",
+      "knowledgeReveal": "Hard bop introduced funk rhythms, bluesy inflections, and sophisticated harmonies that influenced many later jazz styles. For example, fusion combined jazz improvisation with rock rhythms, while neo-soul incorporates the bluesy elements of hard bop, creating a rich sound palette that resonates through contemporary music.",
+      "conversationTakeaway": "You can hear hard bop's influence in today's genres like neo-soul and fusion, showcasing its lasting impact on modern music.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Incorporation of complex time signatures"
+        },
+        {
+          "id": "b",
+          "text": "Use of blues and gospel influences"
+        },
+        {
+          "id": "c",
+          "text": "Focus on orchestral arrangements"
+        },
+        {
+          "id": "d",
+          "text": "Integration of electronic instruments"
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "How did artists like Horace Silver and Art Blakey help shape the sound of hard bop?",
+        "topic": "hard bop influential artists"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "What similarities exist between hard bop and funk music that emerged in the 1960s?",
+        "topic": "hard bop funk connection"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "How did the cultural movements of the 1950s and 60s reshape the themes and styles of hard bop?",
+        "topic": "hard bop cultural movements"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question uses accessible language and relates to familiar concepts in jazz, making it understandable for beginners.",
+        "logicalValidity": "The correct answer is 'b', but 'a' (Incorporation of complex time signatures) could also be seen as relevant to later styles, making the key ambiguous.",
+        "engagementCreativity": "The question encourages exploration of musical elements, but it lacks a more engaging or interactive format.",
+        "learningValue": "The knowledge reveal provides specific insights about hard bop's influence, particularly its funk rhythms and bluesy inflections.",
+        "intentAlignment": "The question directly addresses the user's current focus on hard bop's popularity and its influence on later styles.",
+        "nextQuestionQuality": "The connection option is somewhat generic and does not delve deeply into the specifics of the relationship between hard bop and funk."
+      },
+      "weightedScore": 75,
+      "questionQualityScore": 75,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages exploration of specific artists, which can deepen understanding of hard bop."
+        },
+        {
+          "type": "connection",
+          "score": 3,
+          "reason": "While it connects hard bop to funk, it lacks specificity and depth in exploring the similarities."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This direction prompts consideration of cultural movements, which can lead to unexpected insights about hard bop."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "audio",
+        "reason": "Incorporating audio examples of hard bop and its influences in later styles could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Directly addresses the influence of hard bop on later jazz styles.",
+        "Provides a clear knowledge reveal that enhances learning.",
+        "Aligns well with the user's current focus and learning intent."
+      ],
+      "issues": [
+        "The correct answer is ambiguous due to potential overlap with other options.",
+        "Engagement could be improved with a more interactive format.",
+        "Some next directions lack depth and specificity."
+      ],
+      "topImprovement": "Clarify the correct answer to avoid ambiguity and enhance the engagement of the question format.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 73,
+      "questionQualityScore": 70,
+      "journeyQualityScore": 80,
+      "verdict": "needs_improvement"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=75 CODE=73",
+      "questionQualityScore: LLM=75 CODE=70",
+      "verdict: LLM=good CODE=needs_improvement"
+    ]
+  },
+  {
+    "sessionTopic": "baking bread",
+    "cardIndex": 0,
+    "topicString": "baking bread — baking bread",
+    "currentFocus": null,
+    "priorQuestions": [],
+    "priorCards": [],
+    "priorTopics": [],
+    "card": {
+      "id": "baking-bread-ingredients",
+      "question": "Can you match these essential ingredients to their roles in bread baking?",
+      "mechanic": "matching",
+      "topic": "baking",
+      "thumbId": "baking-bread-default",
+      "knowledgeReveal": "Each ingredient plays a crucial role in the bread-making process: flour provides structure and base, yeast acts as the leavening agent creating rise, water activates the gluten, and salt enhances flavor while controlling fermentation. Understanding these roles is key to mastering bread baking.",
+      "conversationTakeaway": "Flour, yeast, water, and salt are the fundamental building blocks of bread — knowing what each does helps you troubleshoot and improve your baking.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Flour",
+          "right": "Provides structure and base"
+        },
+        {
+          "id": "p2",
+          "left": "Yeast",
+          "right": "Acts as the leavening agent"
+        },
+        {
+          "id": "p3",
+          "left": "Water",
+          "right": "Activates gluten"
+        },
+        {
+          "id": "p4",
+          "left": "Salt",
+          "right": "Enhances flavor and controls fermentation"
+        }
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What types of flour are best for different bread recipes?",
+        "topic": "types of flour for baking"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do fermentation and kneading affect the texture of bread?",
+        "topic": "fermentation kneading techniques"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What happens if you forget to add salt to your bread dough?",
+        "topic": "effects of salt in bread baking"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 5,
+        "logicalValidity": 5,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common baking terms that a beginner can understand.",
+        "logicalValidity": "All pairs are unique and correctly matched: 'Flour' to 'Provides structure and base' is a clear and accurate relationship.",
+        "engagementCreativity": "The matching mechanic encourages active participation and reinforces learning through interaction.",
+        "learningValue": "The knowledge reveal provides specific roles of each ingredient, enhancing understanding beyond just naming them.",
+        "intentAlignment": "The question directly addresses the user's focus on essential ingredients and their roles in baking bread.",
+        "nextQuestionQuality": "The directions are relevant and expand on the topic, though the surprise option could be more engaging."
+      },
+      "weightedScore": 85,
+      "questionQualityScore": 84,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "Explores different types of flour, which is a natural progression from understanding basic ingredients."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "Links fermentation and kneading to texture, which is relevant to the baking process."
+        },
+        {
+          "type": "surprise",
+          "score": 3,
+          "reason": "While interesting, the consequence of forgetting salt may not be as engaging or surprising as other potential questions."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different types of flour and their uses could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and relevant question that aligns with beginner learning goals.",
+        "Effective use of a matching mechanic to reinforce learning.",
+        "Informative knowledge reveal that enhances understanding of ingredient roles."
+      ],
+      "issues": [
+        "The surprise question could be more engaging or impactful."
+      ],
+      "topImprovement": "Consider revising the surprise question to make it more engaging or relevant to the baking process.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 90,
+      "questionQualityScore": 90,
+      "journeyQualityScore": 90,
+      "verdict": "excellent"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=85 CODE=90",
+      "questionQualityScore: LLM=84 CODE=90",
+      "verdict: LLM=good CODE=excellent"
+    ]
+  },
+  {
+    "sessionTopic": "baking bread",
+    "cardIndex": 1,
+    "topicString": "baking bread — types of flour for baking",
+    "currentFocus": "baking bread — baking bread",
+    "priorQuestions": [
+      "Can you match these essential ingredients to their roles in bread baking?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these essential ingredients to their roles in bread baking?",
+        "knowledgeReveal": "Each ingredient plays a crucial role in the bread-making process: flour provides structure and base, yeast acts as the leavening agent creating rise, water activates the gluten, and salt enhances flavor while controlling fermentation. Understanding these roles is key to mastering bread baking.",
+        "conversationTakeaway": "Flour, yeast, water, and salt are the fundamental building blocks of bread — knowing what each does helps you troubleshoot and improve your baking."
+      }
+    ],
+    "priorTopics": [
+      "baking bread — baking bread"
+    ],
+    "card": {
+      "id": "baking-bread-types-of-flour",
+      "question": "Which type of flour is best suited for making a chewy, crusty bread like a baguette?",
+      "mechanic": "multiple-choice",
+      "topic": "baking bread",
+      "thumbId": "baking-bread-default",
+      "knowledgeReveal": "Bread flour is ideal for making chewy, crusty breads because it has a higher protein content, typically around 12-14%. This protein converts to gluten during kneading, providing the strength and elasticity needed for a good rise and chewy texture, which is essential for breads like baguettes.",
+      "conversationTakeaway": "For crusty breads, bread flour is the go-to choice for the perfect chewy texture and rise.",
+      "options": [
+        {
+          "id": "a",
+          "text": "All-purpose flour"
+        },
+        {
+          "id": "b",
+          "text": "Cake flour"
+        },
+        {
+          "id": "c",
+          "text": "Bread flour"
+        },
+        {
+          "id": "d",
+          "text": "Whole wheat flour"
+        }
+      ],
+      "correctIds": [
+        "c"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What role does protein play in the structure of bread?",
+        "topic": "bread flour protein role"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How does the type of flour affect the flavor and texture of different breads?",
+        "topic": "flour types bread flavors textures"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why can using too much whole wheat flour result in dense bread?",
+        "topic": "whole wheat flour density bread"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terminology, making it accessible for beginners.",
+        "logicalValidity": "The correct answer is 'Bread flour', which is accurately identified as the best choice for making a chewy, crusty bread like a baguette.",
+        "engagementCreativity": "The question engages the learner by focusing on a specific type of bread, but it could be more creative in its presentation.",
+        "learningValue": "The knowledge reveal provides a clear explanation of why bread flour is preferred, enhancing understanding of gluten's role in bread texture.",
+        "intentAlignment": "The question directly addresses the user's focus on baking bread and the types of flour involved.",
+        "nextQuestionQuality": "The directions are relevant and promote further exploration of the topic, but could be more distinct in their approach."
+      },
+      "weightedScore": 80,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "Explores the fundamental role of protein in bread structure, which is essential for understanding baking."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "Links flour type to flavor and texture, broadening the learner's understanding of baking."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "Addresses a common misconception about whole wheat flour, providing an unexpected insight into baking outcomes."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different types of flour and their textures could enhance understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and focused question relevant to beginner bakers.",
+        "Accurate and informative knowledge reveal.",
+        "Strong alignment with user intent."
+      ],
+      "issues": [
+        "Could benefit from more creative engagement strategies.",
+        "Next directions, while relevant, could be more distinct."
+      ],
+      "topImprovement": "Enhance engagement by incorporating visual elements or examples of different bread types.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 80,
+      "questionQualityScore": 76,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "questionQualityScore: LLM=80 CODE=76"
+    ]
+  },
+  {
+    "sessionTopic": "baking bread",
+    "cardIndex": 2,
+    "topicString": "baking bread — flour types bread flavors textures",
+    "currentFocus": "baking bread — types of flour for baking",
+    "priorQuestions": [
+      "Can you match these essential ingredients to their roles in bread baking?",
+      "Which type of flour is best suited for making a chewy, crusty bread like a baguette?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these essential ingredients to their roles in bread baking?",
+        "knowledgeReveal": "Each ingredient plays a crucial role in the bread-making process: flour provides structure and base, yeast acts as the leavening agent creating rise, water activates the gluten, and salt enhances flavor while controlling fermentation. Understanding these roles is key to mastering bread baking.",
+        "conversationTakeaway": "Flour, yeast, water, and salt are the fundamental building blocks of bread — knowing what each does helps you troubleshoot and improve your baking."
+      },
+      {
+        "question": "Which type of flour is best suited for making a chewy, crusty bread like a baguette?",
+        "knowledgeReveal": "Bread flour is ideal for making chewy, crusty breads because it has a higher protein content, typically around 12-14%. This protein converts to gluten during kneading, providing the strength and elasticity needed for a good rise and chewy texture, which is essential for breads like baguettes.",
+        "conversationTakeaway": "For crusty breads, bread flour is the go-to choice for the perfect chewy texture and rise."
+      }
+    ],
+    "priorTopics": [
+      "baking bread — baking bread",
+      "baking bread — types of flour for baking"
+    ],
+    "card": {
+      "id": "baking-bread-flour-types-flavors-textures",
+      "question": "How does the protein content in different types of flour affect the flavor and texture of bread?",
+      "mechanic": "multiple-choice",
+      "topic": "baking bread",
+      "thumbId": "baking-bread-default",
+      "knowledgeReveal": "Flour with higher protein content, like bread flour, creates more gluten, yielding a chewier texture and better rise in breads. Lower protein flours, such as cake flour, result in a softer, more tender crumb. This balance directly influences the flavor and texture of the finished loaf, making your choice of flour essential in bread making.",
+      "conversationTakeaway": "Choosing the right flour affects not just the rise but also the overall flavor and texture of the bread you bake.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Higher protein flour produces a chewier texture and better rise."
+        },
+        {
+          "id": "b",
+          "text": "Lower protein flour is best for crusty bread."
+        },
+        {
+          "id": "c",
+          "text": "Protein content does not affect bread flavor or texture."
+        },
+        {
+          "id": "d",
+          "text": "All flours produce identical textures in bread."
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What specific flavors can different types of flour impart to bread?",
+        "topic": "baking bread flour flavors"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do hydration levels affect the dough when using various flour types?",
+        "topic": "baking bread hydration flour types"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "How can adding alternative flours like whole wheat or rye change the baking process?",
+        "topic": "baking bread alternative flours effects"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and relates directly to the learner's current focus on flour types, making it accessible for beginners.",
+        "logicalValidity": "The correct answer is 'a', but option 'b' could be misleading as lower protein flour is not typically best for crusty bread, which is usually made with higher protein flour.",
+        "engagementCreativity": "The question engages the learner by connecting protein content to practical outcomes in baking, though it could be more creatively framed.",
+        "learningValue": "The knowledge reveal provides a clear distinction about how protein content affects texture and flavor, which is a valuable insight for the learner.",
+        "intentAlignment": "The question aligns perfectly with the learner's focus on types of flour for baking, advancing their understanding of the topic.",
+        "nextQuestionQuality": "The first two directions are relevant, but the surprise option could be more directly tied to the current focus on flour types."
+      },
+      "weightedScore": 75,
+      "questionQualityScore": 75,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages exploration of flavor nuances, which is a natural extension of the current focus."
+        },
+        {
+          "type": "connection",
+          "score": 3,
+          "reason": "This option connects hydration to flour types, but could be more specific about how it relates to the current focus."
+        },
+        {
+          "type": "surprise",
+          "score": 2,
+          "reason": "While interesting, this option introduces alternative flours, which may drift slightly from the current focus on types of flour."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different flour types and their effects on bread could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear connection between protein content and bread texture/flavor.",
+        "Directly addresses the learner's current focus on flour types."
+      ],
+      "issues": [
+        "Option 'b' could mislead learners about the use of lower protein flour for crusty bread.",
+        "The surprise direction could be more closely related to the current focus."
+      ],
+      "topImprovement": "Clarify the distractor options to avoid misleading implications about flour types.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 73,
+      "questionQualityScore": 70,
+      "journeyQualityScore": 80,
+      "verdict": "needs_improvement"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=75 CODE=73",
+      "questionQualityScore: LLM=75 CODE=70",
+      "verdict: LLM=good CODE=needs_improvement"
+    ]
+  },
+  {
+    "sessionTopic": "baking bread",
+    "cardIndex": 3,
+    "topicString": "baking bread — baking bread flour flavors",
+    "currentFocus": "baking bread — flour types bread flavors textures",
+    "priorQuestions": [
+      "Can you match these essential ingredients to their roles in bread baking?",
+      "Which type of flour is best suited for making a chewy, crusty bread like a baguette?",
+      "How does the protein content in different types of flour affect the flavor and texture of bread?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these essential ingredients to their roles in bread baking?",
+        "knowledgeReveal": "Each ingredient plays a crucial role in the bread-making process: flour provides structure and base, yeast acts as the leavening agent creating rise, water activates the gluten, and salt enhances flavor while controlling fermentation. Understanding these roles is key to mastering bread baking.",
+        "conversationTakeaway": "Flour, yeast, water, and salt are the fundamental building blocks of bread — knowing what each does helps you troubleshoot and improve your baking."
+      },
+      {
+        "question": "Which type of flour is best suited for making a chewy, crusty bread like a baguette?",
+        "knowledgeReveal": "Bread flour is ideal for making chewy, crusty breads because it has a higher protein content, typically around 12-14%. This protein converts to gluten during kneading, providing the strength and elasticity needed for a good rise and chewy texture, which is essential for breads like baguettes.",
+        "conversationTakeaway": "For crusty breads, bread flour is the go-to choice for the perfect chewy texture and rise."
+      },
+      {
+        "question": "How does the protein content in different types of flour affect the flavor and texture of bread?",
+        "knowledgeReveal": "Flour with higher protein content, like bread flour, creates more gluten, yielding a chewier texture and better rise in breads. Lower protein flours, such as cake flour, result in a softer, more tender crumb. This balance directly influences the flavor and texture of the finished loaf, making your choice of flour essential in bread making.",
+        "conversationTakeaway": "Choosing the right flour affects not just the rise but also the overall flavor and texture of the bread you bake."
+      }
+    ],
+    "priorTopics": [
+      "baking bread — baking bread",
+      "baking bread — types of flour for baking",
+      "baking bread — flour types bread flavors textures"
+    ],
+    "card": {
+      "id": "baking-bread-flour-flavors",
+      "question": "Which flour types contribute to unique flavor profiles in artisan breads?",
+      "mechanic": "multiple-choice",
+      "topic": "baking bread",
+      "thumbId": "baking-bread-default",
+      "knowledgeReveal": "Different flour types can significantly alter the flavor of bread. For instance, whole wheat flour adds a nutty taste, rye flour introduces earthy notes, and spelt flour brings a slightly sweet and tangy flavor. Understanding these nuances helps bakers choose the right flour for their desired bread profile.",
+      "conversationTakeaway": "Using whole wheat flour not only adds nutrition but also imparts a delicious nutty flavor to your bread.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whole wheat flour gives a nutty flavor."
+        },
+        {
+          "id": "b",
+          "text": "Rice flour is preferred for sourdough."
+        },
+        {
+          "id": "c",
+          "text": "All-purpose flour enhances sweetness."
+        },
+        {
+          "id": "d",
+          "text": "Bread flour is best for soft textures."
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "How does the choice of flour affect the fermentation process in sourdough?",
+        "topic": "baking bread flour fermentation"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "What role does hydration play in enhancing the flavors of different flours?",
+        "topic": "baking bread hydration flavor"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Which lesser-known flour can add an unexpected flavor twist to traditional bread recipes?",
+        "topic": "baking bread alternative flours"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and focuses on a specific aspect of baking bread, making it accessible for beginners.",
+        "logicalValidity": "The correct answer is 'a', but option 'c' could be misleading as all-purpose flour does not enhance sweetness specifically.",
+        "engagementCreativity": "The question engages learners by connecting flour types to flavor profiles, but lacks a more interactive or creative element.",
+        "learningValue": "The knowledge reveal provides specific insights into how different flours affect flavor, which is a valuable takeaway for bakers.",
+        "intentAlignment": "The question directly addresses the learner's focus on flour types and their impact on bread flavors.",
+        "nextQuestionQuality": "The DEEPER option is relevant but could be more specific; CONNECTION and SURPRISE options are somewhat generic."
+      },
+      "weightedScore": 75,
+      "questionQualityScore": 75,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 3,
+          "reason": "While relevant, the question could be more specific about how flour choice impacts fermentation."
+        },
+        {
+          "type": "connection",
+          "score": 3,
+          "reason": "The role of hydration is important, but the connection to flavor enhancement is somewhat vague."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This option invites curiosity about lesser-known flours, which can be engaging."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different flour types and their textures could enhance understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Directly addresses the learner's focus on flour types and flavors.",
+        "Provides specific insights into how different flours affect flavor."
+      ],
+      "issues": [
+        "Option 'c' could mislead learners about the role of all-purpose flour.",
+        "Next question options could be more specific and engaging."
+      ],
+      "topImprovement": "Clarify the misleading nature of option 'c' to ensure accurate learning.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 73,
+      "questionQualityScore": 70,
+      "journeyQualityScore": 80,
+      "verdict": "needs_improvement"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=75 CODE=73",
+      "questionQualityScore: LLM=75 CODE=70",
+      "verdict: LLM=good CODE=needs_improvement"
+    ]
+  },
+  {
+    "sessionTopic": "baking bread",
+    "cardIndex": 4,
+    "topicString": "baking bread — baking bread alternative flours",
+    "currentFocus": "baking bread — baking bread flour flavors",
+    "priorQuestions": [
+      "Can you match these essential ingredients to their roles in bread baking?",
+      "Which type of flour is best suited for making a chewy, crusty bread like a baguette?",
+      "How does the protein content in different types of flour affect the flavor and texture of bread?",
+      "Which flour types contribute to unique flavor profiles in artisan breads?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these essential ingredients to their roles in bread baking?",
+        "knowledgeReveal": "Each ingredient plays a crucial role in the bread-making process: flour provides structure and base, yeast acts as the leavening agent creating rise, water activates the gluten, and salt enhances flavor while controlling fermentation. Understanding these roles is key to mastering bread baking.",
+        "conversationTakeaway": "Flour, yeast, water, and salt are the fundamental building blocks of bread — knowing what each does helps you troubleshoot and improve your baking."
+      },
+      {
+        "question": "Which type of flour is best suited for making a chewy, crusty bread like a baguette?",
+        "knowledgeReveal": "Bread flour is ideal for making chewy, crusty breads because it has a higher protein content, typically around 12-14%. This protein converts to gluten during kneading, providing the strength and elasticity needed for a good rise and chewy texture, which is essential for breads like baguettes.",
+        "conversationTakeaway": "For crusty breads, bread flour is the go-to choice for the perfect chewy texture and rise."
+      },
+      {
+        "question": "How does the protein content in different types of flour affect the flavor and texture of bread?",
+        "knowledgeReveal": "Flour with higher protein content, like bread flour, creates more gluten, yielding a chewier texture and better rise in breads. Lower protein flours, such as cake flour, result in a softer, more tender crumb. This balance directly influences the flavor and texture of the finished loaf, making your choice of flour essential in bread making.",
+        "conversationTakeaway": "Choosing the right flour affects not just the rise but also the overall flavor and texture of the bread you bake."
+      },
+      {
+        "question": "Which flour types contribute to unique flavor profiles in artisan breads?",
+        "knowledgeReveal": "Different flour types can significantly alter the flavor of bread. For instance, whole wheat flour adds a nutty taste, rye flour introduces earthy notes, and spelt flour brings a slightly sweet and tangy flavor. Understanding these nuances helps bakers choose the right flour for their desired bread profile.",
+        "conversationTakeaway": "Using whole wheat flour not only adds nutrition but also imparts a delicious nutty flavor to your bread."
+      }
+    ],
+    "priorTopics": [
+      "baking bread — baking bread",
+      "baking bread — types of flour for baking",
+      "baking bread — flour types bread flavors textures",
+      "baking bread — baking bread flour flavors"
+    ],
+    "card": {
+      "id": "baking-bread-alternative-flours",
+      "question": "Which alternative flour is best for achieving a gluten-free bread that still has a decent rise?",
+      "mechanic": "multiple-choice",
+      "topic": "baking bread",
+      "thumbId": "baking-bread-default",
+      "knowledgeReveal": "Almond flour is a popular choice for gluten-free bread because it’s high in fat and moisture, which helps create a tender texture. When combined with eggs or other binding agents, it produces a rise similar to traditional bread. This makes it a favored option among gluten-free bakers looking for a flavorful alternative.",
+      "conversationTakeaway": "Using almond flour can yield a delicious gluten-free bread with a moist texture, especially when paired with eggs for structure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Almond flour"
+        },
+        {
+          "id": "b",
+          "text": "Coconut flour"
+        },
+        {
+          "id": "c",
+          "text": "Rice flour"
+        },
+        {
+          "id": "d",
+          "text": "Chickpea flour"
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What techniques can enhance the rise of gluten-free breads made with almond flour?",
+        "topic": "gluten-free bread techniques"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do the characteristics of gluten-free flours vary in bread making?",
+        "topic": "gluten-free flour characteristics"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What common mistakes do bakers make when using alternative flours for bread?",
+        "topic": "baking mistakes alternative flours"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terminology related to baking, making it accessible for beginners.",
+        "logicalValidity": "The correct answer is 'Almond flour', but the other options (Coconut flour, Rice flour, Chickpea flour) can also be used in gluten-free baking, which creates ambiguity.",
+        "engagementCreativity": "The question engages the learner by focusing on a specific aspect of gluten-free baking, which is a relevant and interesting topic.",
+        "learningValue": "The knowledge reveal provides specific insights about almond flour's properties and its role in gluten-free baking, which adds value beyond the answer key.",
+        "intentAlignment": "The question aligns well with the user's focus on baking bread and alternative flours, directly addressing the current learning intent.",
+        "nextQuestionQuality": "The connection option is somewhat generic, lacking a specific focus on practical applications of gluten-free flours."
+      },
+      "weightedScore": 76,
+      "questionQualityScore": 76,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages exploration of techniques that can improve gluten-free bread, which is relevant and specific."
+        },
+        {
+          "type": "connection",
+          "score": 3,
+          "reason": "While it connects to the topic, it lacks specificity about gluten-free flours, making it less engaging."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This direction addresses common mistakes, which can be surprising and informative for bakers."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing the texture and rise of gluten-free breads made with different flours could enhance understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question for beginners.",
+        "Engaging topic relevant to current focus.",
+        "Provides valuable insights into gluten-free baking."
+      ],
+      "issues": [
+        "Ambiguity in the answer options regarding gluten-free flour effectiveness.",
+        "Connection direction could be more specific."
+      ],
+      "topImprovement": "Clarify the answer options to ensure exclusivity in the correct choice.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 76,
+      "questionQualityScore": 74,
+      "journeyQualityScore": 80,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "questionQualityScore: LLM=76 CODE=74"
+    ]
+  },
+  {
+    "sessionTopic": "baking bread",
+    "cardIndex": 5,
+    "topicString": "baking bread — gluten-free flour characteristics",
+    "currentFocus": "baking bread — baking bread alternative flours",
+    "priorQuestions": [
+      "Can you match these essential ingredients to their roles in bread baking?",
+      "Which type of flour is best suited for making a chewy, crusty bread like a baguette?",
+      "How does the protein content in different types of flour affect the flavor and texture of bread?",
+      "Which flour types contribute to unique flavor profiles in artisan breads?",
+      "Which alternative flour is best for achieving a gluten-free bread that still has a decent rise?"
+    ],
+    "priorCards": [
+      {
+        "question": "Can you match these essential ingredients to their roles in bread baking?",
+        "knowledgeReveal": "Each ingredient plays a crucial role in the bread-making process: flour provides structure and base, yeast acts as the leavening agent creating rise, water activates the gluten, and salt enhances flavor while controlling fermentation. Understanding these roles is key to mastering bread baking.",
+        "conversationTakeaway": "Flour, yeast, water, and salt are the fundamental building blocks of bread — knowing what each does helps you troubleshoot and improve your baking."
+      },
+      {
+        "question": "Which type of flour is best suited for making a chewy, crusty bread like a baguette?",
+        "knowledgeReveal": "Bread flour is ideal for making chewy, crusty breads because it has a higher protein content, typically around 12-14%. This protein converts to gluten during kneading, providing the strength and elasticity needed for a good rise and chewy texture, which is essential for breads like baguettes.",
+        "conversationTakeaway": "For crusty breads, bread flour is the go-to choice for the perfect chewy texture and rise."
+      },
+      {
+        "question": "How does the protein content in different types of flour affect the flavor and texture of bread?",
+        "knowledgeReveal": "Flour with higher protein content, like bread flour, creates more gluten, yielding a chewier texture and better rise in breads. Lower protein flours, such as cake flour, result in a softer, more tender crumb. This balance directly influences the flavor and texture of the finished loaf, making your choice of flour essential in bread making.",
+        "conversationTakeaway": "Choosing the right flour affects not just the rise but also the overall flavor and texture of the bread you bake."
+      },
+      {
+        "question": "Which flour types contribute to unique flavor profiles in artisan breads?",
+        "knowledgeReveal": "Different flour types can significantly alter the flavor of bread. For instance, whole wheat flour adds a nutty taste, rye flour introduces earthy notes, and spelt flour brings a slightly sweet and tangy flavor. Understanding these nuances helps bakers choose the right flour for their desired bread profile.",
+        "conversationTakeaway": "Using whole wheat flour not only adds nutrition but also imparts a delicious nutty flavor to your bread."
+      },
+      {
+        "question": "Which alternative flour is best for achieving a gluten-free bread that still has a decent rise?",
+        "knowledgeReveal": "Almond flour is a popular choice for gluten-free bread because it’s high in fat and moisture, which helps create a tender texture. When combined with eggs or other binding agents, it produces a rise similar to traditional bread. This makes it a favored option among gluten-free bakers looking for a flavorful alternative.",
+        "conversationTakeaway": "Using almond flour can yield a delicious gluten-free bread with a moist texture, especially when paired with eggs for structure."
+      }
+    ],
+    "priorTopics": [
+      "baking bread — baking bread",
+      "baking bread — types of flour for baking",
+      "baking bread — flour types bread flavors textures",
+      "baking bread — baking bread flour flavors",
+      "baking bread — baking bread alternative flours"
+    ],
+    "card": {
+      "id": "baking-bread-gluten-free-flour-characteristics",
+      "question": "Which gluten-free flour would you choose to achieve the best texture and rise in a loaf of bread?",
+      "mechanic": "multiple-choice",
+      "topic": "baking bread",
+      "thumbId": "baking-bread-default",
+      "knowledgeReveal": "Almond flour is high in fat, giving bread a moist texture, while coconut flour absorbs a lot of moisture, requiring adjustments in liquid. Rice flour is versatile but can lead to a gritty texture if used alone. Blends often combine these flours to balance texture and rise, making them a popular choice for gluten-free bread.",
+      "conversationTakeaway": "Using a blend of gluten-free flours can help achieve a better texture and rise in bread compared to using a single type.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Almond flour"
+        },
+        {
+          "id": "b",
+          "text": "Coconut flour"
+        },
+        {
+          "id": "c",
+          "text": "Rice flour"
+        },
+        {
+          "id": "d",
+          "text": "A blend of multiple gluten-free flours"
+        }
+      ],
+      "correctIds": [
+        "d"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What are the best practices for mixing gluten-free flours when baking?",
+        "topic": "gluten-free flour mixing techniques"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do different gluten-free flours compare in terms of flavor and nutritional value?",
+        "topic": "gluten-free flour flavors nutrition"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unexpected ingredient can help improve the rise of gluten-free bread?",
+        "topic": "gluten-free bread rise secrets"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 3
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terms related to baking, making it accessible for beginners.",
+        "logicalValidity": "The correct answer is 'd', but the other options could also be considered valid in certain contexts, leading to ambiguity.",
+        "engagementCreativity": "The question engages the learner by prompting them to think about the practical application of different flours in baking.",
+        "learningValue": "The knowledge reveal provides specific insights about the characteristics of various gluten-free flours, enhancing understanding.",
+        "intentAlignment": "The question directly addresses the learner's focus on gluten-free flours for baking bread, aligning well with their intent.",
+        "nextQuestionQuality": "The first two directions are relevant, but the surprise option lacks a clear connection to the previous content."
+      },
+      "weightedScore": 75,
+      "questionQualityScore": 75,
+      "journeyQualityScore": 80,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages exploration of practical techniques in mixing flours, which is relevant and useful."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This option connects flavor and nutritional aspects of gluten-free flours, broadening the learner's understanding."
+        },
+        {
+          "type": "surprise",
+          "score": 2,
+          "reason": "The unexpected ingredient direction is vague and does not clearly relate to the previous content on gluten-free flours."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "A visual guide comparing the textures and uses of different gluten-free flours could enhance understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Directly addresses the learner's current focus on gluten-free flours.",
+        "Provides specific insights into the characteristics of various flours.",
+        "Encourages practical application in baking."
+      ],
+      "issues": [
+        "Ambiguity in the multiple-choice options could confuse learners.",
+        "The surprise direction lacks a clear connection to previous content."
+      ],
+      "topImprovement": "Clarify the multiple-choice options to ensure only one clear correct answer.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 73,
+      "questionQualityScore": 70,
+      "journeyQualityScore": 80,
+      "verdict": "needs_improvement"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=75 CODE=73",
+      "questionQualityScore: LLM=75 CODE=70",
+      "verdict: LLM=good CODE=needs_improvement"
+    ]
+  }
+]

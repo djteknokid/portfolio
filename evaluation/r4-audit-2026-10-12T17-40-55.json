@@ -1,0 +1,2348 @@
+[
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 0,
+    "topicString": "fishing — Techniques",
+    "currentFocus": null,
+    "priorQuestions": [],
+    "priorTopics": [],
+    "card": {
+      "id": "fishing-techniques-beginners",
+      "question": "Can you match these common fishing techniques with their descriptions?",
+      "mechanic": "matching",
+      "topic": "fishing techniques",
+      "thumbId": "fishing-techniques-default",
+      "knowledgeReveal": "Each fishing technique is suited to specific environments and fish behavior. For instance, casting requires skill to accurately place bait, while trolling allows for covering large areas to find fish. Understanding these techniques helps beginners choose the right approach for their first outing.",
+      "conversationTakeaway": "Fishing techniques like casting and trolling are designed to adapt to different environments and fish types, making them essential skills for beginners.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Casting",
+          "right": "Hurling bait or lure with a rod to a specific spot."
+        },
+        {
+          "id": "p2",
+          "left": "Trolling",
+          "right": "Pulling baited lines behind a moving boat."
+        },
+        {
+          "id": "p3",
+          "left": "Fly Fishing",
+          "right": "Using lightweight lures that mimic insects, cast in a specific way."
+        },
+        {
+          "id": "p4",
+          "left": "Bottom Fishing",
+          "right": "Dropping bait to the bottom and waiting for fish to bite."
+        }
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What gear do you need for each fishing technique?",
+        "topic": "fishing gear techniques"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do different water types affect your choice of fishing technique?",
+        "topic": "water types fishing techniques"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unusual techniques do expert anglers use that beginners might not know?",
+        "topic": "advanced fishing techniques"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 5,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question uses straightforward language and familiar terms, making it accessible for beginners.",
+        "logicalValidity": "All pairs are unique and correctly matched, e.g., 'Casting' matches with 'Hurling bait or lure with a rod to a specific spot.'",
+        "engagementCreativity": "The matching mechanic encourages active participation and reinforces learning through interaction.",
+        "learningValue": "The reveal provides specific insights about how techniques suit different environments, enhancing understanding for beginners.",
+        "intentAlignment": "The question directly addresses the user's focus on how beginners catch fish and what they need to get started.",
+        "nextQuestionQuality": "Each next direction offers a distinct and relevant follow-up, such as exploring gear or the impact of water types."
+      },
+      "weightedScore": 85,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "Exploring gear for each technique builds on the foundational knowledge of techniques."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "Understanding how water types affect techniques connects practical knowledge to real-world scenarios."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "Unusual techniques can intrigue learners and expand their understanding of fishing beyond basics."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing each technique in action could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible language for beginners.",
+        "Well-structured matching pairs with unique and relevant descriptions.",
+        "Engaging mechanic that promotes active learning."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding visual aids to enhance understanding of each fishing technique.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 87,
+      "questionQualityScore": 86,
+      "journeyQualityScore": 90,
+      "verdict": "excellent"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=85 CODE=87",
+      "questionQualityScore: LLM=80 CODE=86",
+      "verdict: LLM=good CODE=excellent"
+    ]
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 1,
+    "topicString": "fishing — fishing gear techniques",
+    "currentFocus": "fishing — Techniques",
+    "priorQuestions": [
+      "Can you match these common fishing techniques with their descriptions?"
+    ],
+    "priorTopics": [
+      "fishing — Techniques"
+    ],
+    "card": {
+      "id": "fishing-basic-gear",
+      "question": "Which type of fishing reel would be most suitable for a beginner angler targeting freshwater fish?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing",
+      "thumbId": "fishing-default",
+      "knowledgeReveal": "For beginners, a spinning reel is often recommended because it's easy to learn and forgiving when casting. Unlike baitcasting reels, which require more skill to avoid line tangles, spinning reels can handle a variety of line weights and are versatile for different fishing techniques.",
+      "conversationTakeaway": "Using a spinning reel can simplify your first fishing experience, making it easier to catch fish without a steep learning curve.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Baitcasting reel"
+        },
+        {
+          "id": "b",
+          "text": "Spinning reel"
+        },
+        {
+          "id": "c",
+          "text": "Fly reel"
+        },
+        {
+          "id": "d",
+          "text": "Trolling reel"
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What are the main differences between baitcasting and spinning reels?",
+        "topic": "fishing reel types"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do different fishing lines affect your choice of reel?",
+        "topic": "fishing line types"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why do some anglers prefer using a fly reel even for freshwater fishing?",
+        "topic": "fly fishing basics"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terminology, making it accessible for beginners.",
+        "logicalValidity": "The correct answer is clearly identified as 'Spinning reel', which is appropriate for beginners targeting freshwater fish.",
+        "engagementCreativity": "While the question is relevant, it lacks a more engaging or interactive element that could enhance the experience.",
+        "learningValue": "The knowledge reveal provides specific insights about why spinning reels are recommended for beginners, which is actionable information.",
+        "intentAlignment": "The question directly addresses the user's current focus on fishing techniques and aligns with their learning intent.",
+        "nextQuestionQuality": "The next directions offer a good mix of deeper understanding, connections to other concepts, and surprising insights."
+      },
+      "weightedScore": 80,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question encourages a deeper understanding of reel types, which is relevant to the user's learning path."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This option connects the choice of reel to fishing lines, broadening the learner's understanding of fishing gear."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question introduces an unexpected perspective on fly reels, which could intrigue learners and expand their knowledge."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different types of reels could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question for beginners.",
+        "Directly relevant to the user's current focus.",
+        "Provides actionable insights in the knowledge reveal."
+      ],
+      "issues": [
+        "Lacks engaging elements that could enhance the learning experience."
+      ],
+      "topImprovement": "Incorporate visual aids to illustrate different types of fishing reels.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 80,
+      "questionQualityScore": 76,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "questionQualityScore: LLM=80 CODE=76"
+    ]
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 2,
+    "topicString": "fishing — fishing line types",
+    "currentFocus": "fishing — fishing gear techniques",
+    "priorQuestions": [
+      "Can you match these common fishing techniques with their descriptions?",
+      "Which type of fishing reel would be most suitable for a beginner angler targeting freshwater fish?"
+    ],
+    "priorTopics": [
+      "fishing — Techniques",
+      "fishing — fishing gear techniques"
+    ],
+    "card": {
+      "id": "fishing-line-types",
+      "question": "What is the primary advantage of using monofilament fishing line compared to braided line?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing",
+      "thumbId": "fishing-default",
+      "knowledgeReveal": "Monofilament lines are stretchy, which helps absorb the shock when a fish strikes, making it forgiving for beginners. In contrast, braided lines have little stretch, providing better sensitivity and strength but requiring more skill to manage effectively. Understanding these differences can help you choose the right line for various fishing scenarios.",
+      "conversationTakeaway": "Monofilament line is great for beginners because its stretch helps prevent breakage during a fish's hard fight.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Monofilament is less visible in water, making it better for stealth."
+        },
+        {
+          "id": "b",
+          "text": "Monofilament has higher strength but is less durable than braided line."
+        },
+        {
+          "id": "c",
+          "text": "Monofilament provides shock absorption, reducing the chances of line breakage."
+        },
+        {
+          "id": "d",
+          "text": "Monofilament is easier to cast, allowing longer distances with less effort."
+        }
+      ],
+      "correctIds": [
+        "c"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What factors should you consider when choosing fishing line for specific species?",
+        "topic": "fishing line choice species"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do line diameter and test strength impact your fishing technique?",
+        "topic": "fishing line diameter test strength"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unusual materials are being used in modern fishing lines, and why?",
+        "topic": "fishing line materials innovation"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and focuses on a key aspect of fishing gear, making it accessible for beginners.",
+        "logicalValidity": "The correct answer (c) is defensible, but options a and b could mislead as they contain partial truths about monofilament lines.",
+        "engagementCreativity": "The question engages learners by prompting them to think about practical advantages, but it lacks a creative twist.",
+        "learningValue": "The knowledge reveal provides specific insights about monofilament lines that are useful for beginners.",
+        "intentAlignment": "The question directly addresses the user's current focus on fishing gear techniques.",
+        "nextQuestionQuality": "The next directions offer a good mix of deeper exploration, connections to techniques, and surprising information."
+      },
+      "weightedScore": 78,
+      "questionQualityScore": 76,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question encourages learners to think critically about their choices in fishing line, which is essential for effective fishing."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This option connects line characteristics to practical fishing techniques, enhancing understanding."
+        },
+        {
+          "type": "surprise",
+          "score": 5,
+          "reason": "This question introduces unexpected materials, sparking curiosity and interest in modern fishing technology."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different types of fishing lines and their applications could enhance understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear focus on a practical aspect of fishing gear.",
+        "Provides useful insights for beginners.",
+        "Strong alignment with user intent."
+      ],
+      "issues": [
+        "Some answer options could mislead due to partial truths.",
+        "Lacks a creative element to enhance engagement."
+      ],
+      "topImprovement": "Clarify answer options to avoid misleading implications about monofilament lines.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 76,
+      "questionQualityScore": 70,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=78 CODE=76",
+      "questionQualityScore: LLM=76 CODE=70"
+    ]
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 3,
+    "topicString": "fishing — fishing line choice species",
+    "currentFocus": "fishing — fishing line types",
+    "priorQuestions": [
+      "Can you match these common fishing techniques with their descriptions?",
+      "Which type of fishing reel would be most suitable for a beginner angler targeting freshwater fish?",
+      "What is the primary advantage of using monofilament fishing line compared to braided line?"
+    ],
+    "priorTopics": [
+      "fishing — Techniques",
+      "fishing — fishing gear techniques",
+      "fishing — fishing line types"
+    ],
+    "card": {
+      "id": "interest-fishing-line-species",
+      "question": "Which type of fishing line would you choose for targeting larger species such as bass or pike?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing",
+      "thumbId": "fishing-default",
+      "knowledgeReveal": "When targeting larger species like bass or pike, braided fishing line is often favored due to its strength and sensitivity, allowing anglers to feel even the slightest bites. Its low diameter-to-strength ratio also enables better casting distance and control over heavy lures in dense cover where these fish often reside.",
+      "conversationTakeaway": "For big fish like pike, braided line's strength and sensitivity give you a better chance of landing them without losing your catch.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Monofilament line"
+        },
+        {
+          "id": "b",
+          "text": "Fluorocarbon line"
+        },
+        {
+          "id": "c",
+          "text": "Braided line"
+        },
+        {
+          "id": "d",
+          "text": "Leader line"
+        }
+      ],
+      "correctIds": [
+        "c"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What factors should you consider when selecting the line strength for different species?",
+        "topic": "fishing line strength species"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do different fishing techniques influence your choice of fishing line?",
+        "topic": "fishing techniques fishing line selection"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What common mistakes do beginners make when choosing their fishing line?",
+        "topic": "beginner fishing line mistakes"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terminology, making it accessible for beginners.",
+        "logicalValidity": "The correct answer, 'Braided line', is defensibly correct for targeting larger species, and the distractors are plausible.",
+        "engagementCreativity": "While the question is relevant, it lacks a creative or engaging element that would enhance the experience.",
+        "learningValue": "The knowledge reveal provides specific insights about braided line's advantages, which is valuable for beginners.",
+        "intentAlignment": "The question directly addresses the user's current focus on fishing line types and aligns with their learning intent.",
+        "nextQuestionQuality": "Each next question direction offers a distinct and relevant exploration of fishing line choices."
+      },
+      "weightedScore": 80,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question encourages further exploration of line strength, which is crucial for targeting different species."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects fishing techniques to line choice, enhancing understanding of practical applications."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question addresses common beginner mistakes, which can be enlightening and helpful for new anglers."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different types of fishing lines and their applications could enhance understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question for beginners.",
+        "Defensible correct answer with plausible distractors.",
+        "Relevant knowledge reveal that adds value."
+      ],
+      "issues": [
+        "Lacks engaging or creative elements to enhance the experience."
+      ],
+      "topImprovement": "Incorporate visual aids to illustrate different fishing lines and their uses.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 80,
+      "questionQualityScore": 76,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "questionQualityScore: LLM=80 CODE=76"
+    ]
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 4,
+    "topicString": "fishing — beginner fishing line mistakes",
+    "currentFocus": "fishing — fishing line choice species",
+    "priorQuestions": [
+      "Can you match these common fishing techniques with their descriptions?",
+      "Which type of fishing reel would be most suitable for a beginner angler targeting freshwater fish?",
+      "What is the primary advantage of using monofilament fishing line compared to braided line?",
+      "Which type of fishing line would you choose for targeting larger species such as bass or pike?"
+    ],
+    "priorTopics": [
+      "fishing — Techniques",
+      "fishing — fishing gear techniques",
+      "fishing — fishing line types",
+      "fishing — fishing line choice species"
+    ],
+    "card": {
+      "id": "fishing-beginner-line-mistakes",
+      "question": "What is a common mistake beginners make when choosing fishing line for their first outing?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing",
+      "thumbId": "fishing-default",
+      "knowledgeReveal": "Many beginners overlook the importance of line strength and fishing conditions. For instance, using a line that's too light can lead to breakage when reeling in a fish, while a line that's too heavy may prevent bites. Understanding the right balance for your target species and environment is crucial for a successful fishing experience.",
+      "conversationTakeaway": "Choosing the right fishing line strength is key — too light, and the line may snap; too heavy, and it could scare off fish.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Choosing a line that is too heavy for the target species."
+        },
+        {
+          "id": "b",
+          "text": "Using the same line for all fishing conditions."
+        },
+        {
+          "id": "c",
+          "text": "Not considering the water clarity when picking line color."
+        },
+        {
+          "id": "d",
+          "text": "All of the above."
+        }
+      ],
+      "correctIds": [
+        "d"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What factors should you consider when selecting the right line weight for different fish species?",
+        "topic": "fishing line weight factors"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How does the type of fishing environment (freshwater vs. saltwater) influence line selection?",
+        "topic": "fishing line saltwater vs freshwater"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unexpected role does fishing line color play in catching fish?",
+        "topic": "fishing line color impact"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 3,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terminology, making it accessible for beginners.",
+        "logicalValidity": "The correct answer 'd' encompasses all the mistakes listed, which are valid considerations for beginners.",
+        "engagementCreativity": "While the question is relevant, it lacks a more engaging or interactive element that could enhance the experience.",
+        "learningValue": "The reveal provides specific insights about line strength and conditions, which are crucial for beginners.",
+        "intentAlignment": "The question directly addresses common mistakes in fishing line choice, aligning well with the user's current focus.",
+        "nextQuestionQuality": "Each next direction builds on the topic of fishing line selection, offering deeper insights and connections."
+      },
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question encourages exploration of specific factors affecting line weight, which is relevant and informative."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects line selection to different fishing environments, enhancing understanding of practical applications."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question introduces an unexpected aspect of fishing line color, which could intrigue learners and prompt further exploration."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different fishing lines and their applications could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and relevant question for beginners.",
+        "Correct answer encompasses multiple common mistakes.",
+        "Insightful reveal that adds value to the learning experience."
+      ],
+      "issues": [
+        "Lacks interactive or engaging elements that could enhance playability.",
+        "Could benefit from more varied distractors in the multiple-choice options."
+      ],
+      "topImprovement": "Incorporate more engaging elements or interactive features to enhance the learning experience.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 80,
+      "questionQualityScore": 76,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=83 CODE=80",
+      "questionQualityScore: LLM=80 CODE=76"
+    ]
+  },
+  {
+    "sessionTopic": "fishing",
+    "cardIndex": 5,
+    "topicString": "fishing — fishing line saltwater vs freshwater",
+    "currentFocus": "fishing — beginner fishing line mistakes",
+    "priorQuestions": [
+      "Can you match these common fishing techniques with their descriptions?",
+      "Which type of fishing reel would be most suitable for a beginner angler targeting freshwater fish?",
+      "What is the primary advantage of using monofilament fishing line compared to braided line?",
+      "Which type of fishing line would you choose for targeting larger species such as bass or pike?",
+      "What is a common mistake beginners make when choosing fishing line for their first outing?"
+    ],
+    "priorTopics": [
+      "fishing — Techniques",
+      "fishing — fishing gear techniques",
+      "fishing — fishing line types",
+      "fishing — fishing line choice species",
+      "fishing — beginner fishing line mistakes"
+    ],
+    "card": {
+      "id": "fishing-saltwater-vs-freshwater-line",
+      "question": "What is the key difference between saltwater and freshwater fishing lines that affects their performance?",
+      "mechanic": "multiple-choice",
+      "topic": "fishing",
+      "thumbId": "fishing-default",
+      "knowledgeReveal": "Saltwater fishing lines are typically made to withstand harsher conditions, including corrosion and abrasion from saltwater and rough environments. They often feature stronger materials and coatings to resist wear, making them critical for targeting species like tuna or marlin that inhabit these waters.",
+      "conversationTakeaway": "Using saltwater line is essential for targeting ocean species since it resists corrosion, while freshwater line is designed for different conditions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Saltwater lines are usually lighter than freshwater lines."
+        },
+        {
+          "id": "b",
+          "text": "Freshwater lines are made from more durable materials than saltwater lines."
+        },
+        {
+          "id": "c",
+          "text": "Saltwater lines are designed to resist corrosion and abrasion from harsh environments."
+        },
+        {
+          "id": "d",
+          "text": "Freshwater lines can handle larger fish than saltwater lines."
+        }
+      ],
+      "correctIds": [
+        "c"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What advanced features should you look for in saltwater fishing lines?",
+        "topic": "saltwater fishing line features"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do environmental factors influence the choice of fishing line materials?",
+        "topic": "fishing line materials environmental factors"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why do anglers often prefer braided line when fishing in saltwater?",
+        "topic": "braided line saltwater benefits"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 3,
+        "learningValue": 3,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terminology related to fishing lines, making it accessible for beginners.",
+        "logicalValidity": "The correct answer (c) is defensible, but options a, b, and d contain misleading information that could confuse learners about the characteristics of fishing lines.",
+        "engagementCreativity": "The question engages learners by prompting them to think about the practical implications of line choice, but it lacks a creative or surprising element.",
+        "learningValue": "The reveal provides useful information about the durability and design of saltwater lines, but it does not introduce a new concept beyond the answer key.",
+        "intentAlignment": "The question directly addresses the user's current focus on fishing line mistakes and aligns with the learning intent of understanding fishing basics.",
+        "nextQuestionQuality": 4
+      },
+      "weightedScore": 75,
+      "questionQualityScore": 72,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question builds on the current focus by exploring advanced features, which is relevant for learners looking to deepen their understanding."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects the choice of fishing line materials to environmental factors, broadening the learner's perspective on fishing line selection."
+        },
+        {
+          "type": "surprise",
+          "score": 3,
+          "reason": "While this question introduces a common preference among anglers, it may not be surprising enough to engage learners deeply."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different types of fishing lines and their applications could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Directly addresses the user's current focus on fishing line mistakes.",
+        "Clear and accessible language for beginners."
+      ],
+      "issues": [
+        "Some distractors contain misleading information that could confuse learners.",
+        "The learning reveal does not provide a new insight beyond the answer key."
+      ],
+      "topImprovement": "Clarify distractors to ensure they do not mislead learners about fishing line characteristics.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 72,
+      "questionQualityScore": 64,
+      "journeyQualityScore": 90,
+      "verdict": "needs_improvement"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=75 CODE=72",
+      "questionQualityScore: LLM=72 CODE=64",
+      "verdict: LLM=good CODE=needs_improvement"
+    ]
+  },
+  {
+    "sessionTopic": "architecture",
+    "cardIndex": 0,
+    "topicString": "architecture — architecture",
+    "currentFocus": null,
+    "priorQuestions": [],
+    "priorTopics": [],
+    "card": {
+      "id": "architecture-main-styles",
+      "question": "Can you match these iconic architectural styles to their defining features?",
+      "mechanic": "image-matching",
+      "topic": "architecture",
+      "thumbId": "architecture-default",
+      "knowledgeReveal": "Each architectural style reflects the culture, technology, and values of its time. For example, Gothic architecture features pointed arches and vertical lines that emphasize height and light, symbolic of aspiration towards the divine, whereas the Bauhaus movement emphasized simplicity and functionality in response to industrialization.",
+      "conversationTakeaway": "Architectural styles not only showcase aesthetics but also tell stories about the society and technology of their eras.",
+      "pairs": [
+        {
+          "id": "p1",
+          "searchTerm": "Gothic architecture",
+          "right": "Pointed arches and flying buttresses"
+        },
+        {
+          "id": "p2",
+          "searchTerm": "Baroque architecture",
+          "right": "Ornate details and dramatic contrasts"
+        },
+        {
+          "id": "p3",
+          "searchTerm": "Modernist architecture",
+          "right": "Simplicity and functional design"
+        },
+        {
+          "id": "p4",
+          "searchTerm": "Art Deco architecture",
+          "right": "Geometric shapes and vibrant colors"
+        }
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "How did the Industrial Revolution influence Modernist architecture?",
+        "topic": "industrial revolution modernist architecture"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "What cultural values are reflected in Baroque architecture?",
+        "topic": "baroque architecture cultural significance"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why did Gothic architecture decline after the Renaissance?",
+        "topic": "gothic architecture renaissance decline"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 5,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common architectural terms that are likely familiar to beginners.",
+        "logicalValidity": "All pairs are distinct and correctly matched; for example, 'Gothic architecture' is accurately matched with 'Pointed arches and flying buttresses'.",
+        "engagementCreativity": "The image-matching mechanic is interactive and encourages exploration of architectural styles, making it engaging.",
+        "learningValue": "The knowledge reveal provides specific insights into how architectural styles reflect cultural values, which is a key learning point.",
+        "intentAlignment": "The question directly addresses the user's current focus on architectural styles and their cultural significance.",
+        "nextQuestionQuality": "Each next question direction offers a meaningful exploration of related topics, enhancing the learning experience."
+      },
+      "weightedScore": 85,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question encourages a deeper understanding of the relationship between architecture and historical events."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects architectural styles to cultural values, which is relevant to the user's learning intent."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question introduces an unexpected aspect of architectural history, prompting curiosity."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Incorporating images of the architectural styles could enhance engagement and understanding."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and engaging question format.",
+        "Well-defined architectural pairs that are distinct and relevant.",
+        "Knowledge reveal provides valuable insights into cultural significance."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding visual elements to enhance the image-matching experience.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 87,
+      "questionQualityScore": 86,
+      "journeyQualityScore": 90,
+      "verdict": "excellent"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=85 CODE=87",
+      "questionQualityScore: LLM=80 CODE=86",
+      "verdict: LLM=good CODE=excellent"
+    ]
+  },
+  {
+    "sessionTopic": "architecture",
+    "cardIndex": 1,
+    "topicString": "architecture — industrial revolution modernist architecture",
+    "currentFocus": "architecture — architecture",
+    "priorQuestions": [
+      "Can you match these iconic architectural styles to their defining features?"
+    ],
+    "priorTopics": [
+      "architecture — architecture"
+    ],
+    "card": {
+      "id": "architecture-industrial-revolution-modernism",
+      "question": "What architectural innovation did the Industrial Revolution introduce that significantly altered building design?",
+      "mechanic": "multiple-choice",
+      "topic": "architecture",
+      "thumbId": "architecture-default",
+      "knowledgeReveal": "The Industrial Revolution introduced iron and steel as primary building materials, allowing for taller and more flexible structures. The use of these materials enabled architects to design skyscrapers and expansive bridges, fundamentally changing urban landscapes and paving the way for modernist architecture.",
+      "conversationTakeaway": "The shift to iron and steel in construction led to the birth of the skyscraper and modern urban architecture we see today.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The use of reinforced concrete"
+        },
+        {
+          "id": "b",
+          "text": "The introduction of iron and steel"
+        },
+        {
+          "id": "c",
+          "text": "The development of glass facades"
+        },
+        {
+          "id": "d",
+          "text": "The revival of classical styles"
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "How did modernist architects like Le Corbusier and Frank Lloyd Wright challenge traditional design?",
+        "topic": "modernist architecture principles"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "What role did the Bauhaus movement play in shaping modernist architecture?",
+        "topic": "bauhaus movement architecture"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "In what unexpected ways did the Industrial Revolution influence residential architecture?",
+        "topic": "industrial revolution residential design"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terminology, making it accessible to beginners in architecture.",
+        "logicalValidity": "The correct answer, 'The introduction of iron and steel,' is distinct and not easily confused with other options, which are plausible but incorrect.",
+        "engagementCreativity": "The question invites exploration of a significant architectural shift, engaging the learner's curiosity about the Industrial Revolution's impact.",
+        "learningValue": "The reveal provides specific insights about how iron and steel changed building design, which is a key learning point.",
+        "intentAlignment": "The question directly addresses the user's focus on architecture and the significance of innovations during the Industrial Revolution.",
+        "nextQuestionQuality": "Each next question direction offers a distinct and relevant exploration of modernist architecture, maintaining engagement."
+      },
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question encourages exploration of specific architects and their philosophies, deepening understanding of modernist architecture."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects the Bauhaus movement to modernist architecture, providing context and historical significance."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question prompts learners to think about unexpected influences, which can lead to new insights about residential architecture."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Incorporating images of iconic buildings from the Industrial Revolution and modernist architecture could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question for beginners.",
+        "Distinct and plausible answer options.",
+        "Engaging reveal that provides valuable insights."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding visual elements to enhance engagement and understanding of architectural innovations.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": []
+  },
+  {
+    "sessionTopic": "architecture",
+    "cardIndex": 2,
+    "topicString": "architecture — bauhaus movement architecture",
+    "currentFocus": "architecture — industrial revolution modernist architecture",
+    "priorQuestions": [
+      "Can you match these iconic architectural styles to their defining features?",
+      "What architectural innovation did the Industrial Revolution introduce that significantly altered building design?"
+    ],
+    "priorTopics": [
+      "architecture — architecture",
+      "architecture — industrial revolution modernist architecture"
+    ],
+    "card": {
+      "id": "architecture-bauhaus-principles",
+      "question": "What was the primary principle of the Bauhaus movement in architecture that differentiated it from previous styles?",
+      "mechanic": "multiple-choice",
+      "topic": "architecture",
+      "thumbId": "architecture-default",
+      "knowledgeReveal": "The Bauhaus movement emphasized the unity of form and function, advocating that the design of buildings should serve their purpose effectively while remaining aesthetically pleasing. This principle shifted the focus from elaborate ornamentation to simplicity and practicality, shaping modern architecture significantly.",
+      "conversationTakeaway": "Bauhaus revolutionized architecture by insisting that buildings should be both useful and beautiful, moving away from unnecessary decoration.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Emphasis on elaborate decorations and historical styles"
+        },
+        {
+          "id": "b",
+          "text": "Focus on the unity of form and function"
+        },
+        {
+          "id": "c",
+          "text": "Integration of nature into urban environments"
+        },
+        {
+          "id": "d",
+          "text": "Strict adherence to classical symmetry and proportions"
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "How did Bauhaus principles influence modern furniture design?",
+        "topic": "bauhaus influence furniture design"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "What role did the Bauhaus movement play in the transition to modernism in architecture?",
+        "topic": "bauhaus modernism architecture"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why did the Bauhaus movement face political challenges and eventually close?",
+        "topic": "bauhaus political challenges closure"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses accessible language, making it easy for learners to engage with the topic.",
+        "logicalValidity": "The correct answer 'Focus on the unity of form and function' is distinct and defensible, while the distractors are plausible but incorrect.",
+        "engagementCreativity": "The question invites exploration of a significant architectural movement, which is engaging for learners interested in architecture.",
+        "learningValue": "The reveal provides a clear understanding of the Bauhaus principle, emphasizing its impact on modern architecture.",
+        "intentAlignment": "The question directly addresses the learner's current focus on modernist architecture and builds on their understanding of architectural principles.",
+        "nextQuestionQuality": "Each next direction offers a meaningful exploration of the Bauhaus movement, encouraging deeper understanding and connections."
+      },
+      "weightedScore": 84,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question builds on the principles of Bauhaus and connects them to furniture design, which is relevant and insightful."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question effectively links the Bauhaus movement to the broader context of modernism in architecture, enhancing understanding."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question introduces an unexpected aspect of the Bauhaus movement, prompting learners to consider its historical challenges."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual examples of Bauhaus architecture and furniture could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question format.",
+        "Defensible correct answer with plausible distractors.",
+        "Engaging content that aligns well with the learner's focus."
+      ],
+      "issues": [],
+      "topImprovement": "Incorporate visual elements to enhance engagement and understanding of Bauhaus architecture.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=84 CODE=83"
+    ]
+  },
+  {
+    "sessionTopic": "architecture",
+    "cardIndex": 3,
+    "topicString": "architecture — bauhaus influence furniture design",
+    "currentFocus": "architecture — bauhaus movement architecture",
+    "priorQuestions": [
+      "Can you match these iconic architectural styles to their defining features?",
+      "What architectural innovation did the Industrial Revolution introduce that significantly altered building design?",
+      "What was the primary principle of the Bauhaus movement in architecture that differentiated it from previous styles?"
+    ],
+    "priorTopics": [
+      "architecture — architecture",
+      "architecture — industrial revolution modernist architecture",
+      "architecture — bauhaus movement architecture"
+    ],
+    "card": {
+      "id": "architecture-bauhaus-furniture-design",
+      "question": "Which of these furniture pieces is a notable example of Bauhaus design, and what key characteristics make it unique?",
+      "mechanic": "multiple-choice",
+      "topic": "architecture",
+      "thumbId": "architecture-default",
+      "knowledgeReveal": "The Bauhaus school emphasized functionality over ornamental decoration, leading to furniture that was both simple and elegant. For example, Marcel Breuer's Wassily Chair used tubular steel and canvas to create a lightweight, modern look indicative of Bauhaus principles. This approach revolutionized furniture design by prioritizing utility and mass production.",
+      "conversationTakeaway": "Bauhaus furniture, like the Wassily Chair, combined industrial materials with minimalist designs, changing how we think about function and form in our living spaces.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Barcelona Chair by Ludwig Mies van der Rohe"
+        },
+        {
+          "id": "b",
+          "text": "Wassily Chair by Marcel Breuer"
+        },
+        {
+          "id": "c",
+          "text": "Eames Lounge Chair by Charles and Ray Eames"
+        },
+        {
+          "id": "d",
+          "text": "Chesterfield Sofa"
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What innovative materials did Bauhaus designers often use in their creations?",
+        "topic": "bauhaus design materials"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How did the Bauhaus philosophy influence contemporary furniture design?",
+        "topic": "bauhaus influence modern furniture"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why were Bauhaus designers often involved in art, architecture, and furniture design simultaneously?",
+        "topic": "bauhaus interdisciplinary approach"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses familiar terms, making it accessible to learners with basic knowledge of architecture.",
+        "logicalValidity": "The correct answer, 'Wassily Chair by Marcel Breuer,' is a well-known example of Bauhaus design, and the distractors are plausible but incorrect.",
+        "engagementCreativity": "The question invites learners to think critically about design characteristics, which enhances engagement.",
+        "learningValue": "The reveal provides specific insights into Bauhaus principles, such as the emphasis on functionality and the use of industrial materials.",
+        "intentAlignment": "The question directly relates to the current focus on the Bauhaus movement in architecture and furniture design.",
+        "nextQuestionQuality": "Each next direction offers a distinct and relevant exploration of Bauhaus design, maintaining learner interest."
+      },
+      "weightedScore": 84,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question encourages exploration of materials, which is a key aspect of Bauhaus design."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects historical principles to contemporary design, enhancing relevance."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question highlights the interdisciplinary nature of Bauhaus, which may be unexpected for learners."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Images of Bauhaus furniture could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question format.",
+        "Relevant and specific learning reveal.",
+        "Strong alignment with learner's current focus."
+      ],
+      "issues": [],
+      "topImprovement": "Incorporate visual examples of Bauhaus furniture to enhance engagement.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=84 CODE=83"
+    ]
+  },
+  {
+    "sessionTopic": "architecture",
+    "cardIndex": 4,
+    "topicString": "architecture — bauhaus interdisciplinary approach",
+    "currentFocus": "architecture — bauhaus influence furniture design",
+    "priorQuestions": [
+      "Can you match these iconic architectural styles to their defining features?",
+      "What architectural innovation did the Industrial Revolution introduce that significantly altered building design?",
+      "What was the primary principle of the Bauhaus movement in architecture that differentiated it from previous styles?",
+      "Which of these furniture pieces is a notable example of Bauhaus design, and what key characteristics make it unique?"
+    ],
+    "priorTopics": [
+      "architecture — architecture",
+      "architecture — industrial revolution modernist architecture",
+      "architecture — bauhaus movement architecture",
+      "architecture — bauhaus influence furniture design"
+    ],
+    "card": {
+      "id": "architecture-bauhaus-interdisciplinary-influence",
+      "question": "How did the Bauhaus movement's interdisciplinary approach shape the collaboration between architects and other disciplines like art and design?",
+      "mechanic": "multiple-choice",
+      "topic": "architecture",
+      "thumbId": "architecture-bauhaus",
+      "knowledgeReveal": "The Bauhaus promoted a synthesis of art, design, and architecture, encouraging collaboration rather than separation. This interdisciplinary approach led to innovations like the integration of visual arts with functional design, resulting in buildings that were not only structurally sound but also aesthetically compelling. This melding of disciplines helped modernize architecture and establish a holistic view of artistic production.",
+      "conversationTakeaway": "The Bauhaus was revolutionary because it broke down the barriers between art and practical design, forever changing how we think about the relationship between architecture and other creative fields.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bauhaus architects only focused on functional design without considering aesthetics."
+        },
+        {
+          "id": "b",
+          "text": "The movement encouraged architects to collaborate with artists, designers, and craftsmen."
+        },
+        {
+          "id": "c",
+          "text": "Bauhaus primarily aimed to preserve traditional architectural methods."
+        },
+        {
+          "id": "d",
+          "text": "The Bauhaus movement discouraged the use of new materials in architecture."
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What were some specific examples of Bauhaus projects that exemplified this interdisciplinary approach?",
+        "topic": "bauhaus interdisciplinary projects"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How did the Bauhaus movement influence modern design disciplines beyond architecture?",
+        "topic": "bauhaus influence modern design"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unexpected challenges did the Bauhaus face in promoting its interdisciplinary vision?",
+        "topic": "bauhaus challenges interdisciplinary vision"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses accessible language, making it easy for learners to engage with the topic.",
+        "logicalValidity": "The correct answer 'b' is defensible as it accurately reflects the collaborative nature of the Bauhaus movement, while the other options are misleading or incorrect.",
+        "engagementCreativity": "The question invites exploration of the interdisciplinary nature of the Bauhaus, which is inherently engaging for learners interested in architecture and design.",
+        "learningValue": "The knowledge reveal provides specific insights into how the Bauhaus integrated various disciplines, enhancing the learner's understanding of its significance.",
+        "intentAlignment": "The question directly addresses the learner's current focus on the Bauhaus influence in furniture design and architecture.",
+        "nextQuestionQuality": "Each next question direction offers a distinct and relevant exploration of the Bauhaus movement, maintaining engagement and curiosity."
+      },
+      "weightedScore": 84,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question prompts learners to explore specific Bauhaus projects, deepening their understanding of its interdisciplinary approach."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects the Bauhaus movement to modern design disciplines, broadening the learner's perspective on its influence."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question introduces an unexpected angle by asking about challenges faced by the Bauhaus, which can lead to interesting discussions."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual examples of Bauhaus projects could enhance understanding and engagement with the material."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "The question is well-aligned with the learner's current focus and intent.",
+        "The knowledge reveal provides valuable insights that enhance learning.",
+        "Next question directions are diverse and maintain engagement."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding visual elements to the question to enhance engagement and understanding.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=84 CODE=83"
+    ]
+  },
+  {
+    "sessionTopic": "architecture",
+    "cardIndex": 5,
+    "topicString": "architecture — bauhaus influence modern design",
+    "currentFocus": "architecture — bauhaus interdisciplinary approach",
+    "priorQuestions": [
+      "Can you match these iconic architectural styles to their defining features?",
+      "What architectural innovation did the Industrial Revolution introduce that significantly altered building design?",
+      "What was the primary principle of the Bauhaus movement in architecture that differentiated it from previous styles?",
+      "Which of these furniture pieces is a notable example of Bauhaus design, and what key characteristics make it unique?",
+      "How did the Bauhaus movement's interdisciplinary approach shape the collaboration between architects and other disciplines like art and design?"
+    ],
+    "priorTopics": [
+      "architecture — architecture",
+      "architecture — industrial revolution modernist architecture",
+      "architecture — bauhaus movement architecture",
+      "architecture — bauhaus influence furniture design",
+      "architecture — bauhaus interdisciplinary approach"
+    ],
+    "card": {
+      "id": "architecture-bauhaus-modern-design",
+      "question": "Which Bauhaus principles most significantly influenced modern design aesthetics and functionality?",
+      "mechanic": "multiple-choice",
+      "topic": "architecture",
+      "thumbId": "architecture-default",
+      "knowledgeReveal": "The Bauhaus emphasized simplicity, functionality, and the integration of art with technology. These principles led to minimalist designs that prioritize utility and accessibility, which are foundational to modern design. This merging of form and function has shaped everything from product design to digital interfaces today.",
+      "conversationTakeaway": "Bauhaus wasn't just about buildings; it reshaped modern design by merging beauty with practicality.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A focus on ornate details and historical styles"
+        },
+        {
+          "id": "b",
+          "text": "Emphasis on functionality and minimalism"
+        },
+        {
+          "id": "c",
+          "text": "An exclusive focus on architectural design without considering other disciplines"
+        },
+        {
+          "id": "d",
+          "text": "Integration of decorative arts into traditional architecture"
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "How did Bauhaus principles influence the design of everyday objects, like kitchenware?",
+        "topic": "bauhaus influence everyday objects"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "In what ways did Bauhaus ideas pave the way for later design movements like Minimalism?",
+        "topic": "bauhaus minimalism influence"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unexpected ways did the Bauhaus movement affect digital design in the 21st century?",
+        "topic": "bauhaus digital design impact"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses accessible language, making it easy for learners to engage with the topic.",
+        "logicalValidity": "The correct answer 'b' (Emphasis on functionality and minimalism) is defensibly correct, while the other options are clearly distractors that do not align with Bauhaus principles.",
+        "engagementCreativity": "The question invites learners to think critically about the principles of Bauhaus and their impact on modern design, which is engaging.",
+        "learningValue": "The reveal provides specific insights into how Bauhaus principles shaped modern design, emphasizing the importance of simplicity and functionality.",
+        "intentAlignment": "The question directly addresses the current focus on Bauhaus and its interdisciplinary approach, aligning well with the user's learning intent.",
+        "nextQuestionQuality": 4
+      },
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question expands on the influence of Bauhaus principles into everyday objects, which is a relevant and interesting exploration."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects Bauhaus ideas to later movements like Minimalism, providing a broader context for understanding design evolution."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question introduces an unexpected angle by linking Bauhaus to digital design, which could intrigue learners and prompt further exploration."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Incorporating images of Bauhaus designs and their modern counterparts could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible language for learners.",
+        "Directly addresses the user's current focus on Bauhaus.",
+        "Engaging question that encourages critical thinking."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding visual elements to enhance engagement and understanding of Bauhaus principles.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": []
+  },
+  {
+    "sessionTopic": "coffee",
+    "cardIndex": 0,
+    "topicString": "coffee — coffee",
+    "currentFocus": null,
+    "priorQuestions": [],
+    "priorTopics": [],
+    "card": {
+      "id": "coffee-types-drinks",
+      "question": "Can you match these popular coffee drinks to their ingredients or preparation methods?",
+      "mechanic": "image-matching",
+      "topic": "coffee",
+      "thumbId": "coffee-default",
+      "knowledgeReveal": "Each coffee drink showcases unique preparation and flavor profiles. For example, an Espresso is a concentrated coffee brewed by forcing hot water through finely-ground coffee beans, while a Latte combines espresso with steamed milk for a creamy texture. Understanding these distinctions enhances your appreciation and selection of coffee.",
+      "conversationTakeaway": "A Latte has milk added for creaminess, while an Americano is simply espresso diluted with hot water.",
+      "pairs": [
+        {
+          "id": "p1",
+          "searchTerm": "Espresso",
+          "right": "Concentrated coffee from finely ground beans"
+        },
+        {
+          "id": "p2",
+          "searchTerm": "Latte",
+          "right": "Espresso with steamed milk and foam"
+        },
+        {
+          "id": "p3",
+          "searchTerm": "Americano",
+          "right": "Espresso diluted with hot water"
+        },
+        {
+          "id": "p4",
+          "searchTerm": "Cappuccino",
+          "right": "Espresso with equal parts steamed milk and foam"
+        }
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What flavor notes are typically found in different coffee beans?",
+        "topic": "coffee flavor profiles"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do different brewing methods influence coffee flavor?",
+        "topic": "brewing methods coffee flavor"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unexpected ingredients can elevate a traditional coffee drink?",
+        "topic": "unique coffee ingredients"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 5,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common coffee terms, making it accessible for beginners.",
+        "logicalValidity": "All pairs are unique and correctly matched, e.g., 'Espresso' matches with 'Concentrated coffee from finely ground beans'.",
+        "engagementCreativity": "The image-matching mechanic is engaging and visually stimulating, enhancing the learning experience.",
+        "learningValue": "The reveal provides specific insights into coffee preparation, enhancing appreciation beyond just matching.",
+        "intentAlignment": "The question directly addresses the current focus on coffee drinks and their preparation methods.",
+        "nextQuestionQuality": "Each next direction offers a distinct and relevant exploration of coffee, maintaining engagement."
+      },
+      "weightedScore": 85,
+      "questionQualityScore": 83,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "Explores flavor notes, which is a natural extension of understanding coffee types."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "Links brewing methods to flavor, reinforcing the appreciation of coffee."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "Encourages exploration of unexpected ingredients, adding an element of creativity."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Images of coffee drinks could enhance the matching experience and provide visual context."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and engaging question format.",
+        "Well-structured pairs that accurately reflect coffee drinks and their characteristics.",
+        "Effective reveal that enhances understanding and appreciation of coffee."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding images of the coffee drinks to enhance the image-matching experience.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 87,
+      "questionQualityScore": 86,
+      "journeyQualityScore": 90,
+      "verdict": "excellent"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=85 CODE=87",
+      "questionQualityScore: LLM=83 CODE=86",
+      "verdict: LLM=good CODE=excellent"
+    ]
+  },
+  {
+    "sessionTopic": "coffee",
+    "cardIndex": 1,
+    "topicString": "coffee — coffee flavor profiles",
+    "currentFocus": "coffee — coffee",
+    "priorQuestions": [
+      "Can you match these popular coffee drinks to their ingredients or preparation methods?"
+    ],
+    "priorTopics": [
+      "coffee — coffee"
+    ],
+    "card": {
+      "id": "coffee-flavor-profiles",
+      "question": "Which flavor notes are typically associated with these different coffee beans?",
+      "mechanic": "matching",
+      "topic": "coffee",
+      "thumbId": "coffee-flavor-profiles",
+      "knowledgeReveal": "Different coffee beans develop unique flavor profiles due to their origin, processing methods, and roast levels. For example, Ethiopian beans often feature floral and fruity notes, while Brazilian beans are more likely to have chocolate and nut flavors. Understanding these nuances helps coffee lovers choose brews that align with their taste preferences.",
+      "conversationTakeaway": "Ethiopian coffee often tastes like blueberries, while Brazilian coffee reminds many of chocolate and nuts, showcasing the diversity of flavor in different beans.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Ethiopian",
+          "right": "Floral and fruity"
+        },
+        {
+          "id": "p2",
+          "left": "Brazilian",
+          "right": "Chocolate and nutty"
+        },
+        {
+          "id": "p3",
+          "left": "Colombian",
+          "right": "Citrus and caramel"
+        },
+        {
+          "id": "p4",
+          "left": "Sumatran",
+          "right": "Earthy and herbal"
+        }
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What specific brewing methods highlight the unique flavors of different coffee beans?",
+        "topic": "coffee brewing methods flavor enhancement"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do the processing methods of coffee beans influence their flavor profiles?",
+        "topic": "coffee processing methods flavor effects"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What rare flavors can be found in specialty coffees, and how are they achieved?",
+        "topic": "specialty coffee unique flavors"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question uses straightforward language and focuses on common coffee types, making it accessible for beginners.",
+        "logicalValidity": "The pairs match distinct coffee types with their respective flavor notes without ambiguity, e.g., 'Ethiopian' → 'Floral and fruity'.",
+        "engagementCreativity": "The matching mechanic encourages active participation and exploration of flavor profiles, enhancing engagement.",
+        "learningValue": "The reveal provides specific insights into flavor profiles and their origins, which is informative and relevant to coffee appreciation.",
+        "intentAlignment": "The question directly addresses the user's intent to explore coffee flavor profiles and types.",
+        "nextQuestionQuality": "Each next direction offers a distinct avenue for further exploration of coffee, maintaining relevance to the current focus."
+      },
+      "weightedScore": 84,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction invites exploration of brewing methods, which is a natural extension of understanding flavor profiles."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects processing methods to flavor profiles, deepening the learner's understanding of coffee."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This option introduces the concept of rare flavors in specialty coffees, which can intrigue learners and expand their knowledge."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different coffee beans and their flavor notes could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible language for beginners.",
+        "Well-structured matching pairs with distinct flavor profiles.",
+        "Engaging mechanic that encourages active learning."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding visual elements to enhance the learning experience.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=84 CODE=83"
+    ]
+  },
+  {
+    "sessionTopic": "coffee",
+    "cardIndex": 2,
+    "topicString": "coffee — coffee processing methods flavor effects",
+    "currentFocus": "coffee — coffee flavor profiles",
+    "priorQuestions": [
+      "Can you match these popular coffee drinks to their ingredients or preparation methods?",
+      "Which flavor notes are typically associated with these different coffee beans?"
+    ],
+    "priorTopics": [
+      "coffee — coffee",
+      "coffee — coffee flavor profiles"
+    ],
+    "card": {
+      "id": "coffee-processing-flavor-impact",
+      "question": "How do different coffee processing methods influence the final flavor of the coffee?",
+      "mechanic": "multiple-choice",
+      "topic": "coffee",
+      "thumbId": "coffee-default",
+      "knowledgeReveal": "Coffee can be processed primarily using three methods: washed, natural, and honey. The washed method typically results in a cleaner, brighter flavor, while the natural process imparts fruity notes due to the fruit's contact with the bean. The honey process balances both approaches, creating a sweetness that can enhance body and complexity, making the choice of processing method crucial in flavor development.",
+      "conversationTakeaway": "The way coffee beans are processed directly affects their flavor — washed coffees tend to taste cleaner, while natural coffees are often fruitier.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Washed coffee tends to be bright and clean."
+        },
+        {
+          "id": "b",
+          "text": "Natural coffee is usually less complex."
+        },
+        {
+          "id": "c",
+          "text": "Honey processed coffee offers no distinct flavor advantages."
+        },
+        {
+          "id": "d",
+          "text": "All processing methods yield the same flavor profile."
+        }
+      ],
+      "correctIds": [
+        "a"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What specific flavor notes can you expect from coffee processed using the natural method?",
+        "topic": "natural coffee processing flavor notes"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How do the growing conditions of coffee beans impact their flavor in conjunction with processing methods?",
+        "topic": "coffee growing conditions flavor impact"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unique flavors might emerge from lesser-known processing methods like anaerobic fermentation?",
+        "topic": "anaerobic fermentation coffee processing"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses accessible language, making it easy for beginners to understand the task.",
+        "logicalValidity": "The correct answer 'a' is defensible as washed coffee is known for its bright and clean flavor, while the other options are misleading or incorrect.",
+        "engagementCreativity": "The question invites exploration of coffee processing methods, which is engaging for coffee enthusiasts.",
+        "learningValue": "The reveal provides specific insights into how processing methods affect flavor, enhancing the learner's understanding of coffee.",
+        "intentAlignment": "The question directly addresses the learner's focus on coffee flavor profiles and processing methods.",
+        "nextQuestionQuality": "Each next question direction offers a distinct and relevant exploration of coffee flavor, maintaining engagement."
+      },
+      "weightedScore": 84,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question invites a deeper exploration of specific flavor notes, which is relevant to the learner's interest in coffee flavors."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects growing conditions with processing methods, broadening the learner's understanding of flavor development."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question introduces lesser-known processing methods, which can surprise and intrigue learners interested in unique flavors."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different coffee processing methods and their flavor profiles could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible language for beginners.",
+        "Directly addresses the learner's focus on coffee flavor profiles.",
+        "Engaging exploration of coffee processing methods."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding visual aids to illustrate the different coffee processing methods and their flavor impacts.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=84 CODE=83"
+    ]
+  },
+  {
+    "sessionTopic": "coffee",
+    "cardIndex": 3,
+    "topicString": "coffee — natural coffee processing flavor notes",
+    "currentFocus": "coffee — coffee processing methods flavor effects",
+    "priorQuestions": [
+      "Can you match these popular coffee drinks to their ingredients or preparation methods?",
+      "Which flavor notes are typically associated with these different coffee beans?",
+      "How do different coffee processing methods influence the final flavor of the coffee?"
+    ],
+    "priorTopics": [
+      "coffee — coffee",
+      "coffee — coffee flavor profiles",
+      "coffee — coffee processing methods flavor effects"
+    ],
+    "card": {
+      "id": "coffee-natural-processing-flavor-notes",
+      "question": "What flavor notes are commonly found in coffees processed using the natural method?",
+      "mechanic": "multiple-choice",
+      "topic": "coffee appreciation",
+      "thumbId": "coffee-default",
+      "knowledgeReveal": "Natural processing often results in coffee with pronounced fruity and berry-like flavors. This is because the coffee cherries are dried with the fruit still intact, allowing the sugars and flavors from the fruit to permeate the beans. As a result, you might notice notes of strawberry, blueberry, or even tropical fruits in a well-prepared natural-processed coffee.",
+      "conversationTakeaway": "Natural-processed coffees can taste like a burst of berries, thanks to the sugars from the fruit during drying.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Earthy and herbal notes"
+        },
+        {
+          "id": "b",
+          "text": "Fruity and berry-like flavors"
+        },
+        {
+          "id": "c",
+          "text": "Nutty and chocolatey undertones"
+        },
+        {
+          "id": "d",
+          "text": "Spicy and smoky aromas"
+        }
+      ],
+      "correctIds": [
+        "b"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What specific fruit flavors can you find in different natural coffees from around the world?",
+        "topic": "fruit flavor notes natural coffee"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How does the region of origin affect the flavor profile of natural-processed coffees?",
+        "topic": "coffee origin natural processing flavors"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "Why do some coffee enthusiasts prefer natural-processed beans over washed or honey-processed ones?",
+        "topic": "natural versus washed coffee tasting preferences"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 4,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses common terms related to coffee, making it accessible for beginners.",
+        "logicalValidity": "The correct answer 'Fruity and berry-like flavors' aligns with the knowledge reveal about natural processing, which emphasizes these flavor notes.",
+        "engagementCreativity": "The question invites exploration of flavor profiles, which is engaging for coffee enthusiasts.",
+        "learningValue": "The knowledge reveal provides specific insights about the flavor notes resulting from natural processing, enhancing understanding.",
+        "intentAlignment": "The question directly addresses the current focus on coffee processing methods and their flavor effects.",
+        "nextQuestionQuality": "Each next question direction builds on the current topic and offers deeper exploration, connection, or surprise."
+      },
+      "weightedScore": 84,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question encourages exploration of specific fruit flavors, which is a natural extension of the current topic."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This question connects the origin of coffee to its flavor profile, enhancing understanding of regional influences."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question introduces a comparative perspective on processing methods, which can be intriguing for coffee enthusiasts."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing different coffee beans and their flavor notes could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible question for beginners.",
+        "Directly aligns with the learner's current focus.",
+        "Engaging exploration of flavor profiles."
+      ],
+      "issues": [],
+      "topImprovement": "Consider adding visual elements to enhance the learning experience.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 83,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=84 CODE=83"
+    ]
+  },
+  {
+    "sessionTopic": "coffee",
+    "cardIndex": 4,
+    "topicString": "coffee — natural versus washed coffee tasting preferences",
+    "currentFocus": "coffee — natural coffee processing flavor notes",
+    "priorQuestions": [
+      "Can you match these popular coffee drinks to their ingredients or preparation methods?",
+      "Which flavor notes are typically associated with these different coffee beans?",
+      "How do different coffee processing methods influence the final flavor of the coffee?",
+      "What flavor notes are commonly found in coffees processed using the natural method?"
+    ],
+    "priorTopics": [
+      "coffee — coffee",
+      "coffee — coffee flavor profiles",
+      "coffee — coffee processing methods flavor effects",
+      "coffee — natural coffee processing flavor notes"
+    ],
+    "card": {
+      "id": "coffee-natural-vs-washed-tasting-preferences",
+      "question": "What is the primary difference in flavor you would expect when tasting a natural processed coffee compared to a washed processed coffee?",
+      "mechanic": "multiple-choice",
+      "topic": "coffee tasting preferences",
+      "thumbId": "coffee-default",
+      "knowledgeReveal": "Natural processed coffees typically exhibit fruity and wine-like flavors because the cherries ferment with the beans, extracting more sweetness and body. In contrast, washed coffees tend to have cleaner, brighter flavors highlighting the bean's inherent characteristics with less fruitiness. This difference is essential for coffee enthusiasts to understand when making tasting choices.",
+      "conversationTakeaway": "When comparing natural and washed coffees, expect natural ones to taste fruitier while washed ones are cleaner and brighter.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Natural coffees are usually brighter and less fruity."
+        },
+        {
+          "id": "b",
+          "text": "Washed coffees tend to have a more complex fruity flavor."
+        },
+        {
+          "id": "c",
+          "text": "Natural coffees often have a sweeter, fruit-forward profile."
+        },
+        {
+          "id": "d",
+          "text": "Washed coffees usually have more body and less acidity."
+        }
+      ],
+      "correctIds": [
+        "c"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Go deeper",
+        "description": "What specific tasting notes can you find in washed coffees?",
+        "topic": "washed coffee tasting notes"
+      },
+      {
+        "type": "connection",
+        "label": "Connection",
+        "description": "How does the origin of coffee beans influence their flavor profiles in natural and washed processes?",
+        "topic": "coffee origin flavor influence"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprise",
+        "description": "What unique flavor experiences can arise from blending natural and washed coffees?",
+        "topic": "blending coffee processing methods"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses accessible language, making it easy for beginners to understand the task.",
+        "logicalValidity": "The correct answer (c) is defensible, but options (a) and (b) could be misleading as they imply incorrect characteristics of the coffee types.",
+        "engagementCreativity": "The question encourages exploration of flavor profiles, which is engaging for coffee enthusiasts.",
+        "learningValue": "The reveal provides specific insights into the flavor profiles of natural and washed coffees, enhancing understanding.",
+        "intentAlignment": "The question directly addresses the learner's current focus on natural coffee processing flavor notes.",
+        "nextQuestionQuality": "Each next question direction offers a distinct and relevant exploration of coffee flavors."
+      },
+      "weightedScore": 78,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This question invites a more detailed exploration of washed coffee flavors, building on the current focus."
+        },
+        {
+          "type": "connection",
+          "score": 5,
+          "reason": "This question effectively connects the learner's understanding of coffee processing to the broader context of flavor profiles."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question introduces an unexpected angle by discussing the blending of coffee types, which can lead to unique flavor experiences."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing flavor profiles or tasting notes could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": false,
+      "strengths": [
+        "Clear and accessible language for beginners.",
+        "Directly aligns with the learner's current focus.",
+        "Engaging exploration of coffee flavor profiles."
+      ],
+      "issues": [
+        "Some answer options could be misleading or incorrect.",
+        "The question could benefit from more precise wording in the distractors."
+      ],
+      "topImprovement": "Refine the answer options to ensure all are clearly distinct and accurate.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 79,
+      "questionQualityScore": 74,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=78 CODE=79",
+      "questionQualityScore: LLM=80 CODE=74"
+    ]
+  },
+  {
+    "sessionTopic": "coffee",
+    "cardIndex": 5,
+    "topicString": "coffee — coffee origin flavor influence",
+    "currentFocus": "coffee — natural versus washed coffee tasting preferences",
+    "priorQuestions": [
+      "Can you match these popular coffee drinks to their ingredients or preparation methods?",
+      "Which flavor notes are typically associated with these different coffee beans?",
+      "How do different coffee processing methods influence the final flavor of the coffee?",
+      "What flavor notes are commonly found in coffees processed using the natural method?",
+      "What is the primary difference in flavor you would expect when tasting a natural processed coffee compared to a washed processed coffee?"
+    ],
+    "priorTopics": [
+      "coffee — coffee",
+      "coffee — coffee flavor profiles",
+      "coffee — coffee processing methods flavor effects",
+      "coffee — natural coffee processing flavor notes",
+      "coffee — natural versus washed coffee tasting preferences"
+    ],
+    "card": {
+      "id": "coffee-origin-flavor-influence",
+      "question": "How does the origin of coffee beans impact their flavor profile?",
+      "mechanic": "multiple-choice",
+      "topic": "coffee",
+      "thumbId": "coffee-default",
+      "knowledgeReveal": "Coffee's flavor is profoundly influenced by its origin. For example, beans from Ethiopia often have floral and fruity notes, while Colombian coffees might feature a smoother, nuttier profile. Geographic factors like altitude, climate, and soil composition also contribute to these unique flavors, making origin a key aspect of coffee appreciation.",
+      "conversationTakeaway": "Ethiopian coffee is often celebrated for its bright and fruity flavors, while Colombian coffee is known for its smoothness and nuttiness.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Origin does not significantly affect coffee flavor."
+        },
+        {
+          "id": "b",
+          "text": "Beans from Brazil are typically fruity and floral."
+        },
+        {
+          "id": "c",
+          "text": "Ethiopian coffees often have bright, floral, and fruity notes."
+        },
+        {
+          "id": "d",
+          "text": "Colombian coffees are generally very acidic and sour."
+        }
+      ],
+      "correctIds": [
+        "c"
+      ]
+    },
+    "nextDirections": [
+      {
+        "type": "deeper",
+        "label": "Explore more",
+        "description": "What are the specific flavor profiles associated with coffees from different regions?",
+        "topic": "coffee origin flavor profiles"
+      },
+      {
+        "type": "connection",
+        "label": "Connect",
+        "description": "How do processing methods interact with coffee origin to affect flavor?",
+        "topic": "coffee processing origin interaction"
+      },
+      {
+        "type": "surprise",
+        "label": "Surprising facts",
+        "description": "What impact does altitude have on the flavor of coffee beans?",
+        "topic": "coffee altitude flavor influence"
+      }
+    ],
+    "schemaFailures": [],
+    "llmEval": {
+      "scores": {
+        "beginnerAccessibility": 4,
+        "logicalValidity": 3,
+        "engagementCreativity": 4,
+        "learningValue": 4,
+        "intentAlignment": 5,
+        "nextQuestionQuality": 4
+      },
+      "scoreEvidence": {
+        "beginnerAccessibility": "The question is straightforward and uses accessible language, making it easy for beginners to understand the task.",
+        "logicalValidity": "The correct answer is 'c', which accurately describes Ethiopian coffees. However, option 'b' incorrectly attributes fruity and floral notes to Brazilian beans, which is misleading.",
+        "engagementCreativity": "The question invites exploration of coffee flavors, which is engaging for learners interested in coffee appreciation.",
+        "learningValue": "The reveal provides specific examples of flavor profiles from different origins, enhancing the learner's understanding of coffee.",
+        "intentAlignment": "The question directly addresses the learner's focus on coffee origins and their flavor impact, aligning well with the learning intent.",
+        "nextQuestionQuality": "The next directions offer meaningful exploration of related topics, maintaining engagement and curiosity."
+      },
+      "weightedScore": 78,
+      "questionQualityScore": 80,
+      "journeyQualityScore": 90,
+      "criticalFailure": false,
+      "criticalFailureReasons": [],
+      "nextDirections": [
+        {
+          "type": "deeper",
+          "score": 4,
+          "reason": "This direction encourages exploration of specific flavor profiles, building on the learner's understanding of coffee origins."
+        },
+        {
+          "type": "connection",
+          "score": 4,
+          "reason": "This option connects processing methods with origin, which is relevant and expands the learner's knowledge."
+        },
+        {
+          "type": "surprise",
+          "score": 4,
+          "reason": "This question introduces altitude as a factor, which may be unexpected and adds depth to the discussion of flavor."
+        }
+      ],
+      "multimediaOpportunity": {
+        "recommended": true,
+        "type": "visual",
+        "reason": "Visual aids showing coffee regions and their flavor profiles could enhance understanding and engagement."
+      },
+      "factualVerificationNeeded": true,
+      "strengths": [
+        "Clear and accessible language for beginners.",
+        "Engaging question that invites exploration of coffee flavors.",
+        "Strong alignment with the learner's current focus."
+      ],
+      "issues": [
+        "Option 'b' is misleading about Brazilian coffee flavor profiles.",
+        "The question could benefit from more specific examples in the options."
+      ],
+      "topImprovement": "Revise option 'b' to accurately reflect Brazilian coffee flavor profiles.",
+      "verdict": "good"
+    },
+    "codeScores": {
+      "weightedScore": 79,
+      "questionQualityScore": 74,
+      "journeyQualityScore": 90,
+      "verdict": "good"
+    },
+    "discrepancies": [
+      "weightedScore: LLM=78 CODE=79",
+      "questionQualityScore: LLM=80 CODE=74"
+    ]
+  }
+]
