@@ -510,32 +510,28 @@ export default function Home() {
                 {/* RIGHT COL — latest writing (collapsed only) */}
                 {!leftOpen ? (
                   <div style={{ paddingLeft: "48px" }}>
-
-                    {/* Latest writing — cards */}
-                    <div>
-                      <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, padding: "40px 0 0", marginBottom: "0" }}>Latest writing</p>
+                    <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, padding: "40px 0 16px" }}>Latest writing</p>
+                    <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "24px" }}>
                       {entries.filter(e => e.tag === "Blog").map((e) => (
                         <button
                           key={e.title}
                           onClick={() => openEntry(e)}
-                          className="group w-full text-left cursor-pointer"
-                          style={{ display: "block", padding: "24px 0", borderTop: "1px solid #d8d7d0" }}
+                          className="group text-left cursor-pointer"
+                          style={{ display: "flex", flexDirection: "column" }}
                         >
-                          {blogHero[e.href] && (
-                            <div style={{ marginBottom: "14px", overflow: "hidden" }}>
-                              <Image src={blogHero[e.href]} alt="" width={800} height={600} style={{ width: "100%", height: "160px", objectFit: "cover", display: "block" }} className="group-hover:opacity-80 transition-opacity" />
-                            </div>
-                          )}
-                          <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "8px" }}>{e.date}</p>
-                          <p className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "17px", lineHeight: 1.3, letterSpacing: "-0.02em", color: "#20211e", marginBottom: "6px" }}>{e.title}</p>
-                          <p style={{ fontFamily: "var(--font-inter)", fontSize: "13px", lineHeight: 1.55, color: "#66675f" }}>{e.description}</p>
+                          <div style={{ aspectRatio: "2/3", overflow: "hidden", marginBottom: "14px", background: "#e8e7e0" }}>
+                            {blogHero[e.href] && (
+                              <Image src={blogHero[e.href]} alt="" width={400} height={600} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} className="group-hover:opacity-80 transition-opacity" />
+                            )}
+                          </div>
+                          <p style={{ fontFamily: "var(--font-inter)", fontSize: "10px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "6px" }}>{e.date}</p>
+                          <p className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "15px", lineHeight: 1.3, letterSpacing: "-0.02em", color: "#20211e", marginBottom: "6px" }}>{e.title}</p>
+                          <p style={{ fontFamily: "var(--font-inter)", fontSize: "12px", lineHeight: 1.55, color: "#66675f" }}>{e.description}</p>
                         </button>
                       ))}
                     </div>
-
                   </div>
                 ) : (
-                  /* Panel open — original layout continues below hero */
                   <></>
                 )}
 
@@ -544,24 +540,23 @@ export default function Home() {
               {/* When panel open: writing cards below hero */}
               {leftOpen && (
                 <>
-                  {/* Latest writing — cards */}
-                  <div>
-                    <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, padding: "24px 0 0", marginBottom: "0" }}>Latest writing</p>
+                  <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, padding: "32px 0 16px", borderTop: "1px solid #d8d7d0" }}>Latest writing</p>
+                  <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "32px" }}>
                     {entries.filter(e => e.tag === "Blog").map((e) => (
                       <button
                         key={e.title}
                         onClick={() => openEntry(e)}
-                        className="group w-full text-left cursor-pointer"
-                        style={{ display: "block", padding: "24px 0", borderTop: "1px solid #d8d7d0" }}
+                        className="group text-left cursor-pointer"
+                        style={{ display: "flex", flexDirection: "column" }}
                       >
-                        {blogHero[e.href] && (
-                          <div style={{ marginBottom: "16px", overflow: "hidden" }}>
-                            <Image src={blogHero[e.href]} alt="" width={800} height={600} style={{ width: "100%", height: "220px", objectFit: "cover", display: "block" }} className="group-hover:opacity-80 transition-opacity" />
-                          </div>
-                        )}
+                        <div style={{ aspectRatio: "2/3", overflow: "hidden", marginBottom: "16px", background: "#e8e7e0" }}>
+                          {blogHero[e.href] && (
+                            <Image src={blogHero[e.href]} alt="" width={400} height={600} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} className="group-hover:opacity-80 transition-opacity" />
+                          )}
+                        </div>
                         <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "8px" }}>{e.date}</p>
-                        <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(18px, 2.5vw, 24px)", lineHeight: 1.2, letterSpacing: "-0.03em", color: "#20211e", marginBottom: "8px" }}>{e.title}</h3>
-                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "14px", lineHeight: 1.6, color: "#66675f" }}>{e.description}</p>
+                        <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(16px, 2vw, 20px)", lineHeight: 1.2, letterSpacing: "-0.03em", color: "#20211e", marginBottom: "8px" }}>{e.title}</h3>
+                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "13px", lineHeight: 1.6, color: "#66675f" }}>{e.description}</p>
                       </button>
                     ))}
                   </div>
@@ -740,43 +735,59 @@ export default function Home() {
         {active && !selected && !iframeSrc && (
           <div className="flex-1 overflow-y-auto" style={{ background: "#faf9f6" }}>
             <div style={{ maxWidth: "760px", padding: "48px 40px 80px" }}>
-              <div>
-                {filtered.map((e) => {
-                  const logoSrc: Record<string, string> = {
-                    "/work/pge-grid-interconnection": "/logo-pge.png",
-                    "/work/google-mixboard": "/logo-google.png",
-                  };
-                  const monogram: Record<string, { text: string; color: string }> = {
-                    "/work/rio-tinto-tasklist-agent": { text: "RT", color: "#c0392b" },
-                  };
-                  const logo = logoSrc[e.href];
-                  const mono = monogram[e.href];
-                  const hero = blogHero[e.href];
-                  return (
+              {active === "Blog" ? (
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(260px, 1fr))", gap: "32px" }}>
+                  {filtered.map((e) => (
                     <button
                       key={e.title}
                       onClick={() => openEntry(e)}
-                      className="group w-full text-left cursor-pointer"
-                      style={{ display: "block", padding: "24px 0", borderTop: "1px solid #d8d7d0" }}
+                      className="group text-left cursor-pointer"
+                      style={{ display: "flex", flexDirection: "column" }}
                     >
-                      {hero && (
-                        <div style={{ marginBottom: "16px", overflow: "hidden" }}>
-                          <Image src={hero} alt="" width={800} height={600} style={{ width: "100%", height: "240px", objectFit: "cover", display: "block" }} className="group-hover:opacity-80 transition-opacity" />
-                        </div>
-                      )}
-                      <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
-                        {logo && <Image src={logo} alt="" width={20} height={20} style={{ width: "20px", height: "20px", objectFit: "contain" }} />}
-                        {mono && <span style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontSize: "11px", fontWeight: 700, color: mono.color }}>{mono.text}</span>}
-                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98" }}>{e.date}</p>
+                      <div style={{ aspectRatio: "2/3", overflow: "hidden", marginBottom: "16px", background: "#e8e7e0" }}>
+                        {blogHero[e.href] && (
+                          <Image src={blogHero[e.href]} alt="" width={400} height={600} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} className="group-hover:opacity-80 transition-opacity" />
+                        )}
                       </div>
-                      <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(18px, 2.5vw, 24px)", lineHeight: 1.2, letterSpacing: "-0.03em", color: "#20211e", marginBottom: "8px" }}>
-                        {e.title}
-                      </h3>
-                      <p style={{ fontFamily: "var(--font-inter)", fontSize: "14px", lineHeight: 1.6, color: "#66675f", maxWidth: "560px" }}>{e.description}</p>
+                      <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "8px" }}>{e.date}</p>
+                      <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(16px, 2vw, 20px)", lineHeight: 1.2, letterSpacing: "-0.03em", color: "#20211e", marginBottom: "8px" }}>{e.title}</h3>
+                      <p style={{ fontFamily: "var(--font-inter)", fontSize: "13px", lineHeight: 1.6, color: "#66675f" }}>{e.description}</p>
                     </button>
-                  );
-                })}
-              </div>
+                  ))}
+                </div>
+              ) : (
+                <div>
+                  {filtered.map((e) => {
+                    const logoSrc: Record<string, string> = {
+                      "/work/pge-grid-interconnection": "/logo-pge.png",
+                      "/work/google-mixboard": "/logo-google.png",
+                    };
+                    const monogram: Record<string, { text: string; color: string }> = {
+                      "/work/rio-tinto-tasklist-agent": { text: "RT", color: "#c0392b" },
+                    };
+                    const logo = logoSrc[e.href];
+                    const mono = monogram[e.href];
+                    return (
+                      <button
+                        key={e.title}
+                        onClick={() => openEntry(e)}
+                        className="group w-full text-left cursor-pointer"
+                        style={{ display: "block", padding: "24px 0", borderTop: "1px solid #d8d7d0" }}
+                      >
+                        <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
+                          {logo && <Image src={logo} alt="" width={20} height={20} style={{ width: "20px", height: "20px", objectFit: "contain" }} />}
+                          {mono && <span style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontSize: "11px", fontWeight: 700, color: mono.color }}>{mono.text}</span>}
+                          <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98" }}>{e.date}</p>
+                        </div>
+                        <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(18px, 2.5vw, 24px)", lineHeight: 1.2, letterSpacing: "-0.03em", color: "#20211e", marginBottom: "8px" }}>
+                          {e.title}
+                        </h3>
+                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "14px", lineHeight: 1.6, color: "#66675f", maxWidth: "560px" }}>{e.description}</p>
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
             </div>
           </div>
         )}
