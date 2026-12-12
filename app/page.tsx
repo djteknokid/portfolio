@@ -469,25 +469,25 @@ export default function Home() {
                 {/* LEFT COL — Hero article */}
                 <div style={{ borderRight: leftOpen ? "none" : "1px solid #d8d7d0", paddingRight: leftOpen ? "0" : "48px" }}>
                   <button
-                    onClick={() => openEntry(entries.find(e => e.href === "/blog/enterprise-ai-transformation")!)}
+                    onClick={() => openEntry(entries.find(e => e.href === "/blog/saaspocalypse-recovery")!)}
                     className="group w-full text-left cursor-pointer"
                     style={{ display: "block", padding: "40px 0" }}
                   >
                     <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "16px" }}>Blog · Dec 2026</p>
                     <div style={{ marginBottom: "24px", overflow: "hidden" }}>
                       <Image
-                        src="/blog-enterprise-ai-hero.png"
-                        alt="Building Enterprise AI for Fortune 500 Companies"
-                        width={1536}
-                        height={640}
+                        src="/blog-saaspocalypse-hero.png"
+                        alt="From SaaSpocalypse to Recovery"
+                        width={1270}
+                        height={952}
                         style={{ width: "100%", height: "auto", display: "block" }}
                       />
                     </div>
                     <h2 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: leftOpen ? "clamp(32px, 5vw, 52px)" : "clamp(24px, 3vw, 36px)", lineHeight: 1.08, letterSpacing: "-0.045em", color: "#20211e", marginBottom: "16px" }}>
-                      Lessons from Building Enterprise AI for Fortune 500 Companies
+                      From SaaSpocalypse to Recovery: What Happened to the Vibe Coding Revolution?
                     </h2>
                     <p style={{ fontFamily: "var(--font-inter)", fontSize: "15px", lineHeight: 1.6, color: "#66675f", marginBottom: "20px" }}>
-                      Why AI transformations fail — and how to get them right. The obstacle isn&apos;t the technology. It&apos;s the data.
+                      Lessons from building enterprise AI agents as an FDE Product Manager at SAP.
                     </p>
                     <p style={{ fontFamily: "var(--font-inter)", fontSize: "12px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a09f98" }}>Read →</p>
                   </button>

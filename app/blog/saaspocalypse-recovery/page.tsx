@@ -3,6 +3,7 @@
 import { Suspense, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
+import Image from "next/image";
 import InterviewDrawer, { type QA } from "@/components/InterviewDrawer";
 
 const questions: QA[] = [
@@ -48,9 +49,20 @@ function BlogPostContent() {
         <h1 style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(32px, 5vw, 54px)", lineHeight: 1.08, letterSpacing: "-0.045em", color: "#20211e", marginBottom: "20px" }}>
           From SaaSpocalypse to Recovery: What Happened to the Vibe Coding Revolution?
         </h1>
-        <p style={{ fontFamily: "var(--font-inter)", fontSize: "19px", lineHeight: 1.55, color: "#66675f", marginBottom: "56px", maxWidth: "620px" }}>
+        <p style={{ fontFamily: "var(--font-inter)", fontSize: "19px", lineHeight: 1.55, color: "#66675f", marginBottom: "40px", maxWidth: "620px" }}>
           Lessons from building enterprise AI agents as an FDE Product Manager at SAP.
         </p>
+
+        {/* Hero image */}
+        <div style={{ marginBottom: "56px" }}>
+          <Image
+            src="/blog-saaspocalypse-hero.png"
+            alt="The SaaSpocalypse: Why It Happened and Why SaaS Is Making a Comeback"
+            width={1270}
+            height={952}
+            style={{ width: "100%", height: "auto", display: "block" }}
+          />
+        </div>
 
         <div style={{ borderTop: "1px solid #d8d7d0" }}>
 
