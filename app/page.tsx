@@ -16,6 +16,14 @@ type Entry = {
 
 const entries: Entry[] = [
   {
+    title: "From SaaSpocalypse to Recovery: What Happened to the Vibe Coding Revolution?",
+    date: "Dec 2026",
+    tag: "Blog",
+    description: "Lessons from building enterprise AI agents as an FDE Product Manager at SAP. Building is easy. Figuring out why and what to build is harder.",
+    href: "/blog/saaspocalypse-recovery",
+    body: "",
+  },
+  {
     title: "Lessons from Building Enterprise AI for Fortune 500 Companies",
     date: "Dec 2026",
     tag: "Blog",
