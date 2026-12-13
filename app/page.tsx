@@ -477,11 +477,11 @@ export default function Home() {
           <div className="flex-1 overflow-y-auto" style={{ background: "#faf9f6" }}>
             <div style={{ padding: "48px 40px 80px" }}>
 
-              {/* Two-col when panel collapsed, single col when open */}
-              <div style={{ display: leftOpen ? "block" : "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "0", borderTop: "1px solid #d8d7d0" }}>
+              {/* Always two-col: hero left, cards right */}
+              <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0", borderTop: "1px solid #d8d7d0" }}>
 
                 {/* LEFT COL — Hero article */}
-                <div style={{ borderRight: leftOpen ? "none" : "1px solid #d8d7d0", paddingRight: leftOpen ? "0" : "48px" }}>
+                <div style={{ borderRight: "1px solid #d8d7d0", paddingRight: "48px" }}>
                   <button
                     onClick={() => openEntry(entries.find(e => e.href === "/blog/hitl-evaluation-cost")!)}
                     className="group w-full text-left cursor-pointer"
@@ -497,51 +497,20 @@ export default function Home() {
                         style={{ width: "100%", height: "auto", display: "block" }}
                       />
                     </div>
-                    <h2 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: leftOpen ? "clamp(32px, 5vw, 52px)" : "clamp(24px, 3vw, 36px)", lineHeight: 1.08, letterSpacing: "-0.045em", color: "#20211e", marginBottom: "16px" }}>
+                    <h2 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(22px, 3vw, 36px)", lineHeight: 1.08, letterSpacing: "-0.045em", color: "#20211e", marginBottom: "16px" }}>
                       Why Human Evaluation Can Become a Bottleneck for Enterprise AI Adoption
                     </h2>
-                    <p style={{ fontFamily: "var(--font-inter)", fontSize: "15px", lineHeight: 1.6, color: "#66675f", marginBottom: "20px" }}>
+                    <p style={{ fontFamily: "var(--font-inter)", fontSize: "14px", lineHeight: 1.6, color: "#66675f", marginBottom: "20px" }}>
                       We introduce AI agents to reduce human workload. But the people we&apos;re trying to free from work are often the only ones qualified to evaluate the AI.
                     </p>
                     <p style={{ fontFamily: "var(--font-inter)", fontSize: "12px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a09f98" }}>Read →</p>
                   </button>
                 </div>
 
-                {/* RIGHT COL — latest writing (collapsed only) */}
-                {!leftOpen ? (
-                  <div style={{ paddingLeft: "48px" }}>
-                    <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, padding: "40px 0 16px" }}>Latest writing</p>
-                    <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "24px" }}>
-                      {entries.filter(e => e.tag === "Blog").map((e) => (
-                        <button
-                          key={e.title}
-                          onClick={() => openEntry(e)}
-                          className="group text-left cursor-pointer"
-                          style={{ display: "flex", flexDirection: "column" }}
-                        >
-                          <div style={{ aspectRatio: "1/1", overflow: "hidden", marginBottom: "14px", background: "#e8e7e0" }}>
-                            {blogHero[e.href] && (
-                              <Image src={blogHero[e.href]} alt="" width={400} height={600} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} className="group-hover:opacity-80 transition-opacity" />
-                            )}
-                          </div>
-                          <p style={{ fontFamily: "var(--font-inter)", fontSize: "10px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "6px" }}>{e.date}</p>
-                          <p className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "15px", lineHeight: 1.3, letterSpacing: "-0.02em", color: "#20211e", marginBottom: "6px" }}>{e.title}</p>
-                          <p style={{ fontFamily: "var(--font-inter)", fontSize: "12px", lineHeight: 1.55, color: "#66675f" }}>{e.description}</p>
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                ) : (
-                  <></>
-                )}
-
-              </div>
-
-              {/* When panel open: writing cards below hero */}
-              {leftOpen && (
-                <>
-                  <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, padding: "32px 0 16px", borderTop: "1px solid #d8d7d0" }}>Latest writing</p>
-                  <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "32px" }}>
+                {/* RIGHT COL — latest writing cards */}
+                <div style={{ paddingLeft: "48px" }}>
+                  <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, padding: "40px 0 16px" }}>Latest writing</p>
+                  <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "16px" }}>
                     {entries.filter(e => e.tag === "Blog").map((e) => (
                       <button
                         key={e.title}
@@ -549,19 +518,19 @@ export default function Home() {
                         className="group text-left cursor-pointer"
                         style={{ display: "flex", flexDirection: "column" }}
                       >
-                        <div style={{ aspectRatio: "1/1", overflow: "hidden", marginBottom: "16px", background: "#e8e7e0" }}>
+                        <div style={{ aspectRatio: "1/1", overflow: "hidden", marginBottom: "10px", background: "#e8e7e0" }}>
                           {blogHero[e.href] && (
-                            <Image src={blogHero[e.href]} alt="" width={400} height={600} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} className="group-hover:opacity-80 transition-opacity" />
+                            <Image src={blogHero[e.href]} alt="" width={400} height={400} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} className="group-hover:opacity-80 transition-opacity" />
                           )}
                         </div>
-                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "8px" }}>{e.date}</p>
-                        <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(16px, 2vw, 20px)", lineHeight: 1.2, letterSpacing: "-0.03em", color: "#20211e", marginBottom: "8px" }}>{e.title}</h3>
-                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "13px", lineHeight: 1.6, color: "#66675f" }}>{e.description}</p>
+                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "10px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "4px" }}>{e.date}</p>
+                        <p className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "13px", lineHeight: 1.3, letterSpacing: "-0.02em", color: "#20211e" }}>{e.title}</p>
                       </button>
                     ))}
                   </div>
-                </>
-              )}
+                </div>
+
+              </div>
 
             </div>
           </div>
