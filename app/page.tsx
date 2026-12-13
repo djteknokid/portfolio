@@ -184,7 +184,7 @@ export default function Home() {
   const [selected, setSelected] = useState<Entry | null>(null);
   const [iframeSrc, setIframeSrc] = useState<string | null>(null);
   const [origin, setOrigin] = useState<Origin | null>(null);
-  const [leftOpen, setLeftOpen] = useState(true);
+  const [leftOpen, setLeftOpen] = useState(false);
   const filtered = active ? entries.filter((e) => e.tag === active) : entries;
 
   function openEntry(e: Entry) {
@@ -210,18 +210,8 @@ export default function Home() {
   return (
     <main className="h-screen bg-[#f0f1f3] text-[#1a2235] flex overflow-hidden">
 
-      {/* LEFT — business card, toggleable */}
+      {/* LEFT — resume panel, only visible on About Me */}
       <div className={`${leftOpen ? "lg:flex lg:w-[30%]" : "lg:w-0"} hidden flex-col overflow-y-auto relative transition-all duration-300 overflow-hidden bg-white`}>
-
-        {/* Collapse arrow */}
-        <button
-          onClick={() => setLeftOpen(false)}
-          className="absolute top-8 right-4 hover:opacity-50 transition-opacity cursor-pointer"
-          aria-label="Collapse panel"
-          style={{ color: "#1a2235", fontSize: "16px", lineHeight: 1 }}
-        >
-          ‹
-        </button>
 
         {/* Card content */}
         <div className="px-10 py-10 flex flex-col justify-between min-h-full">
@@ -428,41 +418,29 @@ export default function Home() {
         {!iframeSrc && !selected && (
           <div className="shrink-0 px-8 lg:px-10 pt-8 pb-0">
             <nav className="flex items-center gap-6 border-b border-[#1a2235]/10 pb-5">
-            {/* Resume toggle — desktop only */}
             <button
-              onClick={() => setLeftOpen(o => !o)}
-              className="hidden lg:flex items-center justify-center cursor-pointer shrink-0 hover:opacity-50 transition-opacity"
-              aria-label="Toggle resume panel"
-            >
-              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect x="1" y="6" width="16" height="11" rx="1.5" stroke="#1a2235" strokeWidth="1.3"/>
-                <path d="M6 6V4.5A1.5 1.5 0 0 1 7.5 3h3A1.5 1.5 0 0 1 12 4.5V6" stroke="#1a2235" strokeWidth="1.3"/>
-                <line x1="1" y1="10.5" x2="17" y2="10.5" stroke="#1a2235" strokeWidth="1.3"/>
-              </svg>
-            </button>
-            <button
-              onClick={() => { setActive(null); setView("home"); setSelected(null); setIframeSrc(null); }}
+              onClick={() => { setActive(null); setView("home"); setSelected(null); setIframeSrc(null); setLeftOpen(false); }}
               className={`text-[13px] transition-colors cursor-pointer pb-0.5 ${!active && view === "home" && !selected && !iframeSrc ? "text-[#1a2235] border-b-2 border-[#1a2235] font-medium" : "text-[#1a2235]/40 hover:text-[#1a2235]/70"}`}
               style={{ fontFamily: "var(--font-inter)" }}
             >
               Home
             </button>
             <button
-              onClick={() => { setActive("Past Projects"); setView("home"); setSelected(null); setIframeSrc(null); }}
+              onClick={() => { setActive("Past Projects"); setView("home"); setSelected(null); setIframeSrc(null); setLeftOpen(false); }}
               className={`text-[13px] transition-colors cursor-pointer pb-0.5 ${active === "Past Projects" ? "text-[#1a2235] border-b-2 border-[#1a2235] font-medium" : "text-[#1a2235]/40 hover:text-[#1a2235]/70"}`}
               style={{ fontFamily: "var(--font-inter)" }}
             >
               Case Studies
             </button>
             <button
-              onClick={() => { setActive("Blog"); setView("home"); setSelected(null); setIframeSrc(null); }}
+              onClick={() => { setActive("Blog"); setView("home"); setSelected(null); setIframeSrc(null); setLeftOpen(false); }}
               className={`text-[13px] transition-colors cursor-pointer pb-0.5 ${active === "Blog" ? "text-[#1a2235] border-b-2 border-[#1a2235] font-medium" : "text-[#1a2235]/40 hover:text-[#1a2235]/70"}`}
               style={{ fontFamily: "var(--font-inter)" }}
             >
               Blog
             </button>
             <button
-              onClick={() => { setActive(null); setView("about"); setSelected(null); setIframeSrc(null); }}
+              onClick={() => { setActive(null); setView("about"); setSelected(null); setIframeSrc(null); setLeftOpen(true); }}
               className={`text-[13px] transition-colors cursor-pointer pb-0.5 ${view === "about" ? "text-[#1a2235] border-b-2 border-[#1a2235] font-medium" : "text-[#1a2235]/40 hover:text-[#1a2235]/70"}`}
               style={{ fontFamily: "var(--font-inter)" }}
             >
