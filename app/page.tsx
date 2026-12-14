@@ -17,6 +17,14 @@ type Entry = {
 
 const entries: Entry[] = [
   {
+    title: "When AI Agents Do Everything for You, It's No Longer User Experience. It's Supervisor Experience.",
+    date: "2026-12-14",
+    tag: "Blog",
+    description: "When AI becomes autonomous, the role of the human fundamentally changes. Meet Supervisor Experience (SX) — four design components for overseeing agents that work on your behalf.",
+    href: "/blog/supervisor-experience",
+    body: "",
+  },
+  {
     title: "If AI Automates All My Household Chores, Will I Become a Less Valuable Father?",
     date: "2026-12-14",
     tag: "Blog",
@@ -172,6 +180,7 @@ const tagColors: Record<string, string> = {
 };
 
 const blogHero: Record<string, string> = {
+  "/blog/supervisor-experience": "/blog-supervisor-experience-hero.png",
   "/blog/ai-father-automation": "/blog-ai-father-hero.png",
   "/blog/hitl-evaluation-cost": "/blog-hitl-evaluation-hero.png",
   "/blog/saaspocalypse-recovery": "/blog-saaspocalypse-hero.png",
@@ -518,25 +527,25 @@ export default function Home() {
                 {/* LEFT COL — Hero article */}
                 <div style={{ borderRight: "1px solid #d8d7d0", paddingRight: "48px" }}>
                   <button
-                    onClick={() => openEntry(entries.find(e => e.href === "/blog/ai-father-automation")!)}
+                    onClick={() => openEntry(entries.find(e => e.href === "/blog/supervisor-experience")!)}
                     className="group w-full text-left cursor-pointer"
                     style={{ display: "block", padding: "40px 0" }}
                   >
                     <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "16px" }}>Blog · {timeAgo("2026-12-14")}</p>
                     <div style={{ marginBottom: "24px", overflow: "hidden" }}>
                       <Image
-                        src="/blog-ai-father-hero.png"
-                        alt="If AI Automates All My Household Chores, Will I Become a Less Valuable Father?"
+                        src="/blog-supervisor-experience-hero.png"
+                        alt="When AI Agents Do Everything for You, It's No Longer User Experience. It's Supervisor Experience."
                         width={1270}
                         height={952}
                         style={{ width: "100%", height: "auto", display: "block" }}
                       />
                     </div>
                     <h2 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(22px, 3vw, 36px)", lineHeight: 1.08, letterSpacing: "-0.045em", color: "#20211e", marginBottom: "16px" }}>
-                      If AI Automates All My Household Chores, Will I Become a Less Valuable Father?
+                      When AI Agents Do Everything for You, It&apos;s No Longer User Experience. It&apos;s Supervisor Experience.
                     </h2>
                     <p style={{ fontFamily: "var(--font-inter)", fontSize: "14px", lineHeight: 1.6, color: "#66675f", marginBottom: "20px" }}>
-                      A question about fatherhood that reframes how we should think about AI and work. Automate the tasks. Elevate the humans.
+                      When AI becomes autonomous, the role of the human fundamentally changes — and so must the experience we design for them.
                     </p>
                     <p style={{ fontFamily: "var(--font-inter)", fontSize: "12px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a09f98" }}>Read →</p>
                   </button>
