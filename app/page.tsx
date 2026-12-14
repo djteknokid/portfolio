@@ -406,6 +406,53 @@ export default function Home() {
 
             </div>
 
+            {/* Innovation lens section */}
+            <div className="mt-8 mb-8">
+              <p className="text-[13px] font-semibold text-[#1a2235] mb-4">Your career through the lens of innovation</p>
+
+              {/* Timeline items */}
+              <div className="flex flex-col">
+                {[
+                  { icon: "○", label: "Google NBU", type: "Opportunity-driven innovation", desc: "Discovering unmet human needs and new product opportunities." },
+                  { icon: "⚗", label: "Ceeya", type: "Founder-driven innovation", desc: "Building an AI-powered platform from scratch, validating market demand, exploring monetization, and growing a business around the needs of solopreneurs." },
+                  { icon: "⬡", label: "Google AI Labs", type: "Technology-driven innovation", desc: "Exploring emerging AI capabilities and turning them into new product experiences." },
+                  { icon: "◆", label: "SAP FDE", type: "Customer-driven innovation", desc: "Building and validating new AI products with real enterprise customers." },
+                  { icon: "◎", label: "Next chapter", type: "0-to-1 AI Product Leadership", desc: "Combining technological possibilities, human needs, entrepreneurial thinking, and commercial value." },
+                ].map((item, i, arr) => (
+                  <div key={item.label} className="flex gap-3">
+                    <div className="flex flex-col items-center">
+                      <div className="w-7 h-7 rounded-full border border-[#1a2235]/15 bg-[#f0f1f3] flex items-center justify-center shrink-0 mt-0.5">
+                        <span className="text-[10px] text-[#1a2235]/50">{item.icon}</span>
+                      </div>
+                      {i < arr.length - 1 && <div className="w-px flex-1 bg-[#1a2235]/10 my-1" />}
+                    </div>
+                    <div className={`${i < arr.length - 1 ? "pb-4" : "pb-0"}`}>
+                      <p className="text-[12px] font-semibold text-[#1a2235] leading-tight">{item.label} <span className="font-normal text-[#1a2235]/50">— {item.type}</span></p>
+                      <p className="text-[12px] text-[#1a2235]/50 mt-0.5 leading-relaxed">{item.desc}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              {/* Four dimensions grid */}
+              <p className="text-[13px] font-semibold text-[#1a2235] mt-6 mb-3">Four dimensions of your innovation experience</p>
+              <div className="grid grid-cols-2 gap-2">
+                {[
+                  { icon: "👥", label: "Human desirability", sub: "Google NBU", q: "What do people need?" },
+                  { icon: "↗", label: "Commercial viability", sub: "Ceeya", q: "Can this become a business?" },
+                  { icon: "⬡", label: "Technological possibility", sub: "Google AI Labs", q: "What is newly possible?" },
+                  { icon: "📊", label: "Real-world value", sub: "SAP FDE", q: "Does it deliver meaningful outcomes?" },
+                ].map((d) => (
+                  <div key={d.label} className="border border-[#1a2235]/10 rounded-lg p-3 bg-white/60">
+                    <span className="text-[16px] block mb-1">{d.icon}</span>
+                    <p className="text-[12px] font-semibold text-[#1a2235] leading-tight">{d.label}</p>
+                    <p className="text-[11px] text-[#1a2235]/40 mt-0.5">{d.sub}</p>
+                    <p className="text-[11px] text-[#1a2235]/55 mt-1">{d.q}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
             {/* Social links */}
             <div className="flex items-center gap-4 mt-4">
               <a href="https://www.linkedin.com/in/leedavid/" target="_blank" rel="noopener noreferrer" className="text-xs text-[#1a2235]/35 hover:text-[#1a2235] transition-colors">LinkedIn</a>
