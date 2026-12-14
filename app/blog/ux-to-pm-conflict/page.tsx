@@ -4,6 +4,9 @@ import { Suspense, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import InterviewDrawer, { type QA } from "@/components/InterviewDrawer";
+import { timeAgo } from "@/lib/timeAgo";
+
+const POST_DATE = "2026-09-15";
 
 const questions: QA[] = [
   { q: "You went from UX to PM — what was the trigger?", a: "" },
@@ -42,7 +45,7 @@ function BlogPostContent() {
         </div>
 
         {/* Eyebrow */}
-        <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, marginBottom: "16px" }}>Blog · Sep 2026</p>
+        <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, marginBottom: "16px" }}>Blog · {timeAgo(POST_DATE)}</p>
 
         {/* Title */}
         <h1 style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(32px, 5vw, 54px)", lineHeight: 1.08, letterSpacing: "-0.045em", color: "#20211e", marginBottom: "20px" }}>
@@ -114,7 +117,7 @@ function BlogPostContent() {
 
         </div>
 
-        <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#a09f98", marginTop: "40px" }}>Blog · Sep 2026 · David Lee</p>
+        <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#a09f98", marginTop: "40px" }}>Blog · {timeAgo(POST_DATE)} · David Lee</p>
 
       </div>
     </main>

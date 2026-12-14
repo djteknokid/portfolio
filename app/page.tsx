@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import { timeAgo } from "@/lib/timeAgo";
 
 const tags = ["All", "Blog", "Past Projects", "Side Projects", "Creatives"];
 
@@ -16,8 +17,16 @@ type Entry = {
 
 const entries: Entry[] = [
   {
+    title: "If AI Automates All My Household Chores, Will I Become a Less Valuable Father?",
+    date: "2026-12-14",
+    tag: "Blog",
+    description: "A question about fatherhood that reframes how we should think about AI and work. Automate the tasks. Elevate the humans.",
+    href: "/blog/ai-father-automation",
+    body: "",
+  },
+  {
     title: "Why Human Evaluation Can Become a Bottleneck for Enterprise AI Adoption",
-    date: "Dec 2026",
+    date: "2026-12-10",
     tag: "Blog",
     description: "We introduce AI agents to reduce human workload. But the people we're trying to free from work are often the only ones qualified to evaluate the AI.",
     href: "/blog/hitl-evaluation-cost",
@@ -25,7 +34,7 @@ const entries: Entry[] = [
   },
   {
     title: "From SaaSpocalypse to Recovery: What Happened to the Vibe Coding Revolution?",
-    date: "Dec 2026",
+    date: "2026-12-07",
     tag: "Blog",
     description: "Lessons from building enterprise AI agents as an FDE Product Manager at SAP. Building is easy. Figuring out why and what to build is harder.",
     href: "/blog/saaspocalypse-recovery",
@@ -33,7 +42,7 @@ const entries: Entry[] = [
   },
   {
     title: "Lessons from Building Enterprise AI for Fortune 500 Companies",
-    date: "Dec 2026",
+    date: "2026-12-01",
     tag: "Blog",
     description: "Why AI transformations fail — and how to get them right. The obstacle isn't the technology. It's the data.",
     href: "/blog/enterprise-ai-transformation",
@@ -41,7 +50,7 @@ const entries: Entry[] = [
   },
   {
     title: "I Went From UX to PM. Now I See Where the Conflict Begins.",
-    date: "Sep 2026",
+    date: "2026-09-15",
     tag: "Blog",
     description: "It comes down to 3 things — and #1 is that no one is clear about what UX owns vs. what Product owns.",
     href: "/blog/ux-to-pm-conflict",
@@ -49,7 +58,7 @@ const entries: Entry[] = [
   },
   {
     title: "From UX to PM: what I had to unlearn",
-    date: "Aug 2026",
+    date: "2026-08-01",
     tag: "Blog",
     description: "Shipping is not a design problem. It took me two years to really believe that.",
     href: "#",
@@ -129,7 +138,7 @@ Outcome: measurable time savings for end users, and a new commercial model for S
   },
   {
     title: "This site",
-    date: "Sep 2026",
+    date: "2026-09-01",
     tag: "Side Projects",
     description: "A personal space built with Next.js. Slowly becoming something.",
     href: "#",
@@ -163,6 +172,7 @@ const tagColors: Record<string, string> = {
 };
 
 const blogHero: Record<string, string> = {
+  "/blog/ai-father-automation": "/blog-ai-father-hero.png",
   "/blog/hitl-evaluation-cost": "/blog-hitl-evaluation-hero.png",
   "/blog/saaspocalypse-recovery": "/blog-saaspocalypse-hero.png",
   "/blog/enterprise-ai-transformation": "/blog-enterprise-ai-hero.png",
@@ -461,25 +471,25 @@ export default function Home() {
                 {/* LEFT COL — Hero article */}
                 <div style={{ borderRight: "1px solid #d8d7d0", paddingRight: "48px" }}>
                   <button
-                    onClick={() => openEntry(entries.find(e => e.href === "/blog/hitl-evaluation-cost")!)}
+                    onClick={() => openEntry(entries.find(e => e.href === "/blog/ai-father-automation")!)}
                     className="group w-full text-left cursor-pointer"
                     style={{ display: "block", padding: "40px 0" }}
                   >
-                    <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "16px" }}>Blog · Dec 2026</p>
+                    <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "16px" }}>Blog · {timeAgo("2026-12-14")}</p>
                     <div style={{ marginBottom: "24px", overflow: "hidden" }}>
                       <Image
-                        src="/blog-hitl-evaluation-hero.png"
-                        alt="The Hidden Cost of Human-in-the-Loop"
+                        src="/blog-ai-father-hero.png"
+                        alt="If AI Automates All My Household Chores, Will I Become a Less Valuable Father?"
                         width={1270}
                         height={952}
                         style={{ width: "100%", height: "auto", display: "block" }}
                       />
                     </div>
                     <h2 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(22px, 3vw, 36px)", lineHeight: 1.08, letterSpacing: "-0.045em", color: "#20211e", marginBottom: "16px" }}>
-                      Why Human Evaluation Can Become a Bottleneck for Enterprise AI Adoption
+                      If AI Automates All My Household Chores, Will I Become a Less Valuable Father?
                     </h2>
                     <p style={{ fontFamily: "var(--font-inter)", fontSize: "14px", lineHeight: 1.6, color: "#66675f", marginBottom: "20px" }}>
-                      We introduce AI agents to reduce human workload. But the people we&apos;re trying to free from work are often the only ones qualified to evaluate the AI.
+                      A question about fatherhood that reframes how we should think about AI and work. Automate the tasks. Elevate the humans.
                     </p>
                     <p style={{ fontFamily: "var(--font-inter)", fontSize: "12px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a09f98" }}>Read →</p>
                   </button>
@@ -501,7 +511,7 @@ export default function Home() {
                             <Image src={blogHero[e.href]} alt="" width={400} height={400} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} className="group-hover:opacity-80 transition-opacity" />
                           )}
                         </div>
-                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "10px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "4px" }}>{e.date}</p>
+                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "10px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "4px" }}>{timeAgo(e.date)}</p>
                         <p className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "13px", lineHeight: 1.3, letterSpacing: "-0.02em", color: "#20211e" }}>{e.title}</p>
                       </button>
                     ))}
@@ -696,7 +706,7 @@ export default function Home() {
                           <Image src={blogHero[e.href]} alt="" width={400} height={600} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} className="group-hover:opacity-80 transition-opacity" />
                         )}
                       </div>
-                      <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "8px" }}>{e.date}</p>
+                      <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "8px" }}>{timeAgo(e.date)}</p>
                       <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(16px, 2vw, 20px)", lineHeight: 1.2, letterSpacing: "-0.03em", color: "#20211e", marginBottom: "8px" }}>{e.title}</h3>
                       <p style={{ fontFamily: "var(--font-inter)", fontSize: "13px", lineHeight: 1.6, color: "#66675f" }}>{e.description}</p>
                     </button>
@@ -724,7 +734,7 @@ export default function Home() {
                         <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
                           {logo && <Image src={logo} alt="" width={20} height={20} style={{ width: "20px", height: "20px", objectFit: "contain" }} />}
                           {mono && <span style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontSize: "11px", fontWeight: 700, color: mono.color }}>{mono.text}</span>}
-                          <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98" }}>{e.date}</p>
+                          <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98" }}>{timeAgo(e.date)}</p>
                         </div>
                         <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(18px, 2.5vw, 24px)", lineHeight: 1.2, letterSpacing: "-0.03em", color: "#20211e", marginBottom: "8px" }}>
                           {e.title}
@@ -764,7 +774,7 @@ export default function Home() {
                 <span className={`text-xs font-medium px-2 py-0.5 rounded-full ${tagColors[selected.tag]}`}>
                   {selected.tag}
                 </span>
-                <span className="text-xs text-[#1a2235]/30">{selected.date}</span>
+                <span className="text-xs text-[#1a2235]/30">{timeAgo(selected.date)}</span>
               </div>
 
               {/* Title */}
