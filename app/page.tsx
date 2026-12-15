@@ -554,7 +554,7 @@ export default function Home() {
                 {/* RIGHT COL — latest writing cards */}
                 <div style={{ paddingLeft: "48px" }}>
                   <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, padding: "40px 0 16px" }}>Latest writing</p>
-                  <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "16px" }}>
+                  <div className="grid grid-cols-2 2xl:grid-cols-3 gap-4">
                     {entries.filter(e => e.tag === "Blog").map((e) => (
                       <button
                         key={e.title}
@@ -567,8 +567,8 @@ export default function Home() {
                             <Image src={blogHero[e.href]} alt="" width={400} height={400} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} className="group-hover:opacity-80 transition-opacity" />
                           )}
                         </div>
-                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "10px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "4px" }}>{timeAgo(e.date)}</p>
-                        <p className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "13px", lineHeight: 1.3, letterSpacing: "-0.02em", color: "#20211e" }}>{e.title}</p>
+                        <p style={{ fontFamily: "var(--font-inter)", fontSize: "10px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#a09f98", marginBottom: "6px" }}>{timeAgo(e.date)}</p>
+                        <p className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "15px", lineHeight: 1.3, letterSpacing: "-0.02em", color: "#20211e" }}>{e.title}</p>
                       </button>
                     ))}
                   </div>
