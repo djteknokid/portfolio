@@ -820,21 +820,27 @@ export default function Home() {
                       };
                       const hrefKey = e.href === "#" ? `#${e.title.toLowerCase().replace(/\s+/g, "")}` : e.href;
                       const meta = appMeta[hrefKey] ?? appMeta[e.href] ?? { stack: "", status: "In development", color: "#1a2235" };
+                      const hasLink = e.href && e.href !== "#";
                       return (
-                        <button
+                        <div
                           key={e.title}
-                          onClick={() => openEntry(e)}
-                          className="group text-left cursor-pointer"
                           style={{ padding: "32px", background: "white", display: "flex", flexDirection: "column", gap: "12px" }}
                         >
                           <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                             <span style={{ fontFamily: "var(--font-inter)", fontSize: "10px", letterSpacing: "0.14em", textTransform: "uppercase", color: meta.color === "#52634b" ? "#52634b" : "#a09f98", fontWeight: 600, background: meta.color === "#52634b" ? "#eef1ec" : "#f0f1f3", padding: "3px 8px", borderRadius: "2px" }}>{meta.status}</span>
                             <span style={{ fontFamily: "var(--font-inter)", fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a09f98" }}>{timeAgo(e.date)}</span>
                           </div>
-                          <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(20px, 2.5vw, 28px)", lineHeight: 1.1, letterSpacing: "-0.03em", color: "#20211e" }}>{e.title}</h3>
+                          <h3 style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(20px, 2.5vw, 28px)", lineHeight: 1.1, letterSpacing: "-0.03em", color: "#20211e" }}>{e.title}</h3>
                           <p style={{ fontFamily: "var(--font-inter)", fontSize: "13px", lineHeight: 1.6, color: "#66675f", flex: 1 }}>{e.description}</p>
-                          <p style={{ fontFamily: "var(--font-inter)", fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a09f98" }}>{meta.stack}</p>
-                        </button>
+                          <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginTop: "4px" }}>
+                            <p style={{ fontFamily: "var(--font-inter)", fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a09f98" }}>{meta.stack}</p>
+                            {hasLink && (
+                              <button onClick={() => openEntry(e)} style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#20211e", border: "1px solid #d8d7d0", padding: "5px 12px", cursor: "pointer", background: "transparent" }} className="hover:opacity-60 transition-opacity">
+                                Open →
+                              </button>
+                            )}
+                          </div>
+                        </div>
                       );
                     })}
                   </div>
