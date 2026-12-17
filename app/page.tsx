@@ -812,8 +812,8 @@ export default function Home() {
                   <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, marginBottom: "32px" }}>My Apps · Things I&apos;ve built for myself</p>
                   <div style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: "2px" }}>
                     {filtered.map((e) => {
-                      const appMeta: Record<string, { stack: string; status: string; color: string }> = {
-                        "#videotools":    { stack: "React · Vite · Express",  status: "Run locally",    color: "#1a2235" },
+                      const appMeta: Record<string, { stack: string; status: string; color: string; launchUrl?: string }> = {
+                        "#videotools":    { stack: "React · Vite · Express",  status: "Run locally",    color: "#1a2235", launchUrl: "http://localhost:5173" },
                         "#iqpacks":       { stack: "SwiftUI · iOS",           status: "In development", color: "#1a2235" },
                         "#basketball":    { stack: "Next.js · AI",            status: "In development", color: "#1a2235" },
                         "#summer2026":    { stack: "Vite · React",            status: "Live",           color: "#52634b" },
@@ -838,6 +838,11 @@ export default function Home() {
                               <button onClick={() => openEntry(e)} style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#20211e", border: "1px solid #d8d7d0", padding: "5px 12px", cursor: "pointer", background: "transparent" }} className="hover:opacity-60 transition-opacity">
                                 Open →
                               </button>
+                            )}
+                            {!hasLink && meta.launchUrl && (
+                              <a href={meta.launchUrl} target="_blank" rel="noopener noreferrer" style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#20211e", border: "1px solid #d8d7d0", padding: "5px 12px", textDecoration: "none" }} className="hover:opacity-60 transition-opacity">
+                                Launch →
+                              </a>
                             )}
                           </div>
                         </div>
