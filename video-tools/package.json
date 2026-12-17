@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "dev": "concurrently --names \"server,client\" --prefix-colors \"red,cyan\" \"node server/index.js\" \"npm run dev --prefix client\""
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.5"
+  }
+}

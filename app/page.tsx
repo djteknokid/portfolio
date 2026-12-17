@@ -157,6 +157,38 @@ The idea: one feed, everything in one place, filtered by tag. No separate sectio
 Started as a blank page. Still figuring out what it wants to be.`,
   },
   {
+    title: "Video Tools",
+    date: "2026-11-01",
+    tag: "My Apps",
+    description: "Three tools in one: YouTube downloader, local video clipper with in/out markers, and a multi-file merge exporter.",
+    href: "/video-tools",
+    body: "",
+  },
+  {
+    title: "IQPacks",
+    date: "2026-10-01",
+    tag: "My Apps",
+    description: "An iOS flashcard app for kids — AI-generated learning packs on topics they actually care about. Built with SwiftUI.",
+    href: "#",
+    body: "",
+  },
+  {
+    title: "AI Basketball Coach",
+    date: "2026-08-01",
+    tag: "My Apps",
+    description: "An AI coaching assistant for youth basketball — roster management, practice planning, and game tracking.",
+    href: "#",
+    body: "",
+  },
+  {
+    title: "Summer 2026",
+    date: "2026-06-01",
+    tag: "My Apps",
+    description: "A travel site for a summer trip through Japan and a Pacific cruise. Built as a live itinerary with weather and city guides.",
+    href: "#",
+    body: "",
+  },
+  {
     title: "The Future of Design — Figma → Vibe Coding → Agentic Engineering",
     date: "May 2026 · Seoul",
     tag: "Publications",
@@ -506,6 +538,13 @@ export default function Home() {
               Blog
             </button>
             <button
+              onClick={() => { setActive("My Apps"); setView("home"); setSelected(null); setIframeSrc(null); setLeftOpen(false); }}
+              className={`text-[13px] transition-colors cursor-pointer pb-0.5 ${active === "My Apps" ? "text-[#1a2235] border-b-2 border-[#1a2235] font-medium" : "text-[#1a2235]/40 hover:text-[#1a2235]/70"}`}
+              style={{ fontFamily: "var(--font-inter)" }}
+            >
+              My Apps
+            </button>
+            <button
               onClick={() => { setActive(null); setView("about"); setSelected(null); setIframeSrc(null); setLeftOpen(true); }}
               className={`text-[13px] transition-colors cursor-pointer pb-0.5 ${view === "about" ? "text-[#1a2235] border-b-2 border-[#1a2235] font-medium" : "text-[#1a2235]/40 hover:text-[#1a2235]/70"}`}
               style={{ fontFamily: "var(--font-inter)" }}
@@ -767,6 +806,38 @@ export default function Home() {
                       <p style={{ fontFamily: "var(--font-inter)", fontSize: "13px", lineHeight: 1.6, color: "#66675f" }}>{e.description}</p>
                     </button>
                   ))}
+                </div>
+              ) : active === "My Apps" ? (
+                <div>
+                  <p style={{ fontFamily: "var(--font-inter)", fontSize: "11px", letterSpacing: "0.19em", textTransform: "uppercase", color: "#66675f", fontWeight: 600, marginBottom: "32px" }}>My Apps · Things I&apos;ve built for myself</p>
+                  <div style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: "2px" }}>
+                    {filtered.map((e) => {
+                      const appMeta: Record<string, { stack: string; status: string; color: string }> = {
+                        "/video-tools":   { stack: "React · Vite · Express",  status: "Local",          color: "#1a2235" },
+                        "#iqpacks":       { stack: "SwiftUI · iOS",           status: "In development", color: "#1a2235" },
+                        "#basketball":    { stack: "Next.js · AI",            status: "In development", color: "#1a2235" },
+                        "#summer2026":    { stack: "Vite · React",            status: "Live",           color: "#52634b" },
+                      };
+                      const hrefKey = e.href === "#" ? `#${e.title.toLowerCase().replace(/\s+/g, "")}` : e.href;
+                      const meta = appMeta[hrefKey] ?? appMeta[e.href] ?? { stack: "", status: "In development", color: "#1a2235" };
+                      return (
+                        <button
+                          key={e.title}
+                          onClick={() => openEntry(e)}
+                          className="group text-left cursor-pointer"
+                          style={{ padding: "32px", background: "white", display: "flex", flexDirection: "column", gap: "12px" }}
+                        >
+                          <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+                            <span style={{ fontFamily: "var(--font-inter)", fontSize: "10px", letterSpacing: "0.14em", textTransform: "uppercase", color: meta.color === "#52634b" ? "#52634b" : "#a09f98", fontWeight: 600, background: meta.color === "#52634b" ? "#eef1ec" : "#f0f1f3", padding: "3px 8px", borderRadius: "2px" }}>{meta.status}</span>
+                            <span style={{ fontFamily: "var(--font-inter)", fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a09f98" }}>{timeAgo(e.date)}</span>
+                          </div>
+                          <h3 className="group-hover:opacity-50 transition-opacity" style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontWeight: 400, fontSize: "clamp(20px, 2.5vw, 28px)", lineHeight: 1.1, letterSpacing: "-0.03em", color: "#20211e" }}>{e.title}</h3>
+                          <p style={{ fontFamily: "var(--font-inter)", fontSize: "13px", lineHeight: 1.6, color: "#66675f", flex: 1 }}>{e.description}</p>
+                          <p style={{ fontFamily: "var(--font-inter)", fontSize: "10px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#a09f98" }}>{meta.stack}</p>
+                        </button>
+                      );
+                    })}
+                  </div>
                 </div>
               ) : (
                 <div>
