@@ -161,7 +161,7 @@ Started as a blank page. Still figuring out what it wants to be.`,
     date: "2026-11-01",
     tag: "My Apps",
     description: "Three tools in one: YouTube downloader, local video clipper with in/out markers, and a multi-file merge exporter.",
-    href: "/video-tools",
+    href: "#",
     body: "",
   },
   {
@@ -813,7 +813,7 @@ export default function Home() {
                   <div style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: "2px" }}>
                     {filtered.map((e) => {
                       const appMeta: Record<string, { stack: string; status: string; color: string }> = {
-                        "/video-tools":   { stack: "React · Vite · Express",  status: "Local",          color: "#1a2235" },
+                        "#videotools":    { stack: "React · Vite · Express",  status: "Run locally",    color: "#1a2235" },
                         "#iqpacks":       { stack: "SwiftUI · iOS",           status: "In development", color: "#1a2235" },
                         "#basketball":    { stack: "Next.js · AI",            status: "In development", color: "#1a2235" },
                         "#summer2026":    { stack: "Vite · React",            status: "Live",           color: "#52634b" },
