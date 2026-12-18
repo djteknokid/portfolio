@@ -12,6 +12,9 @@ function formatSecs(s) {
   return `${m}:${String(sec).padStart(2, '0')}.${ms}`
 }
 
+// Pending clip: inPoint set but outPoint not yet — shown as work-in-progress on timeline
+// Committed clips: both points confirmed, stored in clips[]
+
 export default function SpotExporter() {
   const [fileObj, setFileObj] = useState(null)
   const [fileName, setFileName] = useState('')
@@ -40,6 +43,7 @@ export default function SpotExporter() {
   const videoRef = useRef(null)
   const timelineRef = useRef(null)
   const panDrag = useRef(null)
+  const markerDrag = useRef(null) // { type: 'in'|'out'|'clip-start'|'clip-end', clipId? }
 
   const visibleDuration = duration / zoom
   const clampPan = useCallback((offset) => {
@@ -55,8 +59,8 @@ export default function SpotExporter() {
   const xToSec = useCallback((x) => {
     if (!timelineRef.current || !duration) return 0
     const w = timelineRef.current.clientWidth
-    return panOffset + (x / w) * visibleDuration
-  }, [panOffset, visibleDuration])
+    return Math.max(0, Math.min(duration, panOffset + (x / w) * visibleDuration))
+  }, [panOffset, visibleDuration, duration])
 
   useEffect(() => {
     if (!playing) return
@@ -110,44 +114,65 @@ export default function SpotExporter() {
 
   function seekTo(sec) {
     if (!videoRef.current) return
-    videoRef.current.currentTime = Math.max(0, Math.min(duration, sec))
-    setCurrentTime(videoRef.current.currentTime)
+    const clamped = Math.max(0, Math.min(duration, sec))
+    videoRef.current.currentTime = clamped
+    setCurrentTime(clamped)
   }
 
   function setIn() {
-    setInPoint(currentTime)
-    if (outPoint !== null && currentTime >= outPoint) setOutPoint(null)
+    const t = currentTime
+    setInPoint(t)
+    if (outPoint !== null && t >= outPoint) setOutPoint(null)
+    // If outPoint already set and valid, auto-commit
+    if (outPoint !== null && t < outPoint) {
+      commitClip(t, outPoint)
+      setInPoint(null)
+      setOutPoint(null)
+    }
   }
 
   function setOut() {
-    setOutPoint(currentTime)
-    if (inPoint !== null && currentTime <= inPoint) setInPoint(null)
+    const t = currentTime
+    setOutPoint(t)
+    if (inPoint !== null && t <= inPoint) setInPoint(null)
+    // If inPoint already set and valid, auto-commit
+    if (inPoint !== null && t > inPoint) {
+      commitClip(inPoint, t)
+      setInPoint(null)
+      setOutPoint(null)
+    }
   }
 
-  function addClip() {
-    if (inPoint == null || outPoint == null || inPoint >= outPoint) return
-    setClips(prev => [...prev, { id: Date.now(), label: `Clip ${prev.length + 1}`, start: inPoint, end: outPoint }])
-    setInPoint(null)
-    setOutPoint(null)
+  function commitClip(start, end) {
+    if (start >= end) return
+    setClips(prev => [...prev, { id: Date.now(), start, end }])
   }
 
   function removeClip(id) { setClips(prev => prev.filter(c => c.id !== id)) }
-  function updateClipLabel(id, label) { setClips(prev => prev.map(c => c.id === id ? { ...c, label } : c)) }
 
-  useEffect(() => {
-    function onKey(e) {
-      if (e.target.tagName === 'INPUT') return
-      if (e.key === 'Escape') { setMaximized(false); return }
-      if (e.key === 'i' || e.key === 'I') setIn()
-      if (e.key === 'o' || e.key === 'O') setOut()
-      if (e.key === ' ') { e.preventDefault(); togglePlay() }
-      if (e.key === 'ArrowLeft') seekTo(currentTime - 5)
-      if (e.key === 'ArrowRight') seekTo(currentTime + 5)
-      if (e.key === 'Enter') addClip()
+  // ── Marker drag ────────────────────────────────────────────────────────────
+
+  const MARKER_HIT = 10 // px either side counts as a hit
+
+  function getMarkerAtX(x) {
+    // Check in/out pending markers first
+    if (inPoint != null) {
+      const ix = secToX(inPoint)
+      if (Math.abs(x - ix) <= MARKER_HIT) return { type: 'in' }
     }
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
-  }, [currentTime, inPoint, outPoint, duration])
+    if (outPoint != null) {
+      const ox = secToX(outPoint)
+      if (Math.abs(x - ox) <= MARKER_HIT) return { type: 'out' }
+    }
+    // Check committed clip edges
+    for (const clip of clips) {
+      const x1 = secToX(clip.start)
+      const x2 = secToX(clip.end)
+      if (Math.abs(x - x2) <= MARKER_HIT) return { type: 'clip-end', clipId: clip.id }
+      if (Math.abs(x - x1) <= MARKER_HIT) return { type: 'clip-start', clipId: clip.id }
+    }
+    return null
+  }
 
   function onTimelineWheel(e) {
     e.preventDefault()
@@ -164,9 +189,51 @@ export default function SpotExporter() {
 
   function onTimelineMouseDown(e) {
     if (e.button !== 0) return
+    const rect = timelineRef.current.getBoundingClientRect()
+    const x = e.clientX - rect.left
+    const hit = getMarkerAtX(x)
+
+    if (hit) {
+      // Start marker drag
+      e.stopPropagation()
+      markerDrag.current = hit
+      if (videoRef.current) videoRef.current.pause()
+
+      function onMove(ev) {
+        const mx = ev.clientX - rect.left
+        const sec = xToSec(mx)
+        seekTo(sec)
+        const d = markerDrag.current
+        if (d.type === 'in') {
+          setInPoint(sec)
+        } else if (d.type === 'out') {
+          setOutPoint(sec)
+        } else if (d.type === 'clip-start') {
+          setClips(prev => prev.map(c => c.id === d.clipId
+            ? { ...c, start: Math.min(sec, c.end - 0.1) }
+            : c))
+        } else if (d.type === 'clip-end') {
+          setClips(prev => prev.map(c => c.id === d.clipId
+            ? { ...c, end: Math.max(sec, c.start + 0.1) }
+            : c))
+        }
+      }
+
+      function onUp() {
+        markerDrag.current = null
+        window.removeEventListener('mousemove', onMove)
+        window.removeEventListener('mouseup', onUp)
+      }
+      window.addEventListener('mousemove', onMove)
+      window.addEventListener('mouseup', onUp)
+      return
+    }
+
+    // Pan drag
     const startX = e.clientX
     const startPan = panOffset
     panDrag.current = { startX, startPan }
+
     function onMove(ev) {
       if (!panDrag.current || !timelineRef.current) return
       const dx = ev.clientX - panDrag.current.startX
@@ -184,10 +251,19 @@ export default function SpotExporter() {
   }
 
   function onTimelineClick(e) {
-    if (panDrag.current) return
+    if (panDrag.current || markerDrag.current) return
     const rect = timelineRef.current.getBoundingClientRect()
     const x = e.clientX - rect.left
+    if (getMarkerAtX(x)) return // don't seek when clicking a marker
     seekTo(xToSec(x))
+  }
+
+  function onTimelineMouseMove(e) {
+    if (!timelineRef.current) return
+    const rect = timelineRef.current.getBoundingClientRect()
+    const x = e.clientX - rect.left
+    const hit = getMarkerAtX(x)
+    timelineRef.current.style.cursor = hit ? 'ew-resize' : 'crosshair'
   }
 
   function buildTicks() {
@@ -200,6 +276,20 @@ export default function SpotExporter() {
     for (let t = start; t <= panOffset + visibleDuration; t += interval) ticks.push(t)
     return ticks.map(t => ({ t, x: secToX(t), label: formatSecs(t) }))
   }
+
+  useEffect(() => {
+    function onKey(e) {
+      if (e.target.tagName === 'INPUT') return
+      if (e.key === 'Escape') { setMaximized(false); return }
+      if (e.key === 'i' || e.key === 'I') setIn()
+      if (e.key === 'o' || e.key === 'O') setOut()
+      if (e.key === ' ') { e.preventDefault(); togglePlay() }
+      if (e.key === 'ArrowLeft') seekTo(currentTime - 5)
+      if (e.key === 'ArrowRight') seekTo(currentTime + 5)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [currentTime, inPoint, outPoint, duration])
 
   async function pickFolder() {
     try {
@@ -320,7 +410,6 @@ export default function SpotExporter() {
   const playheadX = secToX(currentTime)
   const inX = inPoint != null ? secToX(inPoint) : null
   const outX = outPoint != null ? secToX(outPoint) : null
-  const canAddClip = inPoint != null && outPoint != null && inPoint < outPoint
   const busy = exporting || exportingOne
 
   if (!fileObj) {
@@ -395,9 +484,6 @@ export default function SpotExporter() {
           <button className={`marker-btn${outPoint != null ? ' set' : ''}`} onClick={setOut} title="Set End point (O)">
             {outPoint != null ? formatSecs(outPoint) : 'End'} ]
           </button>
-          <button className="btn-primary marker-add" disabled={!canAddClip} onClick={addClip} title="Add clip (Enter)">
-            + Add clip
-          </button>
         </div>
 
         <div
@@ -406,16 +492,22 @@ export default function SpotExporter() {
           onWheel={onTimelineWheel}
           onMouseDown={onTimelineMouseDown}
           onClick={onTimelineClick}
+          onMouseMove={onTimelineMouseMove}
         >
           {clips.map(clip => {
             const x1 = secToX(clip.start)
             const x2 = secToX(clip.end)
             if (x2 < 0 || x1 > (timelineRef.current?.clientWidth || 0)) return null
-            return <div key={clip.id} className="tl-clip" style={{ left: x1, width: Math.max(2, x2 - x1) }} title={clip.label} />
+            return (
+              <div key={clip.id} className="tl-clip" style={{ left: x1, width: Math.max(2, x2 - x1) }}>
+                <div className="tl-clip-handle tl-clip-handle-start" />
+                <div className="tl-clip-handle tl-clip-handle-end" />
+              </div>
+            )
           })}
           {inX != null && outX != null && inX < outX && <div className="tl-selection" style={{ left: inX, width: outX - inX }} />}
-          {inX != null && <div className="tl-marker tl-in" style={{ left: inX }}><div className="tl-marker-line" /><div className="tl-marker-flag in-flag">I</div></div>}
-          {outX != null && <div className="tl-marker tl-out" style={{ left: outX }}><div className="tl-marker-line" /><div className="tl-marker-flag out-flag">O</div></div>}
+          {inX != null && <div className="tl-marker tl-in" style={{ left: inX }}><div className="tl-marker-line" /><div className="tl-marker-flag">[</div></div>}
+          {outX != null && <div className="tl-marker tl-out" style={{ left: outX }}><div className="tl-marker-line" /><div className="tl-marker-flag">]</div></div>}
           {ticks.map(({ t, x, label }) => (
             <div key={t} className="tl-tick" style={{ left: x }}>
               <div className="tl-tick-line" />
@@ -429,13 +521,13 @@ export default function SpotExporter() {
         </div>
 
         <div className="tl-hint">
-          Scroll to zoom · Drag to pan · <kbd>I</kbd> set start · <kbd>O</kbd> set end · <kbd>Space</kbd> play · <kbd>Enter</kbd> add clip
+          Scroll to zoom · Drag to pan · <kbd>I</kbd> set start · <kbd>O</kbd> set end · drag markers to refine
         </div>
 
         {clips.length > 0 && (
           <div className="clip-list">
             <div className="clip-list-header">
-              <span className="clip-list-title">{clips.length} clip{clips.length !== 1 ? 's' : ''}</span>
+              <span className="clip-list-title">{clips.length} clip{clips.length !== 1 ? 's' : ''} queued</span>
               {busy && ffmpegStatus
                 ? <span className="export-dir">{ffmpegStatus}{ffmpegProgress > 0 && ffmpegProgress < 100 ? ` ${ffmpegProgress}%` : ''}</span>
                 : dirHandle
