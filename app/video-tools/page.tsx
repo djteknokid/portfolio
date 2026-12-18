@@ -6,21 +6,35 @@ import "./video-tools.css";
 
 const SpotExporter = dynamic(() => import("./SpotExporter"), { ssr: false });
 const MergeExporter = dynamic(() => import("./MergeExporter"), { ssr: false });
+const VideoDownloader = dynamic(() => import("./VideoDownloader"), { ssr: false });
 
 const TOOLS = [
   {
+    id: "download",
+    name: "Download Video",
+    description: "Paste a YouTube or Google Drive link and download the footage.",
+    icon: "⬇",
+    component: VideoDownloader,
+    wide: false,
+    step: "Step 1",
+  },
+  {
     id: "local",
-    name: "Video Extractor",
-    description: "Load a local video, mark in/out points, export clips.",
+    name: "Extract Clips",
+    description: "Load a local video, mark in/out points, export your highlights.",
     icon: "✂",
     component: SpotExporter,
+    wide: true,
+    step: "Step 2",
   },
   {
     id: "merge",
     name: "Merge Videos",
-    description: "Add multiple video files, reorder them, merge into one.",
+    description: "Add multiple clips, reorder them, merge into one highlight reel.",
     icon: "⊕",
     component: MergeExporter,
+    wide: false,
+    step: "Step 3",
   },
 ];
 
@@ -32,8 +46,8 @@ export default function VideoToolsPage() {
   if (tool) {
     const ToolComponent = tool.component;
     return (
-      <div className={`app${tool.id === "local" ? " app-wide" : ""}`}>
-        <div className={`container${tool.id === "local" ? " container-wide" : ""}`}>
+      <div className={`app${tool.wide ? " app-wide" : ""}`}>
+        <div className={`container${tool.wide ? " container-wide" : ""}`}>
           <header>
             <div className="header-row">
               <div className="header-back-group">
@@ -54,8 +68,8 @@ export default function VideoToolsPage() {
     <div className="app">
       <div className="container">
         <header className="hub-header">
-          <h1 className="hub-title">Video Tools</h1>
-          <p className="hub-sub">Two tools. No accounts. No uploads. Runs in your browser.</p>
+          <h1 className="hub-title">Basketball Film Session</h1>
+          <p className="hub-sub">Download · Clip · Merge — everything in your browser, nothing uploaded.</p>
         </header>
         <div className="tool-grid">
           {TOOLS.map((t) => (
@@ -63,7 +77,7 @@ export default function VideoToolsPage() {
               <span className="tool-card-icon">{t.icon}</span>
               <span className="tool-card-name">{t.name}</span>
               <span className="tool-card-desc">{t.description}</span>
-              <span className="tool-card-arrow">→</span>
+              <span className="tool-card-step">{t.step}</span>
             </button>
           ))}
         </div>
