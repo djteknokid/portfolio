@@ -42,6 +42,7 @@ export default function SpotExporter() {
 
   const videoRef = useRef(null)
   const timelineRef = useRef(null)
+  const scrubberRef = useRef(null)
   const panDrag = useRef(null)
   const markerDrag = useRef(null) // { type: 'in'|'out'|'clip-start'|'clip-end', clipId? }
 
@@ -172,6 +173,22 @@ export default function SpotExporter() {
       if (Math.abs(x - x1) <= MARKER_HIT) return { type: 'clip-start', clipId: clip.id }
     }
     return null
+  }
+
+  function onScrubberMouseDown(e) {
+    if (e.button !== 0) return
+    e.preventDefault()
+    const rect = scrubberRef.current.getBoundingClientRect()
+    seekTo(xToSec(e.clientX - rect.left))
+    function onMove(ev) {
+      seekTo(xToSec(ev.clientX - rect.left))
+    }
+    function onUp() {
+      window.removeEventListener('mousemove', onMove)
+      window.removeEventListener('mouseup', onUp)
+    }
+    window.addEventListener('mousemove', onMove)
+    window.addEventListener('mouseup', onUp)
   }
 
   function onTimelineWheel(e) {
@@ -486,37 +503,47 @@ export default function SpotExporter() {
           </button>
         </div>
 
-        <div
-          className="timeline"
-          ref={timelineRef}
-          onWheel={onTimelineWheel}
-          onMouseDown={onTimelineMouseDown}
-          onClick={onTimelineClick}
-          onMouseMove={onTimelineMouseMove}
-        >
-          {clips.map(clip => {
-            const x1 = secToX(clip.start)
-            const x2 = secToX(clip.end)
-            if (x2 < 0 || x1 > (timelineRef.current?.clientWidth || 0)) return null
-            return (
-              <div key={clip.id} className="tl-clip" style={{ left: x1, width: Math.max(2, x2 - x1) }}>
-                <div className="tl-clip-handle tl-clip-handle-start" />
-                <div className="tl-clip-handle tl-clip-handle-end" />
+        <div className="timeline-wrapper">
+          <div
+            className="tl-scrubber"
+            ref={scrubberRef}
+            onMouseDown={onScrubberMouseDown}
+          >
+            <div className="tl-scrubber-line" style={{ left: playheadX }} />
+            <div className="tl-scrubber-head" style={{ left: playheadX }} />
+          </div>
+          <div
+            className="timeline"
+            ref={timelineRef}
+            onWheel={onTimelineWheel}
+            onMouseDown={onTimelineMouseDown}
+            onClick={onTimelineClick}
+            onMouseMove={onTimelineMouseMove}
+          >
+            {clips.map(clip => {
+              const x1 = secToX(clip.start)
+              const x2 = secToX(clip.end)
+              if (x2 < 0 || x1 > (timelineRef.current?.clientWidth || 0)) return null
+              return (
+                <div key={clip.id} className="tl-clip" style={{ left: x1, width: Math.max(2, x2 - x1) }}>
+                  <div className="tl-clip-handle tl-clip-handle-start" />
+                  <div className="tl-clip-handle tl-clip-handle-end" />
+                </div>
+              )
+            })}
+            {inX != null && outX != null && inX < outX && <div className="tl-selection" style={{ left: inX, width: outX - inX }} />}
+            {inX != null && <div className="tl-marker tl-in" style={{ left: inX }}><div className="tl-marker-line" /><div className="tl-marker-flag">[</div></div>}
+            {outX != null && <div className="tl-marker tl-out" style={{ left: outX }}><div className="tl-marker-line" /><div className="tl-marker-flag">]</div></div>}
+            {ticks.map(({ t, x, label }) => (
+              <div key={t} className="tl-tick" style={{ left: x }}>
+                <div className="tl-tick-line" />
+                <span className="tl-tick-label">{label}</span>
               </div>
-            )
-          })}
-          {inX != null && outX != null && inX < outX && <div className="tl-selection" style={{ left: inX, width: outX - inX }} />}
-          {inX != null && <div className="tl-marker tl-in" style={{ left: inX }}><div className="tl-marker-line" /><div className="tl-marker-flag">[</div></div>}
-          {outX != null && <div className="tl-marker tl-out" style={{ left: outX }}><div className="tl-marker-line" /><div className="tl-marker-flag">]</div></div>}
-          {ticks.map(({ t, x, label }) => (
-            <div key={t} className="tl-tick" style={{ left: x }}>
-              <div className="tl-tick-line" />
-              <span className="tl-tick-label">{label}</span>
+            ))}
+            <div className="tl-playhead" style={{ left: playheadX }}>
+              <div className="tl-playhead-head" />
+              <div className="tl-playhead-line" />
             </div>
-          ))}
-          <div className="tl-playhead" style={{ left: playheadX }}>
-            <div className="tl-playhead-head" />
-            <div className="tl-playhead-line" />
           </div>
         </div>
 
