@@ -30,6 +30,7 @@ export default function SpotExporter() {
   const [maximized, setMaximized] = useState(false)
   const [ffmpegProgress, setFfmpegProgress] = useState(0)
   const [ffmpegStatus, setFfmpegStatus] = useState('')
+  const [dirHandle, setDirHandle] = useState(null)
   const objectUrlRef = useRef(null)
   const [videoSrc, setVideoSrc] = useState(null)
 
@@ -200,8 +201,33 @@ export default function SpotExporter() {
     return ticks.map(t => ({ t, x: secToX(t), label: formatSecs(t) }))
   }
 
+  async function pickFolder() {
+    try {
+      const handle = await window.showDirectoryPicker({ mode: 'readwrite' })
+      setDirHandle(handle)
+      return handle
+    } catch {
+      return null
+    }
+  }
+
+  function todayString() {
+    return new Date().toISOString().slice(0, 10)
+  }
+
+  async function saveBlob(handle, filename, blob) {
+    const today = todayString()
+    const dateDir = await handle.getDirectoryHandle(today, { create: true })
+    const file = await dateDir.getFileHandle(filename, { create: true })
+    const writable = await file.createWritable()
+    await writable.write(blob)
+    await writable.close()
+  }
+
   async function exportAll() {
     if (!fileObj || clips.length === 0) return
+    const handle = dirHandle || await pickFolder()
+    if (!handle) return
     setExporting(true)
     setExportResults([])
     setFfmpegProgress(0)
@@ -211,6 +237,7 @@ export default function SpotExporter() {
       setFfmpegStatus('Writing file…')
       const inputName = 'input.mp4'
       await ff.writeFile(inputName, await fetchFile(fileObj))
+      const today = todayString()
       const results = []
       for (let i = 0; i < clips.length; i++) {
         const clip = clips[i]
@@ -225,14 +252,10 @@ export default function SpotExporter() {
         ])
         const data = await ff.readFile(outName)
         const blob = new Blob([data.buffer], { type: 'video/mp4' })
-        const url = URL.createObjectURL(blob)
-        const a = document.createElement('a')
-        a.href = url
-        a.download = `${clip.label || `clip-${i + 1}`}.mp4`
-        a.click()
-        URL.revokeObjectURL(url)
+        const filename = `${today}.clip${i + 1}.mp4`
+        await saveBlob(handle, filename, blob)
         await ff.deleteFile(outName)
-        results.push({ index: i, label: clip.label, ok: true })
+        results.push({ index: i, label: filename, ok: true })
         setExportResults([...results])
       }
       await ff.deleteFile(inputName)
@@ -247,6 +270,8 @@ export default function SpotExporter() {
 
   async function exportAsOne() {
     if (!fileObj || clips.length === 0) return
+    const handle = dirHandle || await pickFolder()
+    if (!handle) return
     setExportingOne(true)
     setFfmpegProgress(0)
     setFfmpegStatus('Loading ffmpeg…')
@@ -276,12 +301,8 @@ export default function SpotExporter() {
       await ff.exec(['-f', 'concat', '-safe', '0', '-i', 'list.txt', '-c', 'copy', 'output.mp4'])
       const data = await ff.readFile('output.mp4')
       const blob = new Blob([data.buffer], { type: 'video/mp4' })
-      const url = URL.createObjectURL(blob)
-      const a = document.createElement('a')
-      a.href = url
-      a.download = `${fileName || 'combined'}.mp4`
-      a.click()
-      URL.revokeObjectURL(url)
+      const filename = `${todayString()}.combined.mp4`
+      await saveBlob(handle, filename, blob)
       for (const n of segNames) await ff.deleteFile(n)
       await ff.deleteFile('list.txt')
       await ff.deleteFile('output.mp4')
@@ -416,16 +437,19 @@ export default function SpotExporter() {
           <div className="clip-list">
             <div className="clip-list-header">
               <span className="clip-list-title">{clips.length} clip{clips.length !== 1 ? 's' : ''}</span>
-              {busy && ffmpegStatus && (
-                <span className="export-dir">{ffmpegStatus}{ffmpegProgress > 0 && ffmpegProgress < 100 ? ` ${ffmpegProgress}%` : ''}</span>
-              )}
+              {busy && ffmpegStatus
+                ? <span className="export-dir">{ffmpegStatus}{ffmpegProgress > 0 && ffmpegProgress < 100 ? ` ${ffmpegProgress}%` : ''}</span>
+                : dirHandle
+                  ? <span className="export-dir">→ {dirHandle.name}/{todayString()}/</span>
+                  : <button className="btn-ghost btn-sm" onClick={pickFolder}>Choose folder…</button>
+              }
             </div>
             {clips.map((clip, idx) => {
               const result = exportResults.find(r => r.index === idx)
               return (
                 <div key={clip.id} className={`clip-row${result ? (result.ok ? ' exported' : ' export-err') : ''}`}>
                   <span className="clip-num">{idx + 1}</span>
-                  <input className="clip-label-input" value={clip.label} onChange={e => updateClipLabel(clip.id, e.target.value)} placeholder="Label…" />
+                  <span className="clip-label-input">{todayString()}.clip{idx + 1}.mp4</span>
                   <span className="clip-range">{formatSecs(clip.start)} → {formatSecs(clip.end)}</span>
                   <span className="clip-dur">{formatSecs(clip.end - clip.start)}</span>
                   {result && <span className="clip-status">{result.ok ? '✓' : '✗'}</span>}
