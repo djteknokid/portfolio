@@ -43,7 +43,7 @@ export default function VideoDownloader() {
       if (data.url) {
         const a = document.createElement("a");
         a.href = data.url;
-        a.download = data.filename || "download";
+        a.download = data.filename || "video.mp4";
         a.click();
         setDone(true);
       } else {
