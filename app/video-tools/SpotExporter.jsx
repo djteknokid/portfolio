@@ -359,20 +359,19 @@ export default function SpotExporter() {
           onPlay={() => setPlaying(true)}
           onRateChange={e => setPlaybackRate(e.target.playbackRate)}
         />
-        <div className="player-overlay">
-          <span className="player-filename">{fileName}</span>
-          <div className="player-overlay-right">
-            <button className="btn-ghost btn-sm" onClick={() => setMaximized(v => !v)} title={maximized ? 'Exit fullscreen' : 'Maximize'}>
-              {maximized ? '⤓' : '⤢'}
-            </button>
-            <button className="btn-ghost btn-sm" onClick={() => { setFileObj(null); setClips([]); setMaximized(false) }}>
-              Change file
-            </button>
-          </div>
-        </div>
       </div>
 
       <div className="controls-panel">
+        <div className="transport">
+          <span className="player-filename">{fileName}</span>
+          <div className="transport-spacer" />
+          <button className="btn-ghost btn-sm" onClick={() => setMaximized(v => !v)} title={maximized ? 'Exit fullscreen' : 'Maximize'}>
+            {maximized ? '⤓' : '⤢'}
+          </button>
+          <button className="btn-ghost btn-sm" onClick={() => { setFileObj(null); setClips([]); setMaximized(false) }}>
+            Change file
+          </button>
+        </div>
         <div className="transport">
           <button className="btn-ghost transport-btn" onClick={() => seekTo(currentTime - 5)} title="←5s">⟨⟨</button>
           <button className="btn-primary transport-btn transport-play" onClick={togglePlay}>

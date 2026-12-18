@@ -40,7 +40,14 @@ const ff = {
   load: () => send('load', {}),
   exec: (args) => send('exec', { args }),
   writeFile: async (path, data) => {
-    const buf = data instanceof Uint8Array ? data : new Uint8Array(await data.arrayBuffer())
+    let buf
+    if (data instanceof Uint8Array) {
+      buf = data
+    } else if (typeof data === 'string') {
+      buf = new TextEncoder().encode(data)
+    } else {
+      buf = new Uint8Array(await data.arrayBuffer())
+    }
     return send('writeFile', { path, data: buf }, [buf.buffer])
   },
   readFile: (path) => send('readFile', { path }),
