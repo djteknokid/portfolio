@@ -146,10 +146,11 @@ export default function SpotExporter() {
 
   function commitClip(start, end) {
     if (start >= end) return
-    setClips(prev => [...prev, { id: Date.now(), start, end }])
+    setClips(prev => [...prev, { id: Date.now(), name: '', start, end }])
   }
 
   function removeClip(id) { setClips(prev => prev.filter(c => c.id !== id)) }
+  function renameClip(id, name) { setClips(prev => prev.map(c => c.id === id ? { ...c, name } : c)) }
 
   // ── Marker drag ────────────────────────────────────────────────────────────
 
@@ -359,7 +360,9 @@ export default function SpotExporter() {
         ])
         const data = await ff.readFile(outName)
         const blob = new Blob([data.buffer], { type: 'video/mp4' })
-        const filename = `${today}.clip${i + 1}.mp4`
+        const filename = clip.name.trim()
+          ? clip.name.trim().replace(/\.mp4$/i, '') + '.mp4'
+          : `${today}.clip${i + 1}.mp4`
         await saveBlob(handle, filename, blob)
         await ff.deleteFile(outName)
         results.push({ index: i, label: filename, ok: true })
@@ -567,7 +570,12 @@ export default function SpotExporter() {
               return (
                 <div key={clip.id} className={`clip-row${result ? (result.ok ? ' exported' : ' export-err') : ''}`}>
                   <span className="clip-num">{idx + 1}</span>
-                  <span className="clip-label-input">{todayString()}.clip{idx + 1}.mp4</span>
+                  <input
+                    className="clip-label-input"
+                    value={clip.name}
+                    onChange={e => renameClip(clip.id, e.target.value)}
+                    placeholder={`${todayString()}.clip${idx + 1}.mp4`}
+                  />
                   <span className="clip-range">{formatSecs(clip.start)} → {formatSecs(clip.end)}</span>
                   <span className="clip-dur">{formatSecs(clip.end - clip.start)}</span>
                   {result && <span className="clip-status">{result.ok ? '✓' : '✗'}</span>}
