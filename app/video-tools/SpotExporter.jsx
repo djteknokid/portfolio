@@ -584,11 +584,11 @@ export default function SpotExporter() {
               )
             })}
             <div className="clip-actions">
-              <button className="btn-primary export-btn" disabled={busy || clips.length === 0} onClick={exportAll}>
-                {exporting ? ffmpegStatus || 'Exporting…' : `Export ${clips.length} clip${clips.length !== 1 ? 's' : ''}`}
-              </button>
-              <button className="btn-ghost export-btn" disabled={busy || clips.length === 0} onClick={exportAsOne}>
+              <button className="btn-primary export-btn" disabled={busy || clips.length === 0} onClick={exportAsOne}>
                 {exportingOne ? ffmpegStatus || 'Merging…' : 'Export as one clip'}
+              </button>
+              <button className="btn-ghost export-btn" disabled={busy || clips.length === 0} onClick={exportAll}>
+                {exporting ? ffmpegStatus || 'Exporting…' : `Export ${clips.length} clip${clips.length !== 1 ? 's' : ''} separately`}
               </button>
             </div>
           </div>

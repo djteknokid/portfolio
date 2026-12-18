@@ -47,6 +47,11 @@ header p {
 .btn-primary:hover:not(:disabled) { background: #cc0000; }
 .btn-primary:disabled { opacity: 0.4; cursor: not-allowed; }
 
+.export-btn.btn-primary {
+  background: #e85d00;
+}
+.export-btn.btn-primary:hover:not(:disabled) { background: #c44f00; }
+
 .error {
   background: #2a1010;
   border: 1px solid #661111;
