@@ -13,46 +13,32 @@ const QUALITY_OPTIONS = [
 export default function VideoDownloader() {
   const [url, setUrl] = useState("");
   const [selectedQuality, setSelectedQuality] = useState("1080");
-  const [loading, setLoading] = useState(false);
+  const [loading] = useState(false);  // kept for button disabled state during nav
   const [error, setError] = useState("");
   const [done, setDone] = useState(false);
 
   async function handleDownload(e) {
     e.preventDefault();
     if (!url.trim()) return;
-    setLoading(true);
     setError("");
     setDone(false);
 
     try {
       const isAudio = selectedQuality === "audio";
-      const res = await fetch("/api/ytdl/info", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          url,
-          videoQuality: isAudio ? "1080" : selectedQuality,
-          downloadMode: isAudio ? "audio" : "auto",
-          audioFormat: "mp3",
-        }),
+      const params = new URLSearchParams({
+        url,
+        quality: isAudio ? "1080" : selectedQuality,
+        mode: isAudio ? "audio" : "video",
       });
-
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error || "Failed to process URL");
-
-      if (data.url) {
-        const a = document.createElement("a");
-        a.href = data.url;
-        a.download = data.filename || "video.mp4";
-        a.click();
-        setDone(true);
-      } else {
-        throw new Error("No download URL returned");
-      }
+      const a = document.createElement("a");
+      a.href = `/api/ytdl/download?${params}`;
+      a.download = "";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setDone(true);
     } catch (err) {
       setError(err.message);
-    } finally {
-      setLoading(false);
     }
   }
 
@@ -101,7 +87,7 @@ export default function VideoDownloader() {
           className="btn-primary export-btn"
           style={{ marginTop: 4 }}
         >
-          {loading ? 'Processing…' : done ? '✓ Download started' : `Download ${selected?.label} ${selected?.sub}`}
+          {done ? '✓ Downloading to your folder' : `Download ${selected?.label} ${selected?.sub}`}
         </button>
       </form>
 
