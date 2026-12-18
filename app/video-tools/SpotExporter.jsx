@@ -366,7 +366,7 @@ export default function SpotExporter() {
           <span className="player-filename">{fileName}</span>
           <div className="transport-spacer" />
           <button className="btn-ghost btn-sm" onClick={() => setMaximized(v => !v)} title={maximized ? 'Exit fullscreen' : 'Maximize'}>
-            {maximized ? '⤓' : '⤢'}
+            {maximized ? '⊡' : '⛶'}
           </button>
           <button className="btn-ghost btn-sm" onClick={() => { setFileObj(null); setClips([]); setMaximized(false) }}>
             Change file
@@ -389,11 +389,11 @@ export default function SpotExporter() {
             ))}
           </div>
           <div className="transport-spacer" />
-          <button className={`marker-btn${inPoint != null ? ' set' : ''}`} onClick={setIn} title="Set In point (I)">
-            I {inPoint != null ? formatSecs(inPoint) : '—'}
+          <button className={`marker-btn${inPoint != null ? ' set' : ''}`} onClick={setIn} title="Set Start point (I)">
+            [ {inPoint != null ? formatSecs(inPoint) : 'Start'}
           </button>
-          <button className={`marker-btn${outPoint != null ? ' set' : ''}`} onClick={setOut} title="Set Out point (O)">
-            O {outPoint != null ? formatSecs(outPoint) : '—'}
+          <button className={`marker-btn${outPoint != null ? ' set' : ''}`} onClick={setOut} title="Set End point (O)">
+            {outPoint != null ? formatSecs(outPoint) : 'End'} ]
           </button>
           <button className="btn-primary marker-add" disabled={!canAddClip} onClick={addClip} title="Add clip (Enter)">
             + Add clip
@@ -429,7 +429,7 @@ export default function SpotExporter() {
         </div>
 
         <div className="tl-hint">
-          Scroll to zoom · Drag to pan · <kbd>I</kbd> in · <kbd>O</kbd> out · <kbd>Space</kbd> play · <kbd>Enter</kbd> add clip
+          Scroll to zoom · Drag to pan · <kbd>I</kbd> set start · <kbd>O</kbd> set end · <kbd>Space</kbd> play · <kbd>Enter</kbd> add clip
         </div>
 
         {clips.length > 0 && (
